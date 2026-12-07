@@ -24,7 +24,7 @@
 <meta name="twitter:image" content="https://befoundstudio.co/og-image.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"ProfessionalService","@id":"https://befoundstudio.co/#business","name":"FOUND Studio","alternateName":"FOUND","url":"https://befoundstudio.co/","logo":"https://befoundstudio.co/apple-touch-icon.png","image":"https://befoundstudio.co/og-image.png",
+{"@type":"ProfessionalService","@id":"https://befoundstudio.co/#business","name":"FOUND Studio","alternateName":"FOUND","url":"https://befoundstudio.co/","parentOrganization":{"@type":"Organization","name":"Halide Advisory Group"},"logo":"https://befoundstudio.co/apple-touch-icon.png","image":"https://befoundstudio.co/og-image.png",
  "description":"Boutique studio building lead generation websites, local SEO and AEO (answer engine optimization), Google Business Profile management, reviews and branding for local service businesses, plus bespoke websites for trips, parties and events.",
  "address":{"@type":"PostalAddress","addressLocality":"Hackettstown","addressRegion":"NJ","addressCountry":"US"},
  "areaServed":[{"@type":"State","name":"New Jersey"},{"@type":"Country","name":"United States"}],
@@ -292,13 +292,14 @@ textarea{min-height:110px;resize:vertical}
 footer{background:var(--deep);color:#8fa2b3;padding:48px max(6vw,18px);font-size:14.5px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:18px 36px;align-items:center}footer .logo{color:#EFE9DF;font-size:22px}
 footer nav{display:flex;gap:24px;flex-wrap:wrap;margin-left:auto}footer a{text-decoration:none}footer a:hover{color:#EFE9DF}
-footer .fine{width:100%;padding-top:20px;border-top:1px solid #ffffff14;font:italic 500 17px "Cormorant Garamond",serif}
+footer .fine{width:100%;padding-top:20px;border-top:1px solid #ffffff14;font:italic 500 17px "Cormorant Garamond",serif;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+footer .parent{color:#C2A878}
 </style>
 <footer><div class="wrap">
   <a class="logo" href="#top" aria-label="FOUND home">F<span class="o"></span>UND</a>
   <span>Marketing · Lead generation · Branding · Bespoke sites — Hackettstown, New Jersey</span>
   <nav aria-label="Footer"><a href="#services">Services</a><a href="#work">Work</a><a href="#notes">Notes</a><a href="#contact">Enquire</a></nav>
-  <span class="fine">© <span id="yr"></span> FOUND. Made in-house, like everything else here.</span>
+  <span class="fine">© <span id="yr"></span> FOUND. Made in-house, like everything else here. <span class="parent">FOUND is a Halide Advisory Group company.</span></span>
 </div></footer>
 
 <script>
