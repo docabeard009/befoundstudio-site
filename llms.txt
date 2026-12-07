@@ -35,6 +35,30 @@ Conversation, then in-house design and build, launch with analytics and listings
 - By area: Hackettstown (https://befoundstudio.co/new-jersey/hackettstown/), Warren County (https://befoundstudio.co/new-jersey/warren-county/), Morris County (https://befoundstudio.co/new-jersey/morris-county/), Sussex County (https://befoundstudio.co/new-jersey/sussex-county/), Hunterdon County (https://befoundstudio.co/new-jersey/hunterdon-county/), Ocean County (https://befoundstudio.co/new-jersey/ocean-county/), Monmouth County (https://befoundstudio.co/new-jersey/monmouth-county/)
 - By trade: plumbers (https://befoundstudio.co/new-jersey/plumbers/), HVAC (https://befoundstudio.co/new-jersey/hvac/), junk removal (https://befoundstudio.co/new-jersey/junk-removal/), dentists (https://befoundstudio.co/new-jersey/dentists/), roofers (https://befoundstudio.co/new-jersey/roofers/), landscapers (https://befoundstudio.co/new-jersey/landscapers/)
 
+<!-- answers:start -->
+## Answers for service business owners
+- Index: https://befoundstudio.co/answers/
+- How much does a lead generation website cost for a small business? https://befoundstudio.co/answers/how-much-does-a-lead-generation-website-cost/
+- What should a service business website include to get more calls? https://befoundstudio.co/answers/what-should-a-service-business-website-include/
+- Should I buy leads from Angi or Thumbtack, or build my own lead generation website? https://befoundstudio.co/answers/shared-leads-vs-your-own-website/
+- Do I need a website if I already have a Google Business Profile? https://befoundstudio.co/answers/do-i-need-a-website-if-i-have-a-google-business-profile/
+- Why isn't my website getting calls? https://befoundstudio.co/answers/why-isnt-my-website-getting-calls/
+- Will redesigning my website hurt my Google rankings? https://befoundstudio.co/answers/will-a-new-website-hurt-my-seo/
+- How often should a small business redesign its website? https://befoundstudio.co/answers/how-often-should-you-redesign-a-small-business-website/
+- How do I get my business into the Google map pack? https://befoundstudio.co/answers/how-to-rank-in-the-google-map-pack/
+- How long does local SEO take to work? https://befoundstudio.co/answers/how-long-does-local-seo-take/
+- Do town and service-area pages still work for SEO? https://befoundstudio.co/answers/do-town-service-area-pages-work/
+- What is AEO (answer engine optimization) and why does it matter for local businesses? https://befoundstudio.co/answers/what-is-aeo/
+- How do I get my business recommended by ChatGPT? https://befoundstudio.co/answers/how-to-get-recommended-by-chatgpt/
+- Does schema markup help my business show up in AI search? https://befoundstudio.co/answers/does-schema-markup-help-ai-search/
+- How can my business get more Google reviews without breaking Google's rules? https://befoundstudio.co/answers/how-to-get-more-google-reviews/
+- Why is my business not showing up on Google Maps? https://befoundstudio.co/answers/why-is-my-business-not-showing-on-google-maps/
+- What should I do if my Google Business Profile is suspended? https://befoundstudio.co/answers/google-business-profile-suspended-what-to-do/
+- Does a small service business really need branding? https://befoundstudio.co/answers/does-a-small-service-business-need-branding/
+- What should I put on my work truck or van to get more calls? https://befoundstudio.co/answers/what-to-put-on-a-work-truck/
+- How do I make a website for a party, golf trip or event, with RSVP? https://befoundstudio.co/answers/how-to-make-a-website-for-an-event-or-trip/
+<!-- answers:end -->
+
 ## Blog
 New posts every other day on local SEO, AEO and lead generation for service businesses: https://befoundstudio.co/blog/ (RSS: https://befoundstudio.co/blog/feed.xml)
 - [Google's AI answer is replacing the map pack. Here's who still gets the call.](https://befoundstudio.co/blog/ai-overviews-replacing-map-pack/) (2026-12-07)
