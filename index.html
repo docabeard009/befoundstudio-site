@@ -78,13 +78,13 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 .logo .o{display:inline-grid;place-items:center;width:.72em;height:.72em;border-radius:50%;border:1.5px solid var(--org);margin:0 .2em 0 .1em}
 .logo .o::after{content:"";width:4px;height:4px;border-radius:50%;background:var(--org)}
 .nav nav{display:flex;gap:30px;margin-left:auto;flex-wrap:wrap;font-size:15px;letter-spacing:.04em}
-.nav nav a{text-decoration:none;opacity:.78;transition:opacity .3s}.nav nav a:hover{opacity:1}
+.nav nav a{text-decoration:none;opacity:.78;transition:opacity .3s}.nav nav a:hover,.nav nav a.blog{opacity:1}.nav nav a.blog{color:#fff;border-bottom:1px solid var(--org);padding-bottom:2px}
 .nav .btn{min-height:42px;padding:0 22px;background:transparent;border-color:#ffffff40;color:#EFE9DF}.nav .btn:hover{border-color:var(--org);color:#fff}
 @media(max-width:760px){.nav nav{order:3;width:100%;margin:0;gap:22px;font-size:14.5px}.nav .btn{margin-left:auto}}
 </style>
 <header class="nav"><div class="wrap">
   <a class="logo" href="#top" aria-label="FOUND home">F<span class="o"></span>UND</a>
-  <nav aria-label="Main"><a href="#convert">How it works</a><a href="#services">Services</a><a href="#work">Work</a><a href="#notes">Notes</a><a href="#process">Process</a></nav>
+  <nav aria-label="Main"><a href="#convert">How it works</a><a href="#services">Services</a><a class="blog" href="/blog/">Blog</a><a href="#work">Work</a><a href="#notes">Notes</a><a href="#process">Process</a></nav>
   <a class="btn" href="#contact">Enquire</a>
 </div></header>
 
@@ -263,7 +263,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 <section class="band" id="notes"><div class="wrap">
   <div class="kick">Notes from the field</div>
   <h2>On marketing, <em>plainly.</em></h2>
-  <p class="lede">Short essays from someone who runs the businesses, not just the campaigns.</p>
+  <p class="lede">Short essays from someone who runs the businesses, not just the campaigns. For what's changing in Google and AI search right now, <a href="/blog/">read the blog</a>, updated every other day.</p>
   <div class="notes">
     <details open><summary><span class="t">On leads</span>A website isn't a brochure. It's a salesperson that never sleeps.<span aria-hidden="true"></span></summary><div class="c">
       <p>Most small-business sites answer "who are you?" The ones that make money answer "how much, how soon, and how do I book?" — in the first screen.</p>

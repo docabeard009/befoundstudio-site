@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>FOUND Studio Blog</title>
+<link>https://befoundstudio.co/blog/</link>
+<atom:link href="https://befoundstudio.co/blog/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Local SEO, AEO and lead generation for service businesses that need the phone to ring.</description>
+<language>en-us</language>
+<lastBuildDate>Mon, 07 Dec 2026 12:00:00 -0500</lastBuildDate>
+<!-- ITEMS:START (newest first) -->
+<item>
+<title>Google's AI answer is replacing the map pack. Here's who still gets the call.</title>
+<link>https://befoundstudio.co/blog/ai-overviews-replacing-map-pack/</link>
+<guid>https://befoundstudio.co/blog/ai-overviews-replacing-map-pack/</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 -0500</pubDate>
+<description>A new study saw AI Overviews take the map's place on 79 of 80 local service searches. Who gets named, and a seven-step checklist to be one of them.</description>
+</item>
+<!-- ITEMS:END -->
+</channel>
+</rss>
