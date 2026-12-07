@@ -20,3 +20,8 @@
   to = "https://befoundstudio.co/:splat"
   status = 301
   force = true
+
+[[headers]]
+  for = "/assets/video/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
