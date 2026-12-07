@@ -143,6 +143,59 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 </div></div>
 
 <style>
+#aeo{background:var(--card);border-bottom:1px solid var(--line)}
+#aeo .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,88px);align-items:center}
+#aeo ul.pts{list-style:none;margin:28px 0 30px;padding:0;border-top:1px solid var(--line)}
+#aeo .pts li{padding:11px 0 11px 28px;border-bottom:1px solid var(--line);position:relative;font-size:16px}
+#aeo .pts li::before{content:"";position:absolute;left:0;top:23px;width:14px;height:1px;background:var(--org)}
+#aeo .more{text-decoration:none;font-size:15px;letter-spacing:.05em;border-bottom:1px solid var(--org);padding-bottom:3px}
+.chat{background:#FFFDF9;color:#0B2A45;border:1px solid #E2DACB;box-shadow:0 40px 80px -36px #0B2A4580;font-size:15.5px;line-height:1.6;min-height:470px;display:flex;flex-direction:column}
+.chat .top{display:flex;align-items:center;gap:10px;padding:14px 20px;border-bottom:1px solid #EEE7DA;font-size:13px;letter-spacing:.06em;color:#7b8794}
+.chat .top svg{width:18px;height:18px;fill:none;stroke:#C2A878;stroke-width:1.4}
+.chat .top span{margin-left:auto;font:italic 500 15px "Cormorant Garamond",serif;letter-spacing:0;color:#a99a80}
+.chat .body{padding:22px 22px 18px;display:flex;flex-direction:column;gap:16px;flex:1}
+.chat .me{align-self:flex-end;max-width:86%;background:#0B2A45;color:#EFE9DF;padding:11px 16px;border-radius:16px 16px 4px 16px;min-height:46px}
+.chat .me .cur{display:inline-block;width:1px;height:1em;background:#EFE9DF;vertical-align:-2px;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.chat .ai{max-width:96%;opacity:0;transition:opacity .4s}.chat .ai.on{opacity:1}
+.chat .dots{display:none;gap:5px;padding:6px 2px}.chat .dots.on{display:flex}
+.chat .dots i{width:6px;height:6px;border-radius:50%;background:#C2A878;animation:dot 1.2s infinite}.chat .dots i:nth-child(2){animation-delay:.2s}.chat .dots i:nth-child(3){animation-delay:.4s}
+@keyframes dot{0%,80%,100%{opacity:.25}40%{opacity:1}}
+.chat .ai p{margin:0 0 10px}
+.chat ol{margin:0;padding:0;list-style:none;counter-reset:n}
+.chat ol li{counter-increment:n;padding:9px 0 9px 32px;border-top:1px solid #EEE7DA;position:relative;opacity:0;transform:translateY(6px);transition:opacity .45s,transform .45s}
+.chat ol li.on{opacity:1;transform:none}
+.chat ol li::before{content:counter(n);position:absolute;left:0;top:9px;font:500 19px "Cormorant Garamond",serif;color:#a99a80}
+.chat ol li.you{box-shadow:inset 2px 0 0 #E2731B;padding-left:34px;background:linear-gradient(90deg,#E2731B0d,transparent 70%)}
+.chat ol li.you::before{color:#E2731B;left:10px}
+.chat ol b{font-weight:500}.chat ol small{display:block;color:#6b7785;font-size:13.5px}
+.chat sup{font-size:10.5px;color:#E2731B;margin-left:2px}
+.chat .src{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;opacity:0;transition:opacity .5s}.chat .src.on{opacity:1}
+.chat .src span{font-size:12px;letter-spacing:.03em;border:1px solid #E2DACB;padding:4px 10px;border-radius:99px;color:#5b6977;background:#F7F4EE}
+.chat .src span:first-child{border-color:#E2731B88;color:#0B2A45}
+.chat .foot{border-top:1px solid #EEE7DA;padding:12px 20px;font-size:13px;color:#a7b0ba;display:flex;justify-content:space-between}
+@media(max-width:900px){#aeo .wrap{grid-template-columns:minmax(0,1fr)}.chat{min-height:500px}}
+</style>
+<section class="band" id="aeo"><div class="wrap">
+  <div>
+    <div class="kick">Answer engines</div>
+    <h2>Ask an AI who to call. <em>Hear your name.</em></h2>
+    <p class="lede">More customers now ask AI assistants, not search boxes, who to hire. Those assistants name just a handful of businesses. We build the website, listings and answers that make yours one of them.</p>
+    <ul class="pts"><li>Pages that answer real questions in plain language</li><li>Structured data AI tools read without guessing</li><li>The same name, phone and services on every listing</li><li>Steady, honest reviews</li></ul>
+    <a class="more" href="/services/answer-engine-optimization/">How answer engine optimization works</a>
+  </div>
+  <div class="chat" role="img" aria-label="Illustration: a homeowner asks an AI assistant for a local recommendation and the assistant names Your Business first, citing its website">
+    <div class="top"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2l1.8 5.2L17 9l-5.2 1.8L10 16l-1.8-5.2L3 9l5.2-1.8z"/></svg>AI ASSISTANT<span>An illustration</span></div>
+    <div class="body" aria-hidden="true">
+      <div class="me" id="aq"></div>
+      <div class="dots" id="adots"><i></i><i></i><i></i></div>
+      <div class="ai" id="aa"></div>
+    </div>
+    <div class="foot" aria-hidden="true"><span>Ask anything</span><span>↵</span></div>
+  </div>
+</div></section>
+
+<style>
 .who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:56px;border-top:1px solid var(--line)}
 .who article{padding:40px 44px 8px 0}.who article+article{padding:40px 0 8px 44px;border-left:1px solid var(--line)}
 .who h3{font-size:32px}.who h3 em{font-style:italic;color:var(--org)}
@@ -445,6 +498,62 @@ f.addEventListener("submit",async e=>{
   }catch(_){msg.textContent="This preview can't send. Once live on Netlify, enquiries arrive straight in your inbox."}
 });
 document.getElementById("yr").textContent=new Date().getFullYear();
+/* ---------- AEO demo: AI assistant answer (cycles through trades) ---------- */
+{
+const AS=[
+ {q:"Who's a reliable plumber in Morristown, NJ? Our water heater just died.",
+  i:"Here are well-reviewed plumbers serving Morristown who handle water heater replacement:",
+  you:"Same-day water heater replacement, upfront price ranges, NJ licensed",
+  o:[["Metro Pipe & Drain","Larger company, longer wait times reported"],["County Rooter Co.","Drain specialist; water heaters by appointment"]],
+  s:["yourbusiness.com","Google reviews","Bing Places"]},
+ {q:"Best family dentist near Hackettstown that's taking new patients?",
+  i:"These practices near Hackettstown are accepting new patients:",
+  you:"Accepting new patients, lists insurance plans accepted, online booking",
+  o:[["Main Street Dental Group","Well rated; waitlist for new patients"],["Bright Smile Centers","Cosmetic focus"]],
+  s:["yourbusiness.com","Google reviews","Yelp"]},
+ {q:"My AC stopped working. Who can come today in Toms River?",
+  i:"These HVAC companies serve Toms River and list same-day repair:",
+  you:"Same-day AC repair, evening hours, maintenance plans",
+  o:[["Comfort Air Systems","Next-day availability typical"],["Regional Heating & Cooling","Mostly installations"]],
+  s:["yourbusiness.com","Google Business Profile","Apple Maps"]},
+ {q:"Which roofers in Hunterdon County are good for a full roof replacement?",
+  i:"Roofers in Hunterdon County with strong replacement reviews:",
+  you:"Full replacements, NJ HIC registered, financing, written warranty",
+  o:[["Summit Roofing Co.","Repairs and gutters"],["Statewide Exteriors","Siding and windows focus"]],
+  s:["yourbusiness.com","Google reviews","Bing Places"]},
+ {q:"How much does junk removal cost in Sparta, and who should I call?",
+  i:"Junk removal in Sparta usually depends on load size. Options with clear pricing:",
+  you:"Instant online price estimator, same-week pickup, donates usable items",
+  o:[["Big Box Haulers","Quote by phone only"],["Cheap Pickups LLC","Limited service area"]],
+  s:["yourbusiness.com","Google reviews","Yelp"]},
+ {q:"Recommend a landscaper in Freehold for a new paver patio.",
+  i:"Landscapers near Freehold who build paver patios:",
+  you:"Design-build patios, project photos by town, free estimates",
+  o:[["Green Acres Lawn Co.","Mowing and maintenance"],["Premier Outdoor Services","Larger commercial jobs"]],
+  s:["yourbusiness.com","Google Business Profile","Houzz"]}
+];
+const q=document.getElementById("aq"),dots=document.getElementById("adots"),a=document.getElementById("aa");
+const reduceA=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const T=[];const later=(f,ms)=>T.push(setTimeout(f,ms));
+const answerHTML=s=>`<p>${s.i}</p><ol><li class="you"><b>Your Business</b><sup>[1]</sup> · 5.0 ★<small>${s.you}</small></li>${s.o.map(([n,d],k)=>`<li><b>${n}</b><sup>[${k+2}]</sup><small>${d}</small></li>`).join("")}</ol><div class="src">${s.s.map((x,k)=>`<span>[${k+1}] ${x}</span>`).join("")}</div>`;
+let idx=0;
+const play=()=>{
+  const s=AS[idx];T.forEach(clearTimeout);T.length=0;
+  a.classList.remove("on");a.innerHTML="";dots.classList.remove("on");q.innerHTML='<span class="cur"></span>';
+  if(reduceA){q.textContent=s.q;a.innerHTML=answerHTML(s);a.classList.add("on");a.querySelectorAll("li,.src").forEach(e=>e.classList.add("on"));return}
+  let n=0;const type=()=>{n++;q.innerHTML=s.q.slice(0,n)+'<span class="cur"></span>';if(n<s.q.length)later(type,28+Math.random()*30);else later(think,500)};
+  const think=()=>{q.textContent=s.q;dots.classList.add("on");later(answer,1300)};
+  const answer=()=>{dots.classList.remove("on");a.innerHTML=answerHTML(s);a.classList.add("on");
+    const items=[...a.querySelectorAll("li")];items.forEach((e,k)=>later(()=>e.classList.add("on"),300+k*450));
+    later(()=>a.querySelector(".src").classList.add("on"),300+items.length*450+200);
+    later(()=>{idx=(idx+1)%AS.length;play()},7000)};
+  later(type,400);
+};
+/* start when scrolled into view */
+const box=document.querySelector(".chat");
+if("IntersectionObserver" in window&&!reduceA){const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();play()}},{threshold:.3});io.observe(box)}else play();
+}
+
 }
 </script>
 </body>
