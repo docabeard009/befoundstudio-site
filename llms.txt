@@ -20,5 +20,20 @@ Busy owners of local service businesses who don't have time to build a website: 
 ## How it works
 Conversation, then in-house design and build, launch with analytics and listings configured, then ongoing growth for business sites.
 
+## Service pages
+- Lead generation websites: https://befoundstudio.co/services/lead-generation-websites/
+- Website rebuilds for sites that don't convert: https://befoundstudio.co/services/website-redesign/
+- Local SEO: https://befoundstudio.co/services/local-seo/
+- Answer engine optimization (AEO) for AI search: https://befoundstudio.co/services/answer-engine-optimization/
+- Google Business Profile and reviews: https://befoundstudio.co/services/google-business-profile/
+- Branding: https://befoundstudio.co/services/branding/
+- Bespoke event and trip websites: https://befoundstudio.co/services/bespoke-event-websites/
+- All services: https://befoundstudio.co/services/
+
+## New Jersey lead generation guides
+- How to get more leads for a New Jersey service business: https://befoundstudio.co/new-jersey/
+- By area: Hackettstown (https://befoundstudio.co/new-jersey/hackettstown/), Warren County (https://befoundstudio.co/new-jersey/warren-county/), Morris County (https://befoundstudio.co/new-jersey/morris-county/), Sussex County (https://befoundstudio.co/new-jersey/sussex-county/), Hunterdon County (https://befoundstudio.co/new-jersey/hunterdon-county/), Ocean County (https://befoundstudio.co/new-jersey/ocean-county/), Monmouth County (https://befoundstudio.co/new-jersey/monmouth-county/)
+- By trade: plumbers (https://befoundstudio.co/new-jersey/plumbers/), HVAC (https://befoundstudio.co/new-jersey/hvac/), junk removal (https://befoundstudio.co/new-jersey/junk-removal/), dentists (https://befoundstudio.co/new-jersey/dentists/), roofers (https://befoundstudio.co/new-jersey/roofers/), landscapers (https://befoundstudio.co/new-jersey/landscapers/)
+
 ## Contact
 Use the enquiry form at https://befoundstudio.co/#contact
