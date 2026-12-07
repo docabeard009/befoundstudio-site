@@ -292,6 +292,8 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 .scr .pill{align-self:flex-start;font:400 12.5px Jost,sans-serif;letter-spacing:.08em;padding:8px 16px;border:1px solid #ffffff70}
 .body{padding:26px 0 0;display:flex;flex-direction:column;gap:12px;flex:1}
 .role{font:italic 500 18px "Cormorant Garamond",serif;color:var(--champ)}
+.res{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:12px 0 12px 16px;border-left:2px solid var(--org);background:linear-gradient(90deg,color-mix(in srgb,var(--org) 7%,transparent),transparent 80%)}
+.res b{font:500 26px/1.1 "Cormorant Garamond",serif;color:var(--ink)}.res span{font-size:14.5px;color:var(--mute)}
 .body p{margin:0;color:var(--mute);font-size:16px}
 .tags{font-size:14px;color:var(--mute);letter-spacing:.02em}.tags span+span::before{content:" · ";color:var(--champ)}
 .visit{margin-top:8px;align-self:flex-start;text-decoration:none;font-size:15px;letter-spacing:.05em;border-bottom:1px solid var(--org);padding-bottom:3px}
@@ -413,11 +415,11 @@ footer .parent{color:#C2A878}
 /* ---------- Portfolio: edit here. Set url:"" to show "Private — walkthrough on request" instead of a link. ---------- */
 const CASES={
  biz:[
-  {url:"https://hackettstownjunkremoval.com/",domain:"hackettstownjunkremoval.com",name:"Hackettstown Junk Removal",role:"Our own lead-generation property",
+  {url:"https://hackettstownjunkremoval.com/",domain:"hackettstownjunkremoval.com",name:"Hackettstown Junk Removal",role:"Our own lead-generation property",result:"40–50 leads a month",
    bg:"linear-gradient(150deg,#0B2A45,#1b4a72)",head:"Junk removed. <em>Fast. Fair.</em> Done right.",pill:"Instant estimate",
    desc:"Owned and run in-house. Visitors choose their items and see a price range on the spot, then request a quote in a couple of taps. Coverage spans 60-plus towns across Warren, Morris and Sussex counties.",
    tags:["Instant price estimator","Quote pop-up","Town coverage","Reviews","Film","FAQ"]},
-  {url:"https://landsurveyingoceancountynj.com/",domain:"landsurveyingoceancountynj.com",name:"Lakeland Surveying",role:"Client · Jersey Shore surveying firm, est. 1972",
+  {url:"https://landsurveyingoceancountynj.com/",domain:"landsurveyingoceancountynj.com",name:"Lakeland Surveying",role:"Client · Jersey Shore surveying firm, est. 1972",result:"50–70 leads a month",
    bg:"linear-gradient(150deg,#071a2c,#22476a)",head:"Survey work the Jersey Shore can <em>build on.</em>",pill:"Request a quote",
    desc:"A hub-and-spoke local search microsite: six service pages, dedicated pages for attorneys, realtors and insurers, a survey cost calculator, and service areas across nine South Jersey counties.",
    tags:["Local SEO","AEO content","Cost calculator","Audience pages","Journal & film","Analytics"]},
@@ -444,7 +446,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const card=c=>`<article class="case">
  <div class="bw"><div class="bar"><i></i><i></i><i></i><span>${esc(c.domain)}</span></div>
  <div class="scr" style="background:${c.bg}"><h4>${c.head}</h4><span class="pill">${esc(c.pill)}</span></div></div>
- <div class="body"><span class="role">${esc(c.role)}</span><h3>${esc(c.name)}</h3><p>${esc(c.desc)}</p>
+ <div class="body"><span class="role">${esc(c.role)}</span><h3>${esc(c.name)}</h3>${c.result?`<div class="res"><b>${esc(c.result)}</b><span>Phone calls, texts and email enquiries. Every lead is owned by the business, never shared or resold.</span></div>`:""}<p>${esc(c.desc)}</p>
  <div class="tags">${c.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
  ${c.url?`<a class="visit" href="${esc(c.url)}" target="_blank" rel="noopener">Visit the live site</a>`:`<span class="private">Walkthrough on request</span>`}</div></article>`;
 document.getElementById("biz").innerHTML=CASES.biz.map(card).join("");
