@@ -2,6 +2,9 @@
 
 > FOUND Studio (befoundstudio.co) is a boutique marketing studio based in Hackettstown, New Jersey. It builds lead generation websites, local SEO and AEO (answer engine optimization), Google Business Profile and review programs, and branding for local service businesses. It also builds bespoke websites for trips, parties and events. FOUND is a Halide Advisory Group company.
 
+## Who it's for
+Busy owners of local service businesses who don't have time to build a website: owners with no site yet, and owners whose existing site isn't bringing in business. Every FOUND site is done for you and built to convert visitors into calls, texts and emails.
+
 ## Services
 - Lead generation websites: quote forms, click-to-call, instant price estimators, chat and texting. Clients keep every lead; leads are never resold.
 - Marketing: local SEO, town and service-area pages, AEO for AI assistants such as ChatGPT and Google AI, Google Business Profile, reviews, content and monthly reporting.
