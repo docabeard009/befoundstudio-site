@@ -20,5 +20,9 @@ Busy owners of local service businesses who don't have time to build a website: 
 ## How it works
 Conversation, then in-house design and build, launch with analytics and listings configured, then ongoing growth for business sites.
 
+## Blog
+New posts every other day on local SEO, AEO and lead generation for service businesses: https://befoundstudio.co/blog/ (RSS: https://befoundstudio.co/blog/feed.xml)
+- [Google's AI answer is replacing the map pack. Here's who still gets the call.](https://befoundstudio.co/blog/ai-overviews-replacing-map-pack/) (2026-12-07)
+
 ## Contact
 Use the enquiry form at https://befoundstudio.co/#contact
