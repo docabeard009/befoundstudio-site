@@ -120,3 +120,8 @@ footer .parent{color:#C2A878}
 .src{font-size:14.5px;color:var(--mute)}.src li{margin:4px 0}
 .meta{color:#9fb0c0;font-size:15px;letter-spacing:.04em;margin-top:-14px}
 .hero h1.q{font-size:clamp(34px,4.4vw,56px);max-width:26ch}
+/* founder portrait (about page) */
+.founder{float:right;width:min(340px,40%);margin:6px 0 28px 44px}
+.founder img{display:block;width:100%;height:auto;outline:1px solid #C2A87855;outline-offset:-10px;box-shadow:0 30px 60px -30px #0008}
+.founder figcaption{margin-top:10px;font:italic 500 17px "Cormorant Garamond",serif;color:var(--mute)}
+@media(max-width:700px){.founder{float:none;width:100%;max-width:420px;margin:0 0 28px}}
