@@ -156,8 +156,8 @@ f.addEventListener("submit",async e=>{
 function render(j){
   const S=j.searches;
   const sum='<div class="aiv-sum">'+S.map(s=>{const ok=s.rank&&s.rank<=3;
-    return '<div><small>'+esc(s.query)+'</small><strong class="'+(ok?"":"no")+'">'+(s.rank?ord(s.rank):"Not in top "+s.of)+'</strong>'+
-    (s.rank?(ok?"You're in the top three, where most calls go.":(s.rank-3)+" business"+(s.rank-3===1?"":"es")+" between you and the top three."):"Customers searching this won't find you.")+'</div>'}).join("")+'</div>';
+    return '<div><small>'+esc(s.query)+'</small><strong class="'+(ok?"":"no")+'">'+(s.rank?ord(s.rank):(s.of?"Not in top "+s.of:"No listings"))+'</strong>'+
+    (s.rank?(ok?"You're in the top three, where most calls go.":(s.rank-3)+" business"+(s.rank-3===1?"":"es")+" between you and the top three."):(s.of?"Customers searching this won't find you.":"Google shows no businesses for this exact phrase. Try a more common wording."))+'</div>'}).join("")+'</div>';
   const li=(p,you)=>'<li class="'+(you?"you":"")+'"><span class="n">'+p.rank+'</span><span><b>'+esc(p.name)+'</b><span class="m">'+(p.rating?p.rating.toFixed(1)+" ★ · "+p.reviews+" reviews":"No reviews yet")+'</span></span></li>';
   const cols='<div class="aiv-cols">'+S.map(s=>{
     let l=s.top.map(p=>li(p,s.you&&s.you.rank===p.rank)).join("");
@@ -167,7 +167,7 @@ function render(j){
     '<p class="aiv-meta">Google business listings, in the order Google returned them. Snapshot taken '+new Date(j.checkedAt).toLocaleString("en-US",{dateStyle:"medium",timeStyle:"short"})+'. Results vary by location, time and wording.</p>'+
     '<div class="aiv-cta"><h3>Want to be in the top three?</h3><p>Request a free lead audit. A person will check your Maps ranking across all your towns and send the fixes that will bring in the most calls. If you need a new site, it\'s live in one week, and you don\'t pay until it brings you your first phone call.</p><a class="btn" href="#enquire">Get my free lead audit</a></div>';
   const ta=document.querySelector('#enquire textarea[name="message"]');
-  if(ta&&!ta.value)ta.value=j.business+", "+j.town+". Google check: "+S.map(s=>"“"+s.keyword+"” "+(s.rank?"#"+s.rank:"not in top "+s.of)).join("; ")+". Please run a full audit.";
+  if(ta&&!ta.value)ta.value=j.business+", "+j.town+". Google check: "+S.map(s=>"“"+s.keyword+"” "+(s.rank?"#"+s.rank:(s.of?"not in top "+s.of:"no listings"))).join("; ")+". Please run a full audit.";
   out.scrollIntoView({behavior:"smooth",block:"start"});
 }
 })();
