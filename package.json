@@ -4,7 +4,6 @@
   "type": "module",
   "description": "FOUND Studio static site. Dependencies here are only for the Netlify Functions in netlify/functions/.",
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.18.0",
     "@netlify/blobs": "^11.1.12"
   }
 }
