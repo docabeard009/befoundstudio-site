@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SHL93F9771"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SHL93F9771');</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free AI Visibility Checker for New Jersey Businesses | FOUND Studio</title>
+<meta name="description" content="Free tool: see who Google lists and who an AI assistant recommends when New Jersey customers search for your trade in your town, and whether your business shows up.">
+<link rel="canonical" href="https://befoundstudio.co/ai-visibility-checker/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="theme-color" content="#071D31">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FOUND Studio">
+<meta property="og:url" content="https://befoundstudio.co/ai-visibility-checker/">
+<meta property="og:title" content="Free AI Visibility Checker for New Jersey Businesses">
+<meta property="og:description" content="Free tool: see who Google lists and who an AI assistant recommends when New Jersey customers search for your trade in your town, and whether your business shows up.">
+<meta property="og:image" content="https://befoundstudio.co/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="geo.region" content="US-NJ">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://befoundstudio.co/ai-visibility-checker/#app","name":"AI Visibility Checker","url":"https://befoundstudio.co/ai-visibility-checker/","applicationCategory":"BusinessApplication","operatingSystem":"Any","description":"Free tool: see who Google lists and who an AI assistant recommends when New Jersey customers search for your trade in your town, and whether your business shows up.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"provider":{"@id":"https://befoundstudio.co/#business"},"areaServed":{"@type":"State","name":"New Jersey"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://befoundstudio.co/"},{"@type":"ListItem","position":2,"name":"AI visibility checker","item":"https://befoundstudio.co/ai-visibility-checker/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/areas-menu.css">
+<script src="/assets/menu.js" defer></script>
+<style>
+.aiv .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.aiv .opt{color:var(--mute);font-size:.9em}
+.aiv .fine{color:var(--mute);font-size:14.5px;margin:14px 0 0}
+#aiv-out{margin-top:48px}
+.aiv-wait{color:var(--mute);font-style:italic}
+.aiv-err{border-left:3px solid var(--org);padding:14px 20px;background:var(--card)}
+.aiv-sum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-bottom:36px}
+.aiv-sum div{background:var(--card);border:1px solid var(--line);padding:26px 28px}
+.aiv-sum small{display:block;color:var(--mute);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.aiv-sum strong{display:block;font:500 40px/1.1 "Cormorant Garamond",serif;margin:8px 0 6px}
+.aiv-sum .no{color:var(--org)}
+.aiv-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}
+.aiv-cols h3{font-size:30px;margin-bottom:6px}.aiv-cols .note{color:var(--mute);font-size:14.5px;margin:0 0 16px}
+.aiv-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.aiv-list li{display:flex;gap:14px;padding:12px 4px;border-bottom:1px solid var(--line);font-size:16px}
+.aiv-list li .n{font:500 22px/1 "Cormorant Garamond",serif;color:var(--champ);width:26px;flex:none}
+.aiv-list li .m{color:var(--mute);font-size:14px;display:block}
+.aiv-list li.you{background:color-mix(in srgb,var(--org) 12%,transparent)}
+.aiv-list li.you b::after{content:" · you";color:var(--org)}
+.aiv-ans{white-space:pre-line;background:var(--card);border:1px solid var(--line);padding:20px 22px;font-size:15.5px;max-height:420px;overflow:auto}
+.aiv-cta{margin-top:44px;padding:34px 36px;background:var(--deep);color:#EFE9DF}
+.aiv-cta h3{font-size:34px}.aiv-cta .btn{background:var(--org);border-color:var(--org);color:#fff}.aiv-cta p{color:#b3c1cd;margin:10px 0 22px}
+.aiv-meta{color:var(--mute);font-size:14px;margin-top:18px}
+@media(max-width:860px){.aiv .three,.aiv-cols,.aiv-sum{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="/" aria-label="FOUND Studio home">F<span class="o"></span>UND<span class="st">Studio</span></a>
+  <nav aria-label="Main"><div class="areas svcs"><a href="/services/">Services</a><div class="areas-m"><div><b>Get found</b><a href="/services/local-seo/">Local SEO</a><a href="/services/answer-engine-optimization/">AEO for AI search</a><a href="/services/google-business-profile/">Google Business Profile</a></div><div><b>Win the lead</b><a href="/services/lead-generation-websites/">Lead generation websites</a><a href="/services/website-redesign/">Website redesign</a></div><div><b>Stand out</b><a href="/services/branding/">Branding</a><a href="/services/bespoke-event-websites/">Event &amp; trip websites</a></div><a class="all" href="/services/">All services &rarr;</a></div></div><div class="areas"><a href="/new-jersey/">Areas Served</a><div class="areas-m"><div><b>North Jersey</b><a href="/new-jersey/bergen-county/">Bergen County</a><a href="/new-jersey/essex-county/">Essex County</a><a href="/new-jersey/hudson-county/">Hudson County</a><a href="/new-jersey/morris-county/">Morris County</a><a href="/new-jersey/passaic-county/">Passaic County</a><a href="/new-jersey/sussex-county/">Sussex County</a><a href="/new-jersey/union-county/">Union County</a><a href="/new-jersey/warren-county/">Warren County</a></div><div><b>Central Jersey</b><a href="/new-jersey/hunterdon-county/">Hunterdon County</a><a href="/new-jersey/mercer-county/">Mercer County</a><a href="/new-jersey/middlesex-county/">Middlesex County</a><a href="/new-jersey/monmouth-county/">Monmouth County</a><a href="/new-jersey/ocean-county/">Ocean County</a><a href="/new-jersey/somerset-county/">Somerset County</a></div><div><b>South Jersey</b><a href="/new-jersey/atlantic-county/">Atlantic County</a><a href="/new-jersey/burlington-county/">Burlington County</a><a href="/new-jersey/camden-county/">Camden County</a><a href="/new-jersey/cape-may-county/">Cape May County</a><a href="/new-jersey/cumberland-county/">Cumberland County</a><a href="/new-jersey/gloucester-county/">Gloucester County</a><a href="/new-jersey/salem-county/">Salem County</a></div><div><b>Home base</b><a href="/new-jersey/hackettstown/">Hackettstown</a></div><a class="all" href="/new-jersey/">All of New Jersey, from South Jersey to North Jersey</a></div></div><a href="/answers/">Answers</a><a href="/blog/">Blog</a><a href="/#work">Work</a><a href="/about/">About</a></nav>
+  <a class="btn" href="#enquire">Enquire</a>
+</div></header>
+<main>
+<section class="hero band"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0;color:#EFE9DF">AI visibility checker</span></nav>
+  <div class="kick">Free tool</div>
+  <h1>When customers ask AI who to call, <em>do they hear your name?</em></h1>
+  <p class="sub">Enter your trade and your town. We'll show you who Google lists for that search right now, who an AI assistant recommends, and where your business lands in each.</p>
+</div></section>
+
+<section class="band" id="check"><div class="wrap">
+  <form class="aiv" id="aiv" autocomplete="on">
+    <div class="three">
+      <label>Your trade<input name="trade" required maxlength="60" placeholder="Plumber" list="aiv-trades"></label>
+      <label>Your town<input name="town" required maxlength="60" placeholder="Morristown"></label>
+      <label>Your business name <span class="opt">(optional)</span><input name="business" maxlength="80" placeholder="Smith Plumbing &amp; Heating"></label>
+    </div>
+    <datalist id="aiv-trades"><option>Plumber</option><option>HVAC contractor</option><option>Roofer</option><option>Junk removal</option><option>Dentist</option><option>Landscaper</option><option>Electrician</option><option>Land surveyor</option></datalist>
+    <p class="hp"><label>Leave this empty <input name="website_url" tabindex="-1" autocomplete="off"></label></p>
+    <div><button class="btn" type="submit">Check my visibility</button></div>
+    <p class="fine">Free, no sign-up. Up to 3 checks a day. A check takes about 20 to 40 seconds.</p>
+  </form>
+  <div id="aiv-out" aria-live="polite"></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <div class="answer"><b>The short answer</b><p>More customers now ask ChatGPT, Gemini, Claude and Google's AI results who to call, and those assistants usually name only three to five businesses. If yours isn't one of them, that customer never sees you. This checker runs one search on Google and asks one AI assistant the same question a customer would, so you can see whether you're in either answer.</p></div>
+  <div class="prose" style="margin-top:56px">
+<h2>How the check works</h2>
+<ol class="steps-list">
+<li><b>Google.</b> We search Google's business listings for your trade in your town and show the top 10 in the order Google returns them, with ratings and review counts.</li>
+<li><b>An AI assistant.</b> We ask Claude, Anthropic's AI assistant, with web search turned on, the question a homeowner would ask: who should I call? It doesn't know who is asking.</li>
+<li><b>Where you land.</b> If you gave your business name, we look for it in both lists and tell you where you rank, or that you're missing.</li>
+</ol>
+<h2>Read it as a snapshot</h2>
+<p>Results change with time, location and wording. Google's live map pack is personalised to where each searcher is standing, and every AI assistant (ChatGPT, Gemini, Claude, Google's AI Overviews) answers a little differently, and can answer differently each time. Treat this as one honest snapshot, not a guarantee. Our <a href="/free-lead-audit/">free lead audit</a> goes further: a person checks your Maps ranking across your towns and what several assistants say, then tells you what to fix first.</p>
+<p style="margin-top:40px;color:var(--mute)"><b>Related:</b> <a href="/services/answer-engine-optimization/">AEO for AI search</a> · <a href="/services/local-seo/">Local SEO</a> · <a href="/services/google-business-profile/">Google Business Profile</a></p>
+  </div>
+</div></section>
+
+<section class="band" id="enquire"><div class="wrap contact">
+  <div>
+    <div class="kick">Start here</div>
+    <h2>Turn this into <em>more calls.</em></h2>
+    <p class="lede">We've filled in your check below. Add anything else about your business and towns. Add your website if you have one. A person will reply, usually within one business day.</p>
+  </div>
+  <form class="enq" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="contact">
+    <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+    <div class="two"><label>Name<input name="name" required autocomplete="name"></label><label>Email<input type="email" name="email" required autocomplete="email"></label></div>
+    <div class="two"><label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
+      <label>Nature of enquiry<select name="type"><option>I need a website that brings in calls</option><option selected>Free lead audit</option><option>I have a website that isn't bringing in business</option><option>Business lead-generation site</option><option>Marketing, SEO or AEO</option><option>Branding</option><option>Bespoke site for a trip or occasion</option><option>Not yet sure</option></select></label></div>
+    <label>Tell me about it<textarea name="message" required placeholder="Business name, trade, the towns you want work from, and your website if you have one"></textarea></label>
+    <div><button class="btn" type="submit">Send enquiry</button></div>
+    <p class="msg" role="status"></p>
+  </form>
+</div></section>
+</main>
+</main>
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="/" aria-label="FOUND Studio home">F<span class="o"></span>UND<span class="st">Studio</span></a>
+      <p>Websites, local SEO and AEO that make the phone ring for service businesses. Based in Hackettstown, serving all of New Jersey, from South Jersey to North Jersey.</p>
+      <p><a href="/free-lead-audit/">Free lead audit</a> · <a href="/about/">About</a> · <a href="/#contact">Send an enquiry</a> · <a href="/answers/">Answers</a> · <a href="/blog/">Blog</a></p></div>
+    <div><h4>Services</h4><ul><li><a href="/services/lead-generation-websites/">Lead generation websites</a></li><li><a href="/services/website-redesign/">Website rebuilds</a></li><li><a href="/services/local-seo/">Local SEO</a></li><li><a href="/services/answer-engine-optimization/">AEO for AI search</a></li><li><a href="/services/google-business-profile/">Google Business Profile & reviews</a></li><li><a href="/services/branding/">Branding</a></li><li><a href="/services/bespoke-event-websites/">Bespoke event sites</a></li></ul></div>
+    <div><h4>New Jersey</h4><ul><li><a href="/new-jersey/">All New Jersey</a></li><li><a href="/new-jersey/hackettstown/">Hackettstown</a></li><li><a href="/new-jersey/warren-county/">Warren County</a></li><li><a href="/new-jersey/morris-county/">Morris County</a></li><li><a href="/new-jersey/sussex-county/">Sussex County</a></li><li><a href="/new-jersey/hunterdon-county/">Hunterdon County</a></li><li><a href="/new-jersey/ocean-county/">Ocean County</a></li><li><a href="/new-jersey/monmouth-county/">Monmouth County</a></li><li><a href="/new-jersey/#counties">All 21 counties</a></li></ul></div>
+    <div><h4>By trade</h4><ul><li><a href="/new-jersey/plumbers/">Plumbers</a></li><li><a href="/new-jersey/hvac/">HVAC contractors</a></li><li><a href="/new-jersey/junk-removal/">Junk removal</a></li><li><a href="/new-jersey/dentists/">Dentists</a></li><li><a href="/new-jersey/roofers/">Roofers</a></li><li><a href="/new-jersey/landscapers/">Landscapers</a></li></ul></div>
+  </div>
+  <div class="fine"><span>© 2026 FOUND. Made in-house, like everything else here.</span><span class="parent">FOUND is a Halide Advisory Group company.</span></div>
+</div></footer>
+<script>
+(()=>{
+const f=document.getElementById("aiv"),out=document.getElementById("aiv-out");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ord=n=>n+(["th","st","nd","rd"][(n%100-20)%10]||["th","st","nd","rd"][n%100]||"th");
+f.addEventListener("submit",async e=>{
+  e.preventDefault();
+  const d=Object.fromEntries(new FormData(f));const btn=f.querySelector("button");
+  btn.disabled=true;out.innerHTML='<p class="aiv-wait">Searching Google and asking an AI assistant who to call for a '+esc(d.trade)+' in '+esc(d.town)+'. This takes about 20 to 40 seconds…</p>';
+  if(window.gtag)gtag("event","ai_visibility_check",{trade:d.trade,town:d.town});
+  try{
+    const r=await fetch("/api/ai-visibility",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)});
+    const j=await r.json().catch(()=>({error:"Something went wrong."}));
+    if(!r.ok||j.error){out.innerHTML='<div class="aiv-err"><p>'+esc(j.error||"Something went wrong.")+'</p><a class="btn" href="#enquire">Request a free lead audit</a></div>';return}
+    render(j);
+  }catch(_){out.innerHTML='<div class="aiv-err"><p>We couldn\'t reach the checker. Please try again in a minute.</p></div>'}
+  finally{btn.disabled=false}
+});
+function render(j){
+  const you=j.business,g=j.google,a=j.ai;
+  let sum="";
+  if(you){
+    const gTxt=g.rank?ord(g.rank)+" of "+g.results.length:"Not in the top "+g.results.length;
+    const aTxt=a.rank?"Named "+ord(a.rank):(a.mentioned?"Mentioned":"Not named");
+    sum='<div class="aiv-sum"><div><small>Google, '+esc(j.query)+'</small><strong class="'+(g.rank&&g.rank<=3?"":"no")+'">'+gTxt+'</strong>'+(g.rank&&g.rank<=3?"You're in the top three.":"Most calls go to the top three.")+'</div>'+
+      '<div><small>AI assistant recommendation</small><strong class="'+(a.rank||a.mentioned?"":"no")+'">'+aTxt+'</strong>'+(a.rank||a.mentioned?"The assistant named you this time.":"A customer asking this assistant would not hear your name.")+'</div></div>';
+  }
+  const gl=g.results.map(p=>'<li class="'+(you&&g.rank===p.rank?"you":"")+'"><span class="n">'+p.rank+'</span><span><b>'+esc(p.name)+'</b><span class="m">'+(p.rating?p.rating.toFixed(1)+" ★ · "+p.reviews+" reviews · ":"")+esc(p.address)+'</span></span></li>').join("")||"<li>No listings found.</li>";
+  const al=a.picks.map((p,i)=>'<li class="'+(you&&a.rank===i+1?"you":"")+'"><span class="n">'+(i+1)+'</span><span><b>'+esc(p)+'</b></span></li>').join("")||"<li>The assistant didn't name specific businesses.</li>";
+  out.innerHTML=sum+'<div class="aiv-cols"><div><h3>Google</h3><p class="note">Top business listings for “'+esc(j.query)+'”, in the order Google returned them.</p><ol class="aiv-list">'+gl+'</ol></div>'+
+    '<div><h3>AI assistant</h3><p class="note">Who '+esc(a.assistant)+' recommended when asked who to call, using web search. One assistant\'s answer; others may differ.</p><ol class="aiv-list">'+al+'</ol>'+
+    (a.answer?'<details style="margin-top:16px"><summary>Read the full answer</summary><div class="aiv-ans">'+esc(a.answer)+'</div></details>':"")+'</div></div>'+
+    '<p class="aiv-meta">Snapshot taken '+new Date(j.checkedAt).toLocaleString("en-US",{dateStyle:"medium",timeStyle:"short"})+'. Results vary by location, time and wording.</p>'+
+    '<div class="aiv-cta"><h3>Want to be the name they hear?</h3><p>Request a free lead audit. A person will check your Maps ranking across your towns and what ChatGPT, Gemini and Google\'s AI say, then send the fixes that will bring in the most calls. If you need a new site, it\'s live in one week, and you don\'t pay until it brings you your first phone call.</p><a class="btn" href="#enquire" id="aiv-go">Get my free lead audit</a></div>';
+  const ta=document.querySelector('#enquire textarea[name="message"]');
+  if(ta&&!ta.value){ta.value=(you?you+", ":"")+j.query+". AI visibility check: Google "+(you?(g.rank?"#"+g.rank:"not in top "+g.results.length):"n/a")+", AI assistant "+(you?(a.rank?"#"+a.rank:(a.mentioned?"mentioned":"not named")):"n/a")+". Please run a full audit."}
+  out.scrollIntoView({behavior:"smooth",block:"start"});
+}
+})();
+</script>
+<script>
+document.querySelectorAll("form.enq").forEach(f=>f.addEventListener("submit",async e=>{
+  e.preventDefault();const m=f.querySelector(".msg");m.textContent="Sending…";
+  try{const r=await fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()});
+    if(!r.ok)throw 0;if(window.gtag)gtag('event','generate_lead',{form_name:f.getAttribute('name')||'contact',page_path:location.pathname});f.reset();m.textContent="Thank you — you'll hear back within one business day.";}
+  catch(_){m.textContent="Something went wrong. Please try again, or use the form on our home page."}
+}));
+</script>
+</body>
+</html>
