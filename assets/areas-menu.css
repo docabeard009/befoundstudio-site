@@ -11,3 +11,7 @@
 .areas-m a{display:block;padding:3px 0;text-decoration:none;color:#EFE9DF;opacity:.82}.areas-m a:hover{opacity:1;color:#fff}
 .areas-m .all{grid-column:1/-1;margin-top:14px;padding-top:14px;border-top:1px solid #ffffff1f;color:#C2A878;opacity:1}
 }
+/* Services menu: same look as Areas Served, narrower */
+@media (hover:hover) and (min-width:900px){
+.svcs .areas-m{width:min(640px,88vw);grid-template-columns:repeat(3,minmax(0,1fr))}
+}
