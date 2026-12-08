@@ -25,3 +25,155 @@
   for = "/assets/video/*"
   [headers.values]
     Cache-Control = "public, max-age=2592000"
+
+# Town guides removed 2026-12-08: send each to its county page
+[[redirects]]
+  from = "/new-jersey/toms-river/*"
+  to = "/new-jersey/ocean-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/toms-river"
+  to = "/new-jersey/ocean-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/brick/*"
+  to = "/new-jersey/ocean-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/brick"
+  to = "/new-jersey/ocean-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/morristown/*"
+  to = "/new-jersey/morris-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/morristown"
+  to = "/new-jersey/morris-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/parsippany/*"
+  to = "/new-jersey/morris-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/parsippany"
+  to = "/new-jersey/morris-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/freehold/*"
+  to = "/new-jersey/monmouth-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/freehold"
+  to = "/new-jersey/monmouth-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/cherry-hill/*"
+  to = "/new-jersey/camden-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/cherry-hill"
+  to = "/new-jersey/camden-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/edison/*"
+  to = "/new-jersey/middlesex-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/edison"
+  to = "/new-jersey/middlesex-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/princeton/*"
+  to = "/new-jersey/mercer-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/princeton"
+  to = "/new-jersey/mercer-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/hackensack/*"
+  to = "/new-jersey/bergen-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/hackensack"
+  to = "/new-jersey/bergen-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/wayne/*"
+  to = "/new-jersey/passaic-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/wayne"
+  to = "/new-jersey/passaic-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/bridgewater/*"
+  to = "/new-jersey/somerset-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/bridgewater"
+  to = "/new-jersey/somerset-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/vineland/*"
+  to = "/new-jersey/cumberland-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/vineland"
+  to = "/new-jersey/cumberland-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/flemington/*"
+  to = "/new-jersey/hunterdon-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/flemington"
+  to = "/new-jersey/hunterdon-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/newton/*"
+  to = "/new-jersey/sussex-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/newton"
+  to = "/new-jersey/sussex-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/phillipsburg/*"
+  to = "/new-jersey/warren-county/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/phillipsburg"
+  to = "/new-jersey/warren-county/"
+  status = 301
+
