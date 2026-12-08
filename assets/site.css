@@ -21,6 +21,8 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,se
 .nav .wrap{display:flex;align-items:center;gap:28px;padding:16px max(6vw,18px);flex-wrap:wrap;max-width:none}
 .logo{font:600 26px "Cormorant Garamond",serif;letter-spacing:.22em;text-decoration:none;display:flex;align-items:center}
 .logo .o{display:inline-grid;place-items:center;width:.72em;height:.72em;border-radius:50%;border:1.5px solid var(--org);margin:0 .2em 0 .1em}
+@media(max-width:480px){.nav .logo{font-size:21px}.nav .btn{padding:0 14px;font-size:14px;min-height:40px}}
+.logo .st{font-style:italic;font-weight:500;letter-spacing:.04em;margin-left:.42em;color:var(--champ,#C2A878)}
 .logo .o::after{content:"";width:4px;height:4px;border-radius:50%;background:var(--org)}
 .nav nav{display:flex;gap:28px;margin-left:auto;flex-wrap:wrap;font-size:15px;letter-spacing:.04em}
 .nav nav a{text-decoration:none;opacity:.78;transition:opacity .3s}.nav nav a:hover,.nav nav a[aria-current]{opacity:1}
