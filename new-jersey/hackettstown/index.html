@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SHL93F9771"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SHL93F9771');</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hackettstown NJ Website Design, Local SEO & Lead Generation | FOUND Studio</title>
@@ -111,7 +114,7 @@
 document.querySelectorAll("form.enq").forEach(f=>f.addEventListener("submit",async e=>{
   e.preventDefault();const m=f.querySelector(".msg");m.textContent="Sending…";
   try{const r=await fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()});
-    if(!r.ok)throw 0;f.reset();m.textContent="Thank you — you'll hear back within one business day.";}
+    if(!r.ok)throw 0;if(window.gtag)gtag('event','generate_lead',{form_name:f.getAttribute('name')||'contact',page_path:location.pathname});f.reset();m.textContent="Thank you — you'll hear back within one business day.";}
   catch(_){m.textContent="Something went wrong. Please try again, or use the form on our home page."}
 }));
 </script>
