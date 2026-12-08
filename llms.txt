@@ -33,6 +33,9 @@ Conversation, then in-house design and build, launch with analytics and listings
 ## Free lead audit
 - https://befoundstudio.co/free-lead-audit/ : free, no-obligation review for New Jersey service businesses. A person checks Google Maps ranking, AI assistant answers (ChatGPT, Gemini, Google AI), the website on a phone, the Google Business Profile, and lead leaks, then sends a short list of fixes ranked by likely calls.
 
+## Google visibility checker
+- https://befoundstudio.co/google-visibility-checker/ : free tool for New Jersey service businesses. Enter a business name, town and up to three services; it runs those Google business searches and shows where the business ranks in each (top 20) and the top five competitors. Results are a snapshot.
+
 ## Service pages
 - Lead generation websites: https://befoundstudio.co/services/lead-generation-websites/
 - Website rebuilds for sites that don't convert: https://befoundstudio.co/services/website-redesign/

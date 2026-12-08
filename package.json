@@ -1,0 +1,9 @@
+{
+  "name": "befoundstudio-site",
+  "private": true,
+  "type": "module",
+  "description": "FOUND Studio static site. Dependencies here are only for the Netlify Functions in netlify/functions/.",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12"
+  }
+}
