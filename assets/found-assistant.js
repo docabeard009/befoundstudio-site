@@ -5,8 +5,7 @@
   // "https://calendar.google.com/calendar/appointments/schedules/AcZssZ0xczQ7jf_jsUG4kw09JFzG8GkWlIB1414U-1j2-TP2Js5Q0GocSYBYqdNhMIVCdM_7He-_p44N"
   const BOOKING_URL = ""; // studioleadsnj@gmail.com, 30 min (short link: https://calendar.app.google/TLtsTo278KHrRzSk8)
   const MINUTES = 30;
-  const SHOW_AFTER_MS = 20000;   // or after the visitor scrolls 40% of the page
-  const SNOOZE_DAYS = 3;         // hide the pop-up this long after it's closed
+  const SHOW_AFTER_MS = 800;     // pop-up appears right away and stays until the visitor closes it
   const CHAT = true;
 
   if (window.__foundAssistant) return; window.__foundAssistant = 1;
@@ -74,17 +73,17 @@
 
   const wrap = document.createElement("div");
   wrap.innerHTML = `
-<div class="fa-card" role="dialog" aria-label="Book a call with Dan" aria-hidden="true">
+<div class="fa-card" role="dialog" aria-label="Talk to Dan" aria-hidden="true">
   <button class="fa-x" type="button" aria-label="Close">&times;</button>
   <div class="fa-who">${AV}<div><b>Dan Dougherty</b><span>Founder, FOUND Studio</span></div></div>
-  <h3>Book a free ${MINUTES}-minute call</h3>
+  <h3>${BOOKING_URL ? `Book a free ${MINUTES}-minute call` : "Let's get your phone ringing"}</h3>
   <p>See how we can get your phone ringing. Your site is live in one week, and you don't pay until it brings you your first call.</p>
   ${BOOKING_URL ? `<div class="fa-days">${dayBtns}</div><button class="fa-go" type="button" data-book>Schedule your call</button>` : `<a class="fa-go" href="/#contact" style="text-align:center;text-decoration:none">Send an enquiry</a>`}
   ${CHAT ? `<button class="fa-alt" type="button" data-chat>Or ask a question</button>` : ""}
 </div>
-<button class="fa-pill" type="button" aria-label="Questions or book a call"><img src="/assets/img/dan-dougherty.webp" alt="">Questions? Book a call</button>
+<button class="fa-pill" type="button" aria-label="Questions or send an enquiry"><img src="/assets/img/dan-dougherty.webp" alt="">${BOOKING_URL ? "Questions? Book a call" : "Questions? Send an enquiry"}</button>
 ${CHAT ? `<div class="fa-chat" role="dialog" aria-label="Questions and answers">
-  <div class="fa-ch">${AV}<div><b>Questions &amp; answers</b><span>Ask anything, or book a call with Dan</span></div><button class="fa-x" type="button" aria-label="Close">&times;</button></div>
+  <div class="fa-ch">${AV}<div><b>Questions &amp; answers</b><span>${BOOKING_URL ? "Ask anything, or book a call with Dan" : "Ask anything, or send Dan an enquiry"}</span></div><button class="fa-x" type="button" aria-label="Close">&times;</button></div>
   <div class="fa-body" aria-live="polite"></div>
   <form class="fa-in"><input type="text" maxlength="600" placeholder="Ask anything…" aria-label="Your question"><input name="website_url" tabindex="-1" autocomplete="off" style="display:none"><button type="submit">Ask</button></form>
   <div class="fa-note">Typed questions are answered by AI and can be wrong; Dan will confirm anything important on a call.</div>
@@ -98,7 +97,7 @@ ${BOOKING_URL ? `<div class="fa-modal" role="dialog" aria-label="Book a call"><d
   const showCard = (auto) => { if (chat && chat.classList.contains("on")) return; card.classList.add("on"); card.setAttribute("aria-hidden", "false"); pill.classList.remove("on"); if (auto) ev("booking_popup_shown"); };
   const toPill = () => { hideCard(); if (!chat || !chat.classList.contains("on")) pill.classList.add("on"); };
 
-  $(".fa-card .fa-x").onclick = () => { ls.set("fa_snooze", String(Date.now())); toPill(); ev("booking_popup_closed"); };
+  $(".fa-card .fa-x").onclick = () => { try { sessionStorage.setItem("fa_closed", "1") } catch {} toPill(); ev("booking_popup_closed"); };
   pill.onclick = () => (CHAT ? openChat() : showCard());
   wrap.querySelectorAll(".fa-days button").forEach((b) => (b.onclick = () => { wrap.querySelectorAll(".fa-days button").forEach((x) => x.classList.remove("sel")); b.classList.add("sel"); }));
 
@@ -116,13 +115,11 @@ ${BOOKING_URL ? `<div class="fa-modal" role="dialog" aria-label="Book a call"><d
   document.addEventListener("click", (e) => { const a = e.target.closest('a[href$="#book"]'); if (a && !wrap.contains(a)) { e.preventDefault(); openBooking("link"); } });
 
   // When to show the pop-up
-  const snoozed = Date.now() - Number(ls.get("fa_snooze") || 0) < SNOOZE_DAYS * 864e5;
-  if (snoozed) pill.classList.add("on");
-  else {
-    let shown = false; const go = () => { if (shown) return; shown = true; removeEventListener("scroll", onScroll); showCard(true); };
-    const onScroll = () => { if (scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight) > 0.4) go(); };
-    addEventListener("scroll", onScroll, { passive: true }); setTimeout(go, SHOW_AFTER_MS);
-  }
+  // Show the pop-up right away; once closed it stays closed for the rest of the visit
+  let closed = false; try { closed = sessionStorage.getItem("fa_closed") === "1" } catch {}
+  if (closed) pill.classList.add("on");
+  else setTimeout(() => showCard(true), SHOW_AFTER_MS);
+
 
   // Questions & answers
   const QA = [
@@ -140,7 +137,7 @@ ${BOOKING_URL ? `<div class="fa-modal" role="dialog" aria-label="Book a call"><d
       `<p>Hackettstown Junk Removal brings in 40 to 50 leads a month, and Lakeland Surveying on the Jersey Shore brings in 50 to 70. Those are calls, texts and emails that belong to the business and are never shared.</p><p><a href="/work/lakeland-surveying/">Lakeland case study</a> · <a href="/work/hackettstown-junk-removal/">Junk removal case study</a></p>`],
   ];
   const body = chat.querySelector(".fa-body"), form = chat.querySelector(".fa-in"), inp = form.querySelector('input[type=text]');
-  const actions = `<button class="fa-go" type="button" data-book>${BOOKING_URL ? `Book a free ${MINUTES}-minute call` : "Ask Dan for a free call"}</button><button class="fa-more" type="button" data-home>Ask another question</button>`;
+  const actions = `<button class="fa-go" type="button" data-book>${BOOKING_URL ? `Book a free ${MINUTES}-minute call` : "Send an enquiry"}</button><button class="fa-more" type="button" data-home>Ask another question</button>`;
   const fmt = (t) => linkify(t).split(/(?:<br>){2,}/).map((x) => `<p>${x}</p>`).join("");
   let asked = 0;
   function home() {
@@ -170,7 +167,7 @@ ${BOOKING_URL ? `<div class="fa-modal" role="dialog" aria-label="Book a call"><d
     try {
       const r = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ messages: [{ role: "user", content: text }], website_url: form.website_url.value }) });
       const j = await r.json().catch(() => ({}));
-      show(text, fmt(j.reply || j.error || "Sorry, something went wrong. You can book a call with Dan instead."));
-    } catch { show(text, "<p>Sorry, I couldn't connect. You can book a call with Dan instead.</p>"); }
+      show(text, fmt(j.reply || j.error || "Sorry, something went wrong. You can send Dan an enquiry instead."));
+    } catch { show(text, "<p>Sorry, I couldn't connect. You can send Dan an enquiry instead.</p>"); }
   };
 })();
