@@ -33,7 +33,11 @@ const b64u = (b) => Buffer.from(b).toString("base64url");
 let token = null;
 async function accessToken() {
   if (token && token.exp > Date.now() + 60e3) return token.value;
-  const sa = JSON.parse(process.env.GOOGLE_SERVICE_ACCOUNT_JSON);
+  let sa;
+  try { sa = JSON.parse(process.env.GOOGLE_SERVICE_ACCOUNT_JSON.trim()); }
+  catch { throw new Error("GOOGLE_SERVICE_ACCOUNT_JSON must be the whole contents of the service account .json key file"); }
+  if (!sa.client_email || !sa.private_key) throw new Error("GOOGLE_SERVICE_ACCOUNT_JSON is missing client_email or private_key");
+  sa.private_key = sa.private_key.replace(/\\n/g, "\n");
   const now = Math.floor(Date.now() / 1000);
   const claims = { iss: sa.client_email, scope: "https://www.googleapis.com/auth/calendar", aud: "https://oauth2.googleapis.com/token", iat: now, exp: now + 3600 };
   const unsigned = b64u(JSON.stringify({ alg: "RS256", typ: "JWT" })) + "." + b64u(JSON.stringify(claims));
