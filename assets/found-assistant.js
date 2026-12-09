@@ -1,15 +1,13 @@
-/* FOUND Studio: "book a call" pop-up and question-and-answer box, on every page.
-   Set BOOKING_URL to Dan's Google Calendar appointment schedule booking page. */
+/* FOUND Studio: "book a call" pop-up, booking straight into Dan's Google Calendar (/api/booking),
+   and a question-and-answer box (/api/chat), on every page.
+   If online booking is off or unavailable, every booking button falls back to the enquiry form. */
 (() => {
-  // Paused 2026-12-09: Google shows "Appointment not found" to the public. Put the URL back to turn the calendar on again:
-  // "https://calendar.google.com/calendar/appointments/schedules/AcZssZ0xczQ7jf_jsUG4kw09JFzG8GkWlIB1414U-1j2-TP2Js5Q0GocSYBYqdNhMIVCdM_7He-_p44N"
-  const BOOKING_URL = ""; // studioleadsnj@gmail.com, 30 min (short link: https://calendar.app.google/TLtsTo278KHrRzSk8)
+  const BOOKING_API = "/api/booking";
   const MINUTES = 30;
   const SHOW_AFTER_MS = 800;     // pop-up appears right away and stays until the visitor closes it
   const CHAT = true;
 
   if (window.__foundAssistant) return; window.__foundAssistant = 1;
-  const ls = { get: (k) => { try { return localStorage.getItem(k) } catch { return null } }, set: (k, v) => { try { localStorage.setItem(k, v) } catch {} } };
   const ev = (name, p) => { if (window.gtag) gtag("event", name, Object.assign({ page_path: location.pathname }, p || {})) };
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const linkify = (s) => esc(s).replace(/https:\/\/befoundstudio\.co(\/[\w\-\/#]*)?/g, (u) => `<a href="${u}">${u.replace("https://", "")}</a>`).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\n/g, "<br>");
@@ -59,67 +57,174 @@
 .fa-note{font-size:11.5px;color:#7a8794;padding:6px 14px 8px;background:#fff}
 .fa-modal{position:fixed;inset:0;z-index:70;background:#071d31b3;display:none;align-items:center;justify-content:center;padding:16px}
 .fa-modal.on{display:flex}
-.fa-mb{background:#fff;width:min(980px,100%);height:min(760px,100%);display:flex;flex-direction:column}
-.fa-mh{display:flex;align-items:center;padding:10px 14px;border-bottom:1px solid var(--l);font-size:14px;gap:12px}
-.fa-mh a{color:var(--n)}.fa-mh .fa-x{position:static;margin-left:auto}
-.fa-mb iframe{flex:1;border:0;width:100%}
+.fa-bk{background:#FFFDF9;width:min(560px,100%);max-height:min(720px,100%);display:flex;flex-direction:column;box-shadow:0 18px 50px #071d3155}
+.fa-bh{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--d);color:#EFE9DF}
+.fa-bh .fa-av,.fa-bh .fa-av img{width:40px;height:40px}.fa-bh .fa-av i{display:none}
+.fa-bh b{display:block;font:500 20px "Cormorant Garamond",serif}.fa-bh span{font-size:13px;color:#b3c1cd}
+.fa-bh .fa-x{position:static;margin-left:auto;color:#EFE9DF}
+.fa-bb{overflow:auto;padding:18px 20px 20px;font-size:15px;line-height:1.5}
+.fa-bb h4{font:500 22px/1.2 "Cormorant Garamond",Georgia,serif;margin:0 0 10px}
+.fa-bb .fa-days{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:64px;overflow-x:auto;padding-bottom:4px}
+.fa-times{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin:6px 0 4px}
+.fa-times button{background:#fff;border:1px solid var(--o);color:var(--n);padding:11px 0;font:500 15px Jost,sans-serif;cursor:pointer}
+.fa-times button:hover{background:#fdf1e6}
+.fa-tz{font-size:13px;color:#6b7885;margin:0 0 12px}
+.fa-bk form{display:grid;gap:10px;margin:0;padding:0;background:none;box-shadow:none;border:0;max-width:none}
+.fa-bk label{display:grid;gap:4px;font-size:13.5px;color:#4a5866;margin:0}
+.fa-bk input,.fa-bk textarea{font:15px Jost,sans-serif;padding:11px 12px;border:1px solid var(--l);background:#fff;color:var(--n);margin:0;width:100%;box-sizing:border-box;min-height:0;border-radius:0;box-shadow:none}
+.fa-bk textarea{height:72px;resize:vertical}
+.fa-err{color:#b3261e;font-size:14px;min-height:0;margin:0}
+.fa-pick{background:#F2EDE4;padding:10px 14px;margin:0 0 14px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.fa-pick button,.fa-link{background:none;border:0;padding:0;color:var(--n);text-decoration:underline;cursor:pointer;font:14px Jost,sans-serif}
+.fa-done{text-align:center;padding:10px 0}.fa-done p{margin:0 0 12px}.fa-done a{color:var(--o)}
+.fa-ok{width:54px;height:54px;border-radius:50%;background:#3fb950;color:#fff;font-size:30px;line-height:54px;margin:0 auto 12px}
+@media(max-width:640px){.fa-modal{padding:0;align-items:stretch}.fa-bk{width:100%;max-height:none;height:100%}}
 @media(max-width:760px){.fa-card,.fa-pill,.fa-chat{right:12px;bottom:calc(84px + env(safe-area-inset-bottom))}.fa-card{padding:20px}.fa-chat{height:calc(100vh - 140px)}}
 @media(prefers-reduced-motion:reduce){.fa-card{transition:none}}`;
   const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
   const AV = '<span class="fa-av"><img src="/assets/img/dan-dougherty.webp" alt="" width="52" height="52" loading="lazy"><i></i></span>';
-  const days = []; for (let d = new Date(), n = 0; days.length < 5 && n < 14; n++) { d.setDate(d.getDate() + 1); if (d.getDay() % 6) days.push(new Date(d)); }
-  const dayBtns = days.map((d, i) => `<button type="button" class="${i ? "" : "sel"}" data-day="${d.toISOString().slice(0, 10)}">${d.toLocaleDateString("en-US", { weekday: "short" })}<b>${String(d.getDate()).padStart(2, "0")}</b></button>`).join("");
+  let canBook = false, slots = [], tz = "America/New_York", pick = null;
+  const T = { // wording that depends on whether online booking is working
+    h3: () => (canBook ? `Book a free ${MINUTES}-minute call` : "Let's get your phone ringing"),
+    pill: () => (canBook ? "Questions? Book a call" : "Questions? Send an enquiry"),
+    sub: () => (canBook ? "Ask anything, or book a call with Dan" : "Ask anything, or send Dan an enquiry"),
+    btn: () => (canBook ? `Book a free ${MINUTES}-minute call` : "Send an enquiry"),
+  };
+  const dayKey = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: tz, year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
+  const fmt = (d, o) => new Intl.DateTimeFormat("en-US", Object.assign({ timeZone: tz }, o)).format(d);
+  const byDay = () => { const m = new Map(); slots.forEach((iso) => { const d = new Date(iso), k = dayKey(d); if (!m.has(k)) m.set(k, []); m.get(k).push(d); }); return m; };
+  const chips = (keys, sel) => keys.map((k) => { const d = byDay().get(k)[0]; return `<button type="button" class="${k === sel ? "sel" : ""}" data-day="${k}">${fmt(d, { weekday: "short" })}<b>${fmt(d, { day: "2-digit" })}</b></button>`; }).join("");
 
   const wrap = document.createElement("div");
   wrap.innerHTML = `
 <div class="fa-card" role="dialog" aria-label="Talk to Dan" aria-hidden="true">
   <button class="fa-x" type="button" aria-label="Close">&times;</button>
   <div class="fa-who">${AV}<div><b>Dan Dougherty</b><span>Founder, FOUND Studio</span></div></div>
-  <h3>${BOOKING_URL ? `Book a free ${MINUTES}-minute call` : "Let's get your phone ringing"}</h3>
+  <h3></h3>
   <p>See how we can get your phone ringing. Your site is live in one week, and you don't pay until it brings you your first call.</p>
-  ${BOOKING_URL ? `<div class="fa-days">${dayBtns}</div><button class="fa-go" type="button" data-book>Schedule your call</button>` : `<a class="fa-go" href="/#contact" style="text-align:center;text-decoration:none">Send an enquiry</a>`}
+  <div class="fa-cta"></div>
   ${CHAT ? `<button class="fa-alt" type="button" data-chat>Or ask a question</button>` : ""}
 </div>
-<button class="fa-pill" type="button" aria-label="Questions or send an enquiry"><img src="/assets/img/dan-dougherty.webp" alt="">${BOOKING_URL ? "Questions? Book a call" : "Questions? Send an enquiry"}</button>
+<button class="fa-pill" type="button" aria-label="Questions or book a call"><img src="/assets/img/dan-dougherty.webp" alt=""><span></span></button>
 ${CHAT ? `<div class="fa-chat" role="dialog" aria-label="Questions and answers">
-  <div class="fa-ch">${AV}<div><b>Questions &amp; answers</b><span>${BOOKING_URL ? "Ask anything, or book a call with Dan" : "Ask anything, or send Dan an enquiry"}</span></div><button class="fa-x" type="button" aria-label="Close">&times;</button></div>
+  <div class="fa-ch">${AV}<div><b>Questions &amp; answers</b><span class="fa-sub"></span></div><button class="fa-x" type="button" aria-label="Close">&times;</button></div>
   <div class="fa-body" aria-live="polite"></div>
   <form class="fa-in"><input type="text" maxlength="600" placeholder="Ask anything…" aria-label="Your question"><input name="website_url" tabindex="-1" autocomplete="off" style="display:none"><button type="submit">Ask</button></form>
   <div class="fa-note">Typed questions are answered by AI and can be wrong; Dan will confirm anything important on a call.</div>
 </div>` : ""}
-${BOOKING_URL ? `<div class="fa-modal" role="dialog" aria-label="Book a call"><div class="fa-mb"><div class="fa-mh"><b>Book a call with Dan</b><a href="${BOOKING_URL}" target="_blank" rel="noopener">Open in a new tab</a><button class="fa-x" type="button" aria-label="Close">&times;</button></div><iframe title="Booking calendar" loading="lazy"></iframe></div></div>` : ""}`;
+<div class="fa-modal" role="dialog" aria-label="Book a call with Dan"><div class="fa-bk">
+  <div class="fa-bh">${AV}<div><b>Book a free ${MINUTES}-minute call</b><span>Dan Dougherty, FOUND Studio · phone call</span></div><button class="fa-x" type="button" aria-label="Close">&times;</button></div>
+  <div class="fa-bb" aria-live="polite"></div>
+</div></div>`;
   document.body.appendChild(wrap);
 
   const $ = (s) => wrap.querySelector(s);
-  const card = $(".fa-card"), pill = $(".fa-pill"), chat = $(".fa-chat"), modal = $(".fa-modal");
+  const card = $(".fa-card"), pill = $(".fa-pill"), chat = $(".fa-chat"), modal = $(".fa-modal"), bb = $(".fa-bb");
   const hideCard = () => { card.classList.remove("on"); card.setAttribute("aria-hidden", "true"); };
-  const showCard = (auto) => { if (chat && chat.classList.contains("on")) return; card.classList.add("on"); card.setAttribute("aria-hidden", "false"); pill.classList.remove("on"); if (auto) ev("booking_popup_shown"); };
-  const toPill = () => { hideCard(); if (!chat || !chat.classList.contains("on")) pill.classList.add("on"); };
+  const showCard = (auto) => { if ((chat && chat.classList.contains("on")) || modal.classList.contains("on")) return; card.classList.add("on"); card.setAttribute("aria-hidden", "false"); pill.classList.remove("on"); if (auto) ev("booking_popup_shown"); };
+  const toPill = () => { hideCard(); if ((!chat || !chat.classList.contains("on")) && !modal.classList.contains("on")) pill.classList.add("on"); };
+
+  function render() {
+    $(".fa-card h3").textContent = T.h3();
+    pill.querySelector("span").textContent = T.pill();
+    if (chat) chat.querySelector(".fa-sub").textContent = T.sub();
+    wrap.querySelectorAll("[data-book]:not(.fa-keep)").forEach((b) => (b.textContent = T.btn()));
+    const keys = [...byDay().keys()];
+    $(".fa-cta").innerHTML = canBook
+      ? `<div class="fa-days">${chips(keys.slice(0, 5), keys[0])}</div><button class="fa-go fa-keep" type="button" data-book>Schedule your call</button>`
+      : `<a class="fa-go" href="/#contact" data-enquire style="text-align:center;text-decoration:none">Send an enquiry</a>`;
+  }
+  card.addEventListener("click", (e) => { const b = e.target.closest(".fa-days button"); if (b) { card.querySelectorAll(".fa-days button").forEach((x) => x.classList.toggle("sel", x === b)); } });
+
+  // ---- Booking ----
+  const loaded = fetch(BOOKING_API, { headers: { accept: "application/json" } })
+    .then((r) => (r.ok ? r.json() : null))
+    .then((j) => { if (j && Array.isArray(j.slots) && j.slots.length) { slots = j.slots; tz = j.tz || tz; canBook = true; } })
+    .catch(() => {})
+    .finally(render);
+
+  const closeModal = () => { modal.classList.remove("on"); toPill(); };
+  function enquire() { if (chat) chat.classList.remove("on"); hideCard(); pill.classList.add("on"); location.href = "/#contact"; }
+  function openBooking(src, day) {
+    ev("booking_open", { source: src });
+    if (!canBook) return enquire();
+    hideCard(); pill.classList.remove("on"); if (chat) chat.classList.remove("on");
+    modal.classList.add("on"); stepTimes(day);
+  }
+  function stepTimes(day, msg) {
+    const m = byDay(), keys = [...m.keys()];
+    if (!keys.length) { bb.innerHTML = `<h4>No open times right now</h4><p>Please send an enquiry and Dan will get back to you within one business day.</p><button class="fa-go" type="button" data-enquire>Send an enquiry</button>`; return; }
+    const sel = keys.includes(day) ? day : keys[0];
+    bb.innerHTML = `${msg ? `<p class="fa-err">${esc(msg)}</p>` : ""}<h4>Pick a day and time</h4>
+      <div class="fa-days">${chips(keys, sel)}</div>
+      <p class="fa-tz">${esc(fmt(m.get(sel)[0], { weekday: "long", month: "long", day: "numeric" }))} · Eastern Time</p>
+      <div class="fa-times">${m.get(sel).map((d) => `<button type="button" data-slot="${d.toISOString()}">${fmt(d, { hour: "numeric", minute: "2-digit" })}</button>`).join("")}</div>`;
+    const c = bb.querySelector(".fa-days button.sel"); if (c) c.scrollIntoView({ block: "nearest", inline: "nearest" });
+  }
+  const when = (d) => `${fmt(d, { weekday: "long", month: "long", day: "numeric" })} at ${fmt(d, { hour: "numeric", minute: "2-digit" })} ET`;
+  function stepForm(iso, err) {
+    pick = new Date(iso);
+    bb.innerHTML = `<div class="fa-pick"><span><b>${esc(when(pick))}</b><br>${MINUTES}-minute phone call with Dan</span><button type="button" data-back>Change</button></div>
+      <form novalidate>
+        <label>Your name *<input name="name" autocomplete="name" required maxlength="80"></label>
+        <label>Phone number Dan should call *<input name="phone" type="tel" autocomplete="tel" required maxlength="40"></label>
+        <label>Email<input name="email" type="email" autocomplete="email" maxlength="120"></label>
+        <label>Business name and town<input name="business" autocomplete="organization" maxlength="120"></label>
+        <label>Anything Dan should know?<textarea name="note" maxlength="600"></textarea></label>
+        <input name="website_url" tabindex="-1" autocomplete="off" style="display:none">
+        <p class="fa-err">${err ? esc(err) : ""}</p>
+        <button class="fa-go" type="submit">Confirm my call</button>
+      </form>`;
+    bb.querySelector("input[name=name]").focus();
+  }
+  async function submit(form) {
+    const fd = Object.fromEntries(new FormData(form));
+    const errEl = form.querySelector(".fa-err"), btn = form.querySelector("button[type=submit]");
+    if (!fd.name.trim() || fd.phone.replace(/\D/g, "").length < 10) { errEl.textContent = "Please add your name and a phone number Dan can call."; return; }
+    btn.disabled = true; btn.textContent = "Booking…"; errEl.textContent = "";
+    try {
+      const r = await fetch(BOOKING_API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(Object.assign(fd, { start: pick.toISOString(), page: location.pathname })) });
+      const j = await r.json().catch(() => ({}));
+      if (j.taken) { slots = slots.filter((s) => new Date(s).getTime() !== pick.getTime()); render(); return stepTimes(dayKey(pick), j.error); }
+      if (!r.ok || !j.ok) { btn.disabled = false; btn.textContent = "Confirm my call"; errEl.textContent = j.error || "Sorry, booking failed. Please try again."; return; }
+      slots = slots.filter((s) => new Date(s).getTime() !== pick.getTime()); render();
+      ev("booking_complete"); ev("generate_lead", { form_name: "booking" });
+      // Also send it through the site's enquiry form so it lands in Dan's inbox
+      fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: new URLSearchParams({ "form-name": "contact", name: fd.name, email: fd.email, phone: fd.phone, type: "Booked call", message: `Booked a ${MINUTES}-minute call: ${when(pick)}.\nBusiness: ${fd.business || "-"}\n${fd.note || ""}` }).toString() }).catch(() => {});
+      const end = new Date(pick.getTime() + MINUTES * 6e4), z = (d) => d.toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
+      const gcal = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent("Call with Dan, FOUND Studio")}&dates=${z(pick)}/${z(end)}&details=${encodeURIComponent("Dan will call you at " + fd.phone)}`;
+      bb.innerHTML = `<div class="fa-done"><div class="fa-ok">✓</div><h4>You're booked</h4><p><b>${esc(when(pick))}</b></p><p>Dan will call you at ${esc(fd.phone)}. If something comes up, send an enquiry and mention your booking.</p><p><a href="${gcal}" target="_blank" rel="noopener">Add it to your Google Calendar</a></p><button class="fa-go" type="button" data-close>Done</button></div>`;
+    } catch { btn.disabled = false; btn.textContent = "Confirm my call"; errEl.textContent = "Couldn't connect. Please try again."; }
+  }
+  bb.addEventListener("click", (e) => {
+    const t = e.target;
+    const d = t.closest(".fa-days button"); if (d) return stepTimes(d.dataset.day);
+    const sl = t.closest("[data-slot]"); if (sl) return stepForm(sl.dataset.slot);
+    if (t.closest("[data-back]")) return stepTimes(dayKey(pick));
+    if (t.closest("[data-close]")) return closeModal();
+    if (t.closest("[data-enquire]")) { modal.classList.remove("on"); return enquire(); }
+  });
+  bb.addEventListener("submit", (e) => { e.preventDefault(); submit(e.target); });
 
   $(".fa-card .fa-x").onclick = () => { try { sessionStorage.setItem("fa_closed", "1") } catch {} toPill(); ev("booking_popup_closed"); };
   pill.onclick = () => (CHAT ? openChat() : showCard());
-  wrap.querySelectorAll(".fa-days button").forEach((b) => (b.onclick = () => { wrap.querySelectorAll(".fa-days button").forEach((x) => x.classList.remove("sel")); b.classList.add("sel"); }));
+  wrap.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-book]"); if (!b || b.closest(".fa-bb")) return;
+    e.preventDefault(); const sel = card.querySelector(".fa-days button.sel");
+    openBooking(b.closest(".fa-chat") ? "chat" : "popup", sel && sel.dataset.day);
+  });
+  modal.querySelector(".fa-bh .fa-x").onclick = closeModal;
+  modal.onclick = (e) => { if (e.target === modal) closeModal(); };
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") { if (modal.classList.contains("on")) closeModal(); else if (card.classList.contains("on")) $(".fa-card .fa-x").click(); } });
+  // Any link on the site to #book opens booking
+  document.addEventListener("click", (e) => { const a = e.target.closest('a[href$="#book"]'); if (a && !wrap.contains(a)) { e.preventDefault(); loaded.then(() => openBooking("link")); } });
 
-  function openBooking(src) {
-    ev("booking_open", { source: src });
-    if (!BOOKING_URL) { if (chat) chat.classList.remove("on"); pill.classList.add("on"); location.href = "/#contact"; return; }
-    if (innerWidth < 640) { window.open(BOOKING_URL, "_blank", "noopener"); return; }
-    const f = modal.querySelector("iframe"); if (!f.src) f.src = BOOKING_URL + (BOOKING_URL.includes("?") ? "&" : "?") + "gv=true";
-    modal.classList.add("on");
-  }
-  wrap.addEventListener("click", (e) => { const b = e.target.closest("[data-book]"); if (b) { e.preventDefault(); hideCard(); openBooking(b.closest(".fa-chat") ? "chat" : "popup"); } });
-  if (modal) { modal.querySelector(".fa-x").onclick = () => { modal.classList.remove("on"); toPill(); }; modal.onclick = (e) => { if (e.target === modal) { modal.classList.remove("on"); toPill(); } }; }
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") { if (modal && modal.classList.contains("on")) { modal.classList.remove("on"); toPill(); } else if (card.classList.contains("on")) $(".fa-card .fa-x").click(); } });
-  // Any link on the site to #book opens the booking calendar
-  document.addEventListener("click", (e) => { const a = e.target.closest('a[href$="#book"]'); if (a && !wrap.contains(a)) { e.preventDefault(); openBooking("link"); } });
-
-  // When to show the pop-up
-  // Show the pop-up right away; once closed it stays closed for the rest of the visit
+  // Show the pop-up right away (once times have loaded, at most ~2.5s); once closed it stays closed for the rest of the visit
   let closed = false; try { closed = sessionStorage.getItem("fa_closed") === "1" } catch {}
+  render();
   if (closed) pill.classList.add("on");
-  else setTimeout(() => showCard(true), SHOW_AFTER_MS);
-
+  else { let done = false; const go = () => { if (!done) { done = true; showCard(true); } }; setTimeout(() => loaded.then(go), SHOW_AFTER_MS); setTimeout(go, 2500); }
 
   // Questions & answers
   const QA = [
@@ -137,8 +242,8 @@ ${BOOKING_URL ? `<div class="fa-modal" role="dialog" aria-label="Book a call"><d
       `<p>Hackettstown Junk Removal brings in 40 to 50 leads a month, and Lakeland Surveying on the Jersey Shore brings in 50 to 70. Those are calls, texts and emails that belong to the business and are never shared.</p><p><a href="/work/lakeland-surveying/">Lakeland case study</a> · <a href="/work/hackettstown-junk-removal/">Junk removal case study</a></p>`],
   ];
   const body = chat.querySelector(".fa-body"), form = chat.querySelector(".fa-in"), inp = form.querySelector('input[type=text]');
-  const actions = `<button class="fa-go" type="button" data-book>${BOOKING_URL ? `Book a free ${MINUTES}-minute call` : "Send an enquiry"}</button><button class="fa-more" type="button" data-home>Ask another question</button>`;
-  const fmt = (t) => linkify(t).split(/(?:<br>){2,}/).map((x) => `<p>${x}</p>`).join("");
+  const actions = () => `<button class="fa-go" type="button" data-book>${T.btn()}</button><button class="fa-more" type="button" data-home>Ask another question</button>`;
+  const para = (t) => linkify(t).split(/(?:<br>){2,}/).map((x) => `<p>${x}</p>`).join("");
   let asked = 0;
   function home() {
     body.innerHTML = `<p class="fa-intro">Pick a common question, or type your own below.</p>` +
@@ -146,7 +251,7 @@ ${BOOKING_URL ? `<div class="fa-modal" role="dialog" aria-label="Book a call"><d
     body.scrollTop = 0;
   }
   function show(q, html, wait) {
-    body.innerHTML = `<button class="fa-back" type="button" data-home>&larr; All questions</button><h4>${esc(q)}</h4><div class="fa-ans${wait ? " wait" : ""}">${html}</div>` + (wait ? "" : actions);
+    body.innerHTML = `<button class="fa-back" type="button" data-home>&larr; All questions</button><h4>${esc(q)}</h4><div class="fa-ans${wait ? " wait" : ""}">${html}</div>` + (wait ? "" : actions());
     body.scrollTop = 0;
   }
   function openChat() {
@@ -167,7 +272,7 @@ ${BOOKING_URL ? `<div class="fa-modal" role="dialog" aria-label="Book a call"><d
     try {
       const r = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ messages: [{ role: "user", content: text }], website_url: form.website_url.value }) });
       const j = await r.json().catch(() => ({}));
-      show(text, fmt(j.reply || j.error || "Sorry, something went wrong. You can send Dan an enquiry instead."));
-    } catch { show(text, "<p>Sorry, I couldn't connect. You can send Dan an enquiry instead.</p>"); }
+      show(text, para(j.reply || j.error || "Sorry, something went wrong. You can book a call or send an enquiry instead."));
+    } catch { show(text, "<p>Sorry, I couldn't connect. You can book a call or send an enquiry instead.</p>"); }
   };
 })();
