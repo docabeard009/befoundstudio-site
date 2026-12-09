@@ -1,4 +1,4 @@
-/* FOUND Studio: "book a call" pop-up and chat assistant, on every page.
+/* FOUND Studio: "book a call" pop-up and question-and-answer box, on every page.
    Set BOOKING_URL to Dan's Google Calendar appointment schedule booking page. */
 (() => {
   const BOOKING_URL = "https://calendar.google.com/calendar/appointments/schedules/AcZssZ0xczQ7jf_jsUG4kw09JFzG8GkWlIB1414U-1j2-TP2Js5Q0GocSYBYqdNhMIVCdM_7He-_p44N"; // studioleadsnj@gmail.com, 30 min (short link: https://calendar.app.google/TLtsTo278KHrRzSk8)
@@ -40,13 +40,20 @@
 .fa-ch .fa-av,.fa-ch .fa-av img{width:40px;height:40px}.fa-ch .fa-av i{border-color:var(--d)}
 .fa-ch b{display:block;font:500 19px "Cormorant Garamond",serif}.fa-ch span{font-size:13px;color:#b3c1cd}
 .fa-ch .fa-x{position:static;margin-left:auto;color:#EFE9DF}
-.fa-log{flex:1;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.5}
-.fa-m{max-width:86%;padding:10px 14px;background:#F2EDE4}.fa-m a{color:var(--o)}
-.fa-m.me{align-self:flex-end;background:var(--n);color:#EFE9DF}
-.fa-m.wait{color:#5b6977;font-style:italic}
-.fa-m .fa-go{margin-top:10px;padding:10px;font-size:15px}
+.fa-ch .fa-av i{display:none}
+.fa-body{flex:1;overflow:auto;padding:16px;font-size:15px;line-height:1.55}
+.fa-intro{margin:0 0 12px;color:#4a5866}
+.fa-q{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--l);padding:11px 14px;margin:0 0 8px;cursor:pointer;font:500 15px/1.35 Jost,sans-serif;color:var(--n)}
+.fa-q:hover{border-color:var(--o)}
+.fa-q small{display:block;font-weight:400;font-size:13px;color:#6b7885;margin-top:2px}
+.fa-back{background:none;border:0;padding:0;margin:0 0 12px;color:#5b6977;font:400 14px Jost,sans-serif;cursor:pointer;text-decoration:underline}
+.fa-body h4{font:500 22px/1.2 "Cormorant Garamond",Georgia,serif;margin:0 0 10px;color:var(--n)}
+.fa-ans{background:#F2EDE4;padding:14px 16px;margin-bottom:14px}.fa-ans a{color:var(--o)}.fa-ans p{margin:0 0 10px}.fa-ans p:last-child{margin:0}
+.fa-ans.wait{color:#5b6977;font-style:italic}
+.fa-body .fa-go{padding:12px;font-size:15px;margin-bottom:8px}
+.fa-more{display:block;width:100%;background:#fff;border:1px solid var(--l);padding:11px;font:400 15px Jost,sans-serif;color:var(--n);cursor:pointer}
 .fa-chat form.fa-in{display:flex;border-top:1px solid var(--l);margin:0;padding:0;gap:0;background:#fff;max-width:none;box-shadow:none;border-left:0;border-right:0;border-bottom:0}
-.fa-chat .fa-in textarea{flex:1;border:0;resize:none;padding:14px;margin:0;font:15px/1.4 Jost,sans-serif;height:54px;min-height:0;background:#fff;color:var(--n);box-shadow:none;outline-offset:-2px}
+.fa-chat .fa-in input[type=text]{flex:1;border:0;padding:14px;margin:0;font:15px/1.4 Jost,sans-serif;height:52px;min-height:0;background:#fff;color:var(--n);box-shadow:none;outline-offset:-2px;width:auto;max-width:none}
 .fa-chat .fa-in button{margin:0;border:0;background:var(--o);color:#fff;padding:0 18px;font:500 15px Jost,sans-serif;cursor:pointer}
 .fa-note{font-size:11.5px;color:#7a8794;padding:6px 14px 8px;background:#fff}
 .fa-modal{position:fixed;inset:0;z-index:70;background:#071d31b3;display:none;align-items:center;justify-content:center;padding:16px}
@@ -73,12 +80,12 @@
   ${BOOKING_URL ? `<div class="fa-days">${dayBtns}</div><button class="fa-go" type="button" data-book>Schedule your call</button>` : `<a class="fa-go" href="/#contact" style="text-align:center;text-decoration:none">Send an enquiry</a>`}
   ${CHAT ? `<button class="fa-alt" type="button" data-chat>Or ask a question</button>` : ""}
 </div>
-<button class="fa-pill" type="button" aria-label="Chat with FOUND Studio or book a call"><img src="/assets/img/dan-dougherty.webp" alt="">Questions? Book a call</button>
-${CHAT ? `<div class="fa-chat" role="dialog" aria-label="Chat with FOUND Studio">
-  <div class="fa-ch">${AV}<div><b>FOUND Studio</b><span>Ask anything, or book a call with Dan</span></div><button class="fa-x" type="button" aria-label="Close chat">&times;</button></div>
-  <div class="fa-log" aria-live="polite"></div>
-  <form class="fa-in"><textarea rows="1" maxlength="1500" placeholder="Type your question…" aria-label="Your message"></textarea><input name="website_url" tabindex="-1" autocomplete="off" style="display:none"><button type="submit">Send</button></form>
-  <div class="fa-note">AI assistant. Answers can be wrong; Dan will confirm anything important on a call.</div>
+<button class="fa-pill" type="button" aria-label="Questions or book a call"><img src="/assets/img/dan-dougherty.webp" alt="">Questions? Book a call</button>
+${CHAT ? `<div class="fa-chat" role="dialog" aria-label="Questions and answers">
+  <div class="fa-ch">${AV}<div><b>Questions &amp; answers</b><span>Ask anything, or book a call with Dan</span></div><button class="fa-x" type="button" aria-label="Close">&times;</button></div>
+  <div class="fa-body" aria-live="polite"></div>
+  <form class="fa-in"><input type="text" maxlength="600" placeholder="Ask anything…" aria-label="Your question"><input name="website_url" tabindex="-1" autocomplete="off" style="display:none"><button type="submit">Ask</button></form>
+  <div class="fa-note">Typed questions are answered by AI and can be wrong; Dan will confirm anything important on a call.</div>
 </div>` : ""}
 ${BOOKING_URL ? `<div class="fa-modal" role="dialog" aria-label="Book a call"><div class="fa-mb"><div class="fa-mh"><b>Book a call with Dan</b><a href="${BOOKING_URL}" target="_blank" rel="noopener">Open in a new tab</a><button class="fa-x" type="button" aria-label="Close">&times;</button></div><iframe title="Booking calendar" loading="lazy"></iframe></div></div>` : ""}`;
   document.body.appendChild(wrap);
@@ -115,40 +122,53 @@ ${BOOKING_URL ? `<div class="fa-modal" role="dialog" aria-label="Book a call"><d
     addEventListener("scroll", onScroll, { passive: true }); setTimeout(go, SHOW_AFTER_MS);
   }
 
-  // Chat
-  if (!CHAT) return;
-  const log = chat.querySelector(".fa-log"), form = chat.querySelector(".fa-in"), ta = form.querySelector("textarea");
-  let history = []; try { history = JSON.parse(sessionStorage.getItem("fa_chat") || "[]"); } catch {}
-  const save = () => { try { sessionStorage.setItem("fa_chat", JSON.stringify(history.slice(-16))); } catch {} };
-  const add = (role, text, book) => {
-    const d = document.createElement("div"); d.className = "fa-m" + (role === "user" ? " me" : "");
-    d.innerHTML = role === "user" ? esc(text).replace(/\n/g, "<br>") : linkify(text) + (book ? `<button class="fa-go" type="button" data-book>Book a ${MINUTES}-minute call</button>` : "");
-    log.appendChild(d); log.scrollTop = log.scrollHeight; return d;
-  };
+  // Questions & answers
+  const QA = [
+    ["How much does a website cost?", "Why there's no price list",
+      `<p>Every site is sized to the business, so we don't publish a price list. FOUND is a lean studio with little overhead, so our sites usually cost less than a typical agency's.</p><p>And you don't pay anything until your new site brings you its first phone call. Dan can give you a straight number on a free call.</p><p><a href="/answers/how-much-does-a-lead-generation-website-cost/">What lead generation websites cost in general</a></p>`],
+    ["How fast can my site be live?", "The one-week promise",
+      `<p>One week. After a short conversation about your business, we design, write and build the site in-house and launch it within a week, with analytics and your listings set up.</p><p>You don't pay until the new site brings you your first phone call.</p>`],
+    ["Why isn't my website getting calls?", "The usual leaks",
+      `<p>Usually it's one of a few things: Google doesn't show the site for the searches your customers use, the site is slow or clumsy on a phone, or it doesn't make calling, texting or asking for a quote easy.</p><p>Our <a href="/free-lead-audit/">free lead audit</a> checks all of it and sends you a short list of fixes. <a href="/answers/why-isnt-my-website-getting-calls/">Read the full answer</a></p>`],
+    ["Where do I rank on Google right now?", "Free checker",
+      `<p>Run our free <a href="/google-visibility-checker/">Google Visibility Checker</a>. Enter your business, your town and up to three services, and it shows where you rank in each search and who's ahead of you.</p><p><a href="/answers/how-to-rank-in-the-google-map-pack/">How to get into the Google map pack</a></p>`],
+    ["Do you work in my area?", "Anywhere in New Jersey",
+      `<p>Yes. We're based in Hackettstown and serve all of New Jersey, from South Jersey to North Jersey.</p><p><a href="/new-jersey/">Find your county</a></p>`],
+    ["What results have your sites had?", "Real numbers",
+      `<p>Hackettstown Junk Removal brings in 40 to 50 leads a month, and Lakeland Surveying on the Jersey Shore brings in 50 to 70. Those are calls, texts and emails that belong to the business and are never shared.</p><p><a href="/work/lakeland-surveying/">Lakeland case study</a> · <a href="/work/hackettstown-junk-removal/">Junk removal case study</a></p>`],
+  ];
+  const body = chat.querySelector(".fa-body"), form = chat.querySelector(".fa-in"), inp = form.querySelector('input[type=text]');
+  const actions = `<button class="fa-go" type="button" data-book>Book a free ${MINUTES}-minute call</button><button class="fa-more" type="button" data-home>Ask another question</button>`;
+  const fmt = (t) => linkify(t).split(/(?:<br>){2,}/).map((x) => `<p>${x}</p>`).join("");
+  let asked = 0;
+  function home() {
+    body.innerHTML = `<p class="fa-intro">Pick a common question, or type your own below.</p>` +
+      QA.map(([q, sub], i) => `<button class="fa-q" type="button" data-qa="${i}">${esc(q)}<small>${esc(sub)}</small></button>`).join("");
+    body.scrollTop = 0;
+  }
+  function show(q, html, wait) {
+    body.innerHTML = `<button class="fa-back" type="button" data-home>&larr; All questions</button><h4>${esc(q)}</h4><div class="fa-ans${wait ? " wait" : ""}">${html}</div>` + (wait ? "" : actions);
+    body.scrollTop = 0;
+  }
   function openChat() {
     hideCard(); pill.classList.remove("on"); chat.classList.add("on"); ev("chat_open");
-    if (!log.children.length) {
-      add("assistant", "Hi, I'm FOUND Studio's assistant. Ask me anything about getting more calls from your website, or I can set you up with a free call with Dan.", false);
-      history.forEach((m) => add(m.role, m.content, m.book));
-    }
-    setTimeout(() => ta.focus(), 50);
+    if (!body.children.length) home();
+    setTimeout(() => inp.focus(), 50);
   }
   wrap.querySelectorAll("[data-chat]").forEach((b) => (b.onclick = openChat));
   chat.querySelector(".fa-ch .fa-x").onclick = () => { chat.classList.remove("on"); pill.classList.add("on"); };
-  ta.addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); } });
+  body.addEventListener("click", (e) => {
+    const q = e.target.closest("[data-qa]"); if (q) { const [t, , a] = QA[+q.dataset.qa]; show(t, a); ev("qa_question", { question: t }); return; }
+    if (e.target.closest("[data-home]")) { home(); inp.focus(); }
+  });
   form.onsubmit = async (e) => {
-    e.preventDefault(); const text = ta.value.trim(); if (!text) return;
-    ta.value = ""; add("user", text); history.push({ role: "user", content: text }); save();
-    if (history.filter((m) => m.role === "user").length === 1) ev("chat_message");
-    const w = add("assistant", "…"); w.classList.add("wait");
+    e.preventDefault(); const text = inp.value.trim(); if (!text) return;
+    inp.value = ""; show(text, "Finding an answer…", true);
+    if (!asked++) ev("chat_message");
     try {
-      const r = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ messages: history.map(({ role, content }) => ({ role, content })), website_url: form.website_url.value }) });
+      const r = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ messages: [{ role: "user", content: text }], website_url: form.website_url.value }) });
       const j = await r.json().catch(() => ({}));
-      w.remove();
-      const reply = j.reply || j.error || "Sorry, something went wrong. You can book a call with Dan instead.";
-      const book = !!(j.book || j.error);
-      add("assistant", reply, book);
-      if (j.reply) { history.push({ role: "assistant", content: j.reply, book }); save(); }
-    } catch { w.remove(); add("assistant", "Sorry, I couldn't connect. You can book a call with Dan instead.", true); }
+      show(text, fmt(j.reply || j.error || "Sorry, something went wrong. You can book a call with Dan instead."));
+    } catch { show(text, "<p>Sorry, I couldn't connect. You can book a call with Dan instead.</p>"); }
   };
 })();
