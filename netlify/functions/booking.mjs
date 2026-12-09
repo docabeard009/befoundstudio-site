@@ -144,7 +144,7 @@ export default async (req, context) => {
       method: "POST",
       body: JSON.stringify({
         summary: `FOUND call: ${name}${business ? " (" + business + ")" : ""}`,
-        description: [`Free ${MIN}-minute call booked on befoundstudio.co`, "", `Name: ${name}`, business && `Business: ${business}`, `Phone: ${phone}`, email && `Email: ${email}`, note && `Notes: ${note}`, "", `Booked from: ${clean(b.page, 200) || "-"}`].filter((x) => x !== false && x !== "").join("\n"),
+        description: [`Free ${MIN}-minute call booked on befoundstudio.co`, "", `Name: ${name}`, business ? `Business: ${business}` : null, `Phone: ${phone}`, email ? `Email: ${email}` : null, note ? `Notes: ${note}` : null, "", `Booked from: ${clean(b.page, 200) || "-"}`].filter((x) => typeof x === "string").join("\n"),
         location: `Phone call: ${phone}`,
         start: { dateTime: start.toISOString(), timeZone: TZ },
         end: { dateTime: end.toISOString(), timeZone: TZ },
