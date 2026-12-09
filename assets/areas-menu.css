@@ -15,3 +15,11 @@
 @media (hover:hover) and (min-width:900px){
 .svcs .areas-m{width:min(640px,88vw);grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+/* Industries menu: four columns, a little wider */
+@media (hover:hover) and (min-width:900px){
+.inds .areas-m{width:min(900px,92vw)}
+.inds .areas-m b+a{margin-top:0}
+}
+/* Keep the header on one line at mid widths now that it has an Industries menu */
+@media (min-width:900px) and (max-width:1399px){header.nav nav{gap:16px;font-size:14px;letter-spacing:.01em}header.nav .wrap{gap:20px}}
+@media (min-width:900px) and (max-width:1149px){header.nav nav{gap:11px;font-size:13.5px;letter-spacing:0}header.nav .btn{padding:0 14px}header.nav .logo{font-size:20px}}
