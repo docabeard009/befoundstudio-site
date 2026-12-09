@@ -1,7 +1,9 @@
 /* FOUND Studio: "book a call" pop-up and question-and-answer box, on every page.
    Set BOOKING_URL to Dan's Google Calendar appointment schedule booking page. */
 (() => {
-  const BOOKING_URL = "https://calendar.google.com/calendar/appointments/schedules/AcZssZ0xczQ7jf_jsUG4kw09JFzG8GkWlIB1414U-1j2-TP2Js5Q0GocSYBYqdNhMIVCdM_7He-_p44N"; // studioleadsnj@gmail.com, 30 min (short link: https://calendar.app.google/TLtsTo278KHrRzSk8)
+  // Paused 2026-12-09: Google shows "Appointment not found" to the public. Put the URL back to turn the calendar on again:
+  // "https://calendar.google.com/calendar/appointments/schedules/AcZssZ0xczQ7jf_jsUG4kw09JFzG8GkWlIB1414U-1j2-TP2Js5Q0GocSYBYqdNhMIVCdM_7He-_p44N"
+  const BOOKING_URL = ""; // studioleadsnj@gmail.com, 30 min (short link: https://calendar.app.google/TLtsTo278KHrRzSk8)
   const MINUTES = 30;
   const SHOW_AFTER_MS = 20000;   // or after the visitor scrolls 40% of the page
   const SNOOZE_DAYS = 3;         // hide the pop-up this long after it's closed
@@ -102,7 +104,7 @@ ${BOOKING_URL ? `<div class="fa-modal" role="dialog" aria-label="Book a call"><d
 
   function openBooking(src) {
     ev("booking_open", { source: src });
-    if (!BOOKING_URL) { location.href = "/#contact"; return; }
+    if (!BOOKING_URL) { if (chat) chat.classList.remove("on"); pill.classList.add("on"); location.href = "/#contact"; return; }
     if (innerWidth < 640) { window.open(BOOKING_URL, "_blank", "noopener"); return; }
     const f = modal.querySelector("iframe"); if (!f.src) f.src = BOOKING_URL + (BOOKING_URL.includes("?") ? "&" : "?") + "gv=true";
     modal.classList.add("on");
@@ -138,7 +140,7 @@ ${BOOKING_URL ? `<div class="fa-modal" role="dialog" aria-label="Book a call"><d
       `<p>Hackettstown Junk Removal brings in 40 to 50 leads a month, and Lakeland Surveying on the Jersey Shore brings in 50 to 70. Those are calls, texts and emails that belong to the business and are never shared.</p><p><a href="/work/lakeland-surveying/">Lakeland case study</a> · <a href="/work/hackettstown-junk-removal/">Junk removal case study</a></p>`],
   ];
   const body = chat.querySelector(".fa-body"), form = chat.querySelector(".fa-in"), inp = form.querySelector('input[type=text]');
-  const actions = `<button class="fa-go" type="button" data-book>Book a free ${MINUTES}-minute call</button><button class="fa-more" type="button" data-home>Ask another question</button>`;
+  const actions = `<button class="fa-go" type="button" data-book>${BOOKING_URL ? `Book a free ${MINUTES}-minute call` : "Ask Dan for a free call"}</button><button class="fa-more" type="button" data-home>Ask another question</button>`;
   const fmt = (t) => linkify(t).split(/(?:<br>){2,}/).map((x) => `<p>${x}</p>`).join("");
   let asked = 0;
   function home() {
