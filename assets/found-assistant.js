@@ -207,7 +207,7 @@ ${CHAT ? `<div class="fa-chat" role="dialog" aria-label="Questions and answers">
   });
   bb.addEventListener("submit", (e) => { e.preventDefault(); submit(e.target); });
 
-  $(".fa-card .fa-x").onclick = () => { try { sessionStorage.setItem("fa_closed", "1") } catch {} toPill(); ev("booking_popup_closed"); };
+  $(".fa-card .fa-x").onclick = () => { toPill(); ev("booking_popup_closed"); };
   pill.onclick = () => (CHAT ? openChat() : showCard());
   wrap.addEventListener("click", (e) => {
     const b = e.target.closest("[data-book]"); if (!b || b.closest(".fa-bb")) return;
@@ -220,11 +220,10 @@ ${CHAT ? `<div class="fa-chat" role="dialog" aria-label="Questions and answers">
   // Any link on the site to #book opens booking
   document.addEventListener("click", (e) => { const a = e.target.closest('a[href$="#book"]'); if (a && !wrap.contains(a)) { e.preventDefault(); loaded.then(() => openBooking("link")); } });
 
-  // Show the pop-up right away (once times have loaded, at most ~2.5s); once closed it stays closed for the rest of the visit
-  let closed = false; try { closed = sessionStorage.getItem("fa_closed") === "1" } catch {}
+  // Show the pop-up right away on every page load (once times have loaded, at most ~2.5s); closing hides it only on the current page
+  try { sessionStorage.removeItem("fa_closed") } catch {}
   render();
-  if (closed) pill.classList.add("on");
-  else { let done = false; const go = () => { if (!done) { done = true; showCard(true); } }; setTimeout(() => loaded.then(go), SHOW_AFTER_MS); setTimeout(go, 2500); }
+  { let done = false; const go = () => { if (!done) { done = true; showCard(true); } }; setTimeout(() => loaded.then(go), SHOW_AFTER_MS); setTimeout(go, 2500); }
 
   // Questions & answers
   const QA = [
