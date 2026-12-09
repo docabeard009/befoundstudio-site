@@ -1,7 +1,7 @@
 /* FOUND Studio: "book a call" pop-up and chat assistant, on every page.
    Set BOOKING_URL to Dan's Google Calendar appointment schedule booking page. */
 (() => {
-  const BOOKING_URL = ""; // e.g. https://calendar.app.google/XXXXXXXX
+  const BOOKING_URL = "https://calendar.google.com/calendar/appointments/schedules/AcZssZ0xczQ7jf_jsUG4kw09JFzG8GkWlIB1414U-1j2-TP2Js5Q0GocSYBYqdNhMIVCdM_7He-_p44N"; // studioleadsnj@gmail.com, 30 min (short link: https://calendar.app.google/TLtsTo278KHrRzSk8)
   const MINUTES = 30;
   const SHOW_AFTER_MS = 20000;   // or after the visitor scrolls 40% of the page
   const SNOOZE_DAYS = 3;         // hide the pop-up this long after it's closed
