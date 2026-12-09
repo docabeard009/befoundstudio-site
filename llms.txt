@@ -78,6 +78,7 @@ Conversation, then in-house design and build, launch with analytics and listings
 
 ## Blog
 New posts every day on local SEO, AEO and lead generation for service businesses: https://befoundstudio.co/blog/ (RSS: https://befoundstudio.co/blog/feed.xml)
+- [Google's December spam update is rolling out. Are your Morris County town pages safe?](https://befoundstudio.co/blog/spam-update-town-pages-morris-county/) (2026-12-09)
 - [Can Google see your website? A five-minute check for Warren County businesses.](https://befoundstudio.co/blog/can-google-see-your-website-warren-county/) (2026-12-08)
 - [Google's AI answer is replacing the map pack. Here's who still gets the call.](https://befoundstudio.co/blog/ai-overviews-replacing-map-pack/) (2026-12-07)
 
