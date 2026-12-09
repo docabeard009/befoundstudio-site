@@ -125,3 +125,5 @@ footer .parent{color:#C2A878}
 .founder img{display:block;width:100%;height:auto;outline:1px solid #C2A87855;outline-offset:-10px;box-shadow:0 30px 60px -30px #0008}
 .founder figcaption{margin-top:10px;font:italic 500 17px "Cormorant Garamond",serif;color:var(--mute)}
 @media(max-width:700px){.founder{float:none;width:100%;max-width:420px;margin:0 0 28px}}
+.tool-callout{border-left:3px solid var(--org);background:var(--card);padding:16px 22px;margin:28px 0}.tool-callout a{color:var(--org)}
+@media(min-width:761px) and (max-width:1440px){.nav nav{gap:16px;font-size:14px;letter-spacing:.01em}.nav .wrap{gap:18px}}
