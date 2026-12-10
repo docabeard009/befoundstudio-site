@@ -23,3 +23,5 @@
 /* Keep the header on one line at mid widths now that it has an Industries menu */
 @media (min-width:900px) and (max-width:1399px){header.nav nav{gap:16px;font-size:14px;letter-spacing:.01em}header.nav .wrap{gap:20px}}
 @media (min-width:900px) and (max-width:1149px){header.nav nav{gap:11px;font-size:13.5px;letter-spacing:0}header.nav .btn{padding:0 14px}header.nav .logo{font-size:20px}}
+/* Footer fine print sits on the left so the chat button (bottom right) never covers it */
+footer .fine{justify-content:flex-start}
