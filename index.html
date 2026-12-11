@@ -8,7 +8,7 @@
 <meta name="msvalidate.01" content="6385DD20D47CF79359283C89F491F750" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NJ Marketing &amp; Lead Generation Websites | FOUND Studio</title>
-<meta name="claude:search" content="A one-page website for a boutique marketing studio that builds lead-generation websites, branding and bespoke personal sites. Visitors read about services, browse a portfolio of live sites, read short marketing notes and send an enquiry. Ivory and deep navy with a fine serif, hairline rules and an elegant animated ranking card. A luxury agency homepage or portfolio.">
+<meta name="claude:search" content="Homepage of FOUND Studio, a New Jersey studio that builds lead-generation websites, local SEO and AEO for service businesses. Big 'Get found.' headline on a dark survey-map field with an orange pin, a map-pack card where your business climbs to number one, a founder video, services as a map legend, an animated AI-assistant answer, case studies, the latest blog posts, a live Google rank check, FAQ, a book-a-demo pop-up and an enquiry form.">
 <meta name="description" content="New Jersey marketing for service businesses: lead generation websites, local SEO and AEO that make the phone ring. Free lead audit, no agency overhead.">
 <link rel="canonical" href="https://befoundstudio.co/">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
@@ -52,435 +52,551 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-/* VOICE: quiet confidence — a boutique studio, not a hustle. IDEA: an engraved place card / private-bank letterhead.
-   PICTURE: a fine ranking card where the client's name rises to Nº 1 and enquiries arrive as calling cards. COLOUR: ivory ground, FOUND deep navy fields, brand orange used only as a hairline accent, champagne rules.
-   TYPE: Cormorant Garamond display, Jost light body. LAYOUT: generous margins, hairline dividers, editorial portfolio, form last. */
-:root{color-scheme:light dark;--navy:#0B2A45;--deep:#071D31;--org:#E2731B;--champ:#C2A878;
---bg:light-dark(#F7F4EE,#061624);--card:light-dark(#FFFDF9,#0a2236);--ink:light-dark(#0B2A45,#EFE9DF);--mute:light-dark(#5b6977,#a7b4c0);--line:light-dark(#E2DACB,#1c3a54)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.7 Jost,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;text-wrap:balance;margin:0}
-h2{font-size:clamp(36px,4.6vw,54px)}h3{font-size:26px}h1 em,h2 em{font-style:italic;color:var(--org)}
-b,strong{font-weight:500}a{color:inherit}.wrap{max-width:1200px;margin:0 auto}
-.band{padding:clamp(64px,9vw,128px) max(6vw,18px)}
-.kick{font:italic 500 20px "Cormorant Garamond",serif;color:var(--champ);display:flex;align-items:center;gap:14px;margin-bottom:18px}
-.kick::before{content:"";width:40px;height:1px;background:var(--champ)}
-.lede{font-size:18.5px;color:var(--mute);max-width:58ch;margin:20px 0 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 30px;background:var(--navy);color:#F7F4EE;text-decoration:none;border:1px solid var(--navy);font:400 15px Jost,sans-serif;letter-spacing:.06em;cursor:pointer;transition:background .3s,color .3s}
-.btn:hover{background:transparent;color:var(--ink)}
-.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--org);outline-offset:4px}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-@media(min-width:761px) and (max-width:1440px){header.nav nav{gap:15px;font-size:14px;letter-spacing:.01em}header.nav .wrap{gap:18px}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&amp;family=JetBrains+Mono:wght@500;700&amp;family=Schibsted+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="FOUND Studio Blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/areas-menu.css">
 <script src="/assets/menu.js" defer></script>
+<style>
+/* HOMEPAGE. Concept: a survey map room. The pin drops on YOUR business.
+   Ground #0A1C1B, cream #EDE6D6, safety orange #FF6A2B (the one loud thing), contour teal #35A79B.
+   Big Shoulders Display headlines, Schibsted Grotesk body, JetBrains Mono labels. Tokens live in /assets/site.css. */
+.mono{font:700 12px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.dk{background:#0A1C1B;color:#EDE6D6;--ink:#EDE6D6;--mute:#B9C9C5;--line:rgba(237,230,214,.14);--champ:#FF6A2B}
+.cr{background:#EDE6D6;color:#0A1C1B}
+.or .kick::before{background:#0A1C1B}
+.or{background:var(--org);color:#0A1C1B;--ink:#0A1C1B;--mute:#2A1A10;--line:rgba(10,28,27,.22);--champ:#0A1C1B}
+.sec{padding:clamp(72px,9vw,132px) max(5vw,16px);border-bottom:1px solid rgba(237,230,214,.1)}
+.sec>.wrap{display:grid;gap:clamp(36px,5vw,64px)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px}
+.head>div{max-width:820px;display:grid;gap:14px}
+.head h2,.sh{font-size:clamp(54px,8vw,116px);line-height:.88}
+.head p{margin:0;max-width:400px;color:var(--mute)}
+.sec .kick{margin:0}
+.hl{color:var(--champ)}
+
+/* hero */
+.home-hero{position:relative;overflow:hidden;background:#0A1C1B;color:#EDE6D6;border-bottom:1px solid rgba(237,230,214,.12)}
+.home-hero svg.topo{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ping{animation:ping 2.4s ease-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes ping{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.8);opacity:0}}
+.home-hero .wrap{position:relative;padding:clamp(48px,7vw,96px) max(5vw,16px) clamp(48px,6vw,80px);max-width:1320px;display:grid;gap:26px}
+.home-hero .tagrow{display:flex;flex-wrap:wrap;gap:10px 26px;color:#9FB3AE}
+.home-hero h1{font-size:clamp(100px,20vw,312px);line-height:.8;letter-spacing:-.01em;margin:0}
+.home-hero h1 .dot{color:var(--org)}
+.hero-row{display:flex;flex-wrap:wrap;gap:36px 64px;align-items:flex-end;justify-content:space-between}
+.hero-copy{max-width:600px;display:grid;gap:22px}
+.hero-copy .tag{font:800 clamp(28px,3.2vw,42px)/1 var(--display);text-transform:uppercase;margin:0;letter-spacing:.02em}
+.hero-copy .tag span{color:var(--org)}
+.hero-copy p{margin:0;color:#B9C9C5;font-size:19px}
+.promise{border:2px solid var(--org);padding:14px 18px;font-size:17px;color:#EDE6D6!important}
+.promise b{color:var(--org)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn.ghost{background:transparent;color:#EDE6D6;border-color:rgba(237,230,214,.4)}.btn.ghost:hover{background:#EDE6D6;color:#0A1C1B;border-color:#EDE6D6;box-shadow:4px 4px 0 var(--org)}
+.btn.ink{background:#0A1C1B;color:#EDE6D6;border-color:#0A1C1B}.btn.ink:hover{background:#12302E;box-shadow:4px 4px 0 #EDE6D6}
+
+/* map pack card */
+.pack{background:#EDE6D6;color:#0A1C1B;width:min(100%,400px);box-shadow:14px 14px 0 var(--org)}
+.pack-top{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:2px solid #0A1C1B}
+.pack-top .q{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transition:opacity .3s}
+.rows{position:relative;height:280px}
+.row{position:absolute;left:0;right:0;height:70px;display:grid;grid-template-columns:60px minmax(0,1fr);align-items:center;gap:10px;padding:0 16px;border-bottom:1px solid rgba(10,28,27,.15);color:#4C5E5B;transition:top .9s cubic-bezier(.6,.05,.3,1),background .4s,color .4s}
+.row b{font:800 30px/1 var(--display)}
+.row .n{font-weight:600;font-size:15.5px;line-height:1.25;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .s{font-size:13px}
+.row.you{color:#0A1C1B;z-index:2}.row.you.top{background:var(--org)}.row.you b{font-size:42px}.row.you .n{font-size:18px;font-weight:700}
+.pack-foot{display:flex;justify-content:space-between;gap:10px;padding:10px 16px;border-top:2px solid #0A1C1B;color:#4C5E5B;font-size:11px}
+.lead-in{color:#0A1C1B;transition:opacity .4s}.lead-in.off{opacity:0}
+
+/* ticker */
+.ticker{overflow:hidden;background:var(--org);color:#0A1C1B;border-bottom:1px solid #0A1C1B}
+.ticker div{display:flex;width:max-content;gap:48px;padding:16px 0;font:800 23px/1 var(--display);text-transform:uppercase;letter-spacing:.06em;white-space:nowrap;animation:tick 42s linear infinite}
+.ticker span::after{content:"✕";margin-left:48px;opacity:.55}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* film */
+#film .vid{position:relative;aspect-ratio:16/9;max-width:100%;background:#000;border:2px solid #EDE6D6;box-shadow:16px 16px 0 var(--org)}
+#film video{display:block;width:100%;height:100%;object-fit:cover}
+.play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;width:100%;background:linear-gradient(180deg,transparent 30%,rgba(10,28,27,.75));border:0;color:#EDE6D6;cursor:pointer;transition:opacity .3s}
+.play i{display:grid;place-items:center;width:96px;height:96px;background:var(--org);transition:transform .2s}
+.play svg{width:34px;height:34px;margin-left:6px;fill:#0A1C1B}
+.play:hover i,.play:focus-visible i{transform:scale(1.08)}
+.play.off{opacity:0;pointer-events:none}
+.filmrow{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center}
+.filmrow .side{display:grid;gap:18px;align-content:center}
+.filmrow .side p{margin:0;color:#B9C9C5}
+.filmrow .yt{display:flex;flex-wrap:wrap;gap:8px 20px}
+.filmrow .yt a{text-decoration:none;border-bottom:2px solid var(--org);padding-bottom:2px;font-weight:600}
+.tr summary{cursor:pointer;font-weight:600;color:#EDE6D6}
+.tr p{font-size:15.5px;margin:12px 0 0}
+@media(max-width:900px){.filmrow{grid-template-columns:minmax(0,1fr)}}
+
+/* proof strip */
+.proof{background:#12302E;color:#EDE6D6;padding:22px max(5vw,16px)}
+.proof .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;align-items:center;justify-content:center}
+.proof .mono{color:var(--org)}
+.proof a{text-decoration:none;font-weight:600;border-bottom:2px solid transparent}.proof a:hover{border-color:var(--org)}
+
+/* legend */
+.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:3px solid #EDE6D6}
+.leg{padding:28px 28px 8px 0;display:grid;align-content:start;gap:4px}
+.leg+.leg{padding-left:28px;border-left:1px solid rgba(237,230,214,.14)}
+.leg .lh{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.leg h3{font-size:clamp(40px,4vw,52px);font-weight:900}
+.leg .lh span{color:#9FB3AE}
+.leg>p{margin:0 0 14px;color:#9FB3AE}
+.item{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid rgba(237,230,214,.14);text-decoration:none}
+.item svg{width:36px;height:36px;transition:transform .2s}
+a.item:hover svg{transform:scale(1.12)}a.item:hover b{color:var(--org)}
+.item b{font-size:19px}.item p{margin:4px 0 0;color:#9FB3AE;font-size:15.5px}
+.item .go{font:700 11px var(--mono);letter-spacing:.12em;color:var(--org);margin-top:8px;display:inline-block}
+.stat{margin-top:14px;padding:22px;background:#12302E;display:grid;gap:8px}
+.stat strong{font:900 46px/.9 var(--display);text-transform:uppercase;color:#EDE6D6}
+.stat span{color:#9FB3AE;font-size:15px}
+@media(max-width:980px){.legend{grid-template-columns:minmax(0,1fr)}.leg,.leg+.leg{padding:28px 0 8px;border-left:0}.leg+.leg{border-top:1px solid rgba(237,230,214,.14)}}
+.keep{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:center;background:#EDE6D6;color:#0A1C1B;padding:clamp(28px,4vw,56px)}
+.keep h3{font-size:clamp(56px,7.6vw,112px);line-height:.85}
+.keep p{margin:0}.keep p+p{margin-top:12px;color:#3E524F}
+.keep .big{font-size:20px;font-weight:600}
+@media(max-width:860px){.keep{grid-template-columns:minmax(0,1fr)}}
+
+/* AI section */
+.ai-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:center}
+.ai-grid .lede{color:#3E524F}
+.ai-grid>div>ul{list-style:none;padding:0;margin:22px 0 22px;border-top:2px solid #0A1C1B}
+.ai-grid>div>ul>li{padding:12px 0 12px 28px;border-bottom:1px solid rgba(10,28,27,.16);position:relative;font-weight:500}
+.ai-grid>div>ul>li::before{content:"";position:absolute;left:2px;top:21px;width:10px;height:10px;background:var(--org)}
+.more{font-weight:700;color:#A63A0A;text-decoration-thickness:2px;text-underline-offset:4px}
+.chat{background:#FFF9EE;border:2px solid #0A1C1B;box-shadow:14px 14px 0 #0A1C1B;display:grid;grid-template-rows:auto 1fr auto;min-height:440px}
+.chat .top{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#0A1C1B;color:#EDE6D6}
+.chat .top svg{width:14px;height:14px;fill:var(--org)}.chat .top span{margin-left:auto;color:#9FB3AE}
+.chat .body{padding:18px;display:grid;gap:14px;align-content:start}
+.me{justify-self:end;max-width:90%;background:#0A1C1B;color:#EDE6D6;padding:13px 16px;font-weight:600;min-height:48px}
+.cur{display:inline-block;width:2px;height:1em;background:var(--org);vertical-align:-2px;margin-left:2px;animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.dots{display:none;gap:5px;padding:6px 2px}.dots.on{display:flex}.dots i{width:8px;height:8px;background:#0A1C1B;animation:dot 1s infinite}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes dot{50%{opacity:.2}}
+.ai{display:none;gap:8px;font-size:15.5px}.ai.on{display:grid}.ai p{margin:0}
+.ai ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ai li{padding:10px 12px;border:1px solid rgba(10,28,27,.18);opacity:0;transform:translateY(6px);transition:.4s}
+.ai li.on,.ai .src.on{opacity:1;transform:none}
+.ai li.you{border:2px solid #0A1C1B;background:var(--org)}
+.ai li b{font-weight:700}.ai sup{color:#3E524F;font-size:11px}.ai small{display:block;color:#3E524F;font-size:13.5px}.ai li.you small{color:#2A1A10}
+.ai .src{display:flex;flex-wrap:wrap;gap:6px 14px;font:500 11px var(--mono);color:#3E524F;opacity:0;transition:.4s}
+.chat .foot{display:flex;justify-content:space-between;padding:12px 16px;border-top:2px solid #0A1C1B;color:#4C5E5B}
+@media(max-width:900px){.ai-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* owners */
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.who article{border:2px solid rgba(237,230,214,.25);padding:clamp(24px,3vw,36px);display:grid;gap:12px;align-content:start}
+.who article:nth-child(2){background:#12302E;border-color:#12302E}
+.who h3{font-size:clamp(34px,3.6vw,48px)}
+.who p{margin:0;color:#B9C9C5}
+.who ul{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:10px}
+.who li{display:flex;gap:12px;font-weight:600}.who li::before{content:"✓";color:var(--org);font-weight:800}
+.chan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:3px solid #EDE6D6}
+.chan div{padding:22px 22px 6px 0}.chan div+div{padding-left:22px;border-left:1px solid rgba(237,230,214,.14)}
+.chan h3{font-size:40px;display:flex;align-items:center;gap:12px}.chan h3 svg{width:30px;height:30px;stroke:var(--org);fill:none;stroke-width:2.5}
+.chan p{color:#B9C9C5;margin:8px 0 0;font-size:16px}
+.trades{display:flex;flex-wrap:wrap;gap:8px}
+.trades a{padding:9px 15px;border:1.5px solid rgba(237,230,214,.28);font-weight:600;font-size:15px;text-decoration:none}
+.trades a:hover{border-color:var(--org);color:var(--org)}
+@media(max-width:860px){.who,.chan{grid-template-columns:minmax(0,1fr)}.chan div+div{padding-left:0;border-left:0;border-top:1px solid rgba(237,230,214,.14)}}
+
+/* receipt */
+.rc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
+.rc-grid .lede{color:#B9C9C5}.rc-grid p.strong{color:#EDE6D6;font-weight:600;font-size:19px;max-width:34em;margin:16px 0 0}
+.receipt{background:#EDE6D6;color:#0A1C1B;padding:28px 28px 22px;font:500 14px/1.5 var(--mono);display:grid;gap:12px;transform:rotate(-1.2deg);box-shadow:0 30px 50px -20px rgba(0,0,0,.6)}
+.receipt div{display:flex;justify-content:space-between;gap:12px}
+.receipt .h{font-weight:700;letter-spacing:.12em;text-transform:uppercase;border-bottom:2px dashed #0A1C1B;padding-bottom:12px}
+.receipt .t{border-top:2px dashed #0A1C1B;padding-top:12px;font-weight:700;text-transform:uppercase}
+.receipt s{text-decoration-color:var(--org);text-decoration-thickness:3px}
+.stub{background:var(--org);color:#0A1C1B;padding:24px 28px;display:grid;gap:6px;margin:-6px 16px 0;position:relative;transform:rotate(1deg)}
+.stub strong{font:900 36px/.95 var(--display);text-transform:uppercase}
+.stub span{font-weight:600;font-size:15px}
+@media(max-width:900px){.rc-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* work */
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.case{background:#0A1C1B;color:#EDE6D6;display:grid;grid-template-rows:auto 1fr;border:2px solid #0A1C1B}
+.case .scr{aspect-ratio:16/8;max-width:100%;display:grid;align-content:end;gap:12px;padding:24px;position:relative;overflow:hidden}
+.case .scr::before{content:"";position:absolute;inset:0;background:repeating-radial-gradient(circle at 85% 15%,transparent 0 26px,rgba(237,230,214,.08) 26px 27px)}
+.case .scr .dom{position:absolute;top:14px;left:16px;color:#EDE6D6;opacity:.8}
+.case .scr h4{position:relative;margin:0;font:900 clamp(30px,3.4vw,44px)/.92 var(--display);text-transform:uppercase}
+.case .scr h4 em{font-style:normal;color:var(--org)}
+.case .scr .pill{position:relative;justify-self:start;background:var(--org);color:#0A1C1B;font-weight:700;font-size:14px;padding:7px 12px}
+.case .body{padding:24px;display:grid;gap:12px;align-content:start}
+.case .role{color:#9FB3AE}
+.case h3{font-size:36px}
+.case .res{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;border-block:1px solid rgba(237,230,214,.14);padding:12px 0}
+.case .res strong{font:900 42px/1 var(--display);color:var(--org);text-transform:uppercase}
+.case .res span{color:#B9C9C5;font-size:14px;flex:1 1 200px}
+.case p{margin:0;color:#B9C9C5;font-size:15.5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;border:1px solid rgba(237,230,214,.25);padding:4px 8px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.links a{font-weight:700;text-decoration:none;padding:11px 16px;border:2px solid #EDE6D6}
+.links a.cs{background:var(--org);border-color:var(--org);color:#0A1C1B}
+.links a:hover{box-shadow:4px 4px 0 var(--org)}.links a.cs:hover{box-shadow:4px 4px 0 #EDE6D6}
+.links .private{color:#9FB3AE;font-size:14px;align-self:center}
+.others{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.others .case .scr{aspect-ratio:auto;min-height:190px;padding-top:48px}
+.others .case h3{font-size:28px}
+.grp{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:10px;border-bottom:3px solid #0A1C1B;padding-bottom:10px}
+.grp h3{font-size:clamp(30px,3vw,40px)}.grp span{color:#3E524F}
+@media(max-width:900px){.feat{grid-template-columns:minmax(0,1fr)}}
+
+/* blog */
+.bloggrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.post{display:grid;gap:12px;align-content:start;padding:24px;background:#FFF9EE;border:2px solid #0A1C1B;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.post:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--org)}
+.post time{color:#A63A0A}
+.post h3{font-size:28px;line-height:.98}
+.post p{margin:0;color:#3E524F;font-size:15.5px}
+.post .go{color:#0A1C1B;margin-top:4px}
+.notes{border-top:3px solid #0A1C1B}
+.notes details{border-bottom:1px solid rgba(10,28,27,.16)}
+.notes summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:120px minmax(0,1fr) 30px;gap:16px;align-items:baseline;padding:20px 0;font:800 clamp(22px,2.4vw,30px)/1.05 var(--display);text-transform:uppercase}
+.notes summary::-webkit-details-marker{display:none}
+.notes summary .t{font:700 11px var(--mono);letter-spacing:.14em;color:#A63A0A}
+.notes summary::after{content:"+";font:700 26px var(--mono);color:#A63A0A}.notes details[open] summary::after{content:"−"}
+.notes .c{padding:0 0 22px 136px;color:#3E524F;max-width:900px}.notes .c p{margin:0 0 10px}
+@media(max-width:900px){.bloggrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.notes summary{grid-template-columns:minmax(0,1fr) 30px}.notes summary .t{grid-column:1/-1}.notes .c{padding-left:0}}
+
+/* process */
+.steps4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:3px solid #EDE6D6}
+.steps4 div{padding:24px 24px 8px 0;display:grid;gap:10px;align-content:start}
+.steps4 div+div{padding-left:24px;border-left:1px solid rgba(237,230,214,.14)}
+.steps4 i{font-style:normal;color:var(--org)}
+.steps4 h3{font-size:40px}.steps4 p{margin:0;color:#B9C9C5;font-size:16px}
+@media(max-width:900px){.steps4{grid-template-columns:repeat(2,minmax(0,1fr))}.steps4 div:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:520px){.steps4{grid-template-columns:minmax(0,1fr)}.steps4 div,.steps4 div+div{padding-left:0;border-left:0}}
+
+/* audit / rank check */
+.audit-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
+.audit-grid h2{font-size:clamp(86px,12vw,184px);line-height:.82}
+.audit-grid .intro{display:grid;gap:22px}
+.audit-grid .intro p{margin:0;font-size:19px;font-weight:500}
+.five{list-style:none;padding:0;margin:0;display:grid;border-top:2px solid #0A1C1B;counter-reset:s}
+.five li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);padding:12px 0;border-bottom:1px solid rgba(10,28,27,.22)}
+.five li::before{content:counter(s,decimal-leading-zero);font:700 13px/1.8 var(--mono)}
+.five b{display:block}
+.rk{background:#0A1C1B;color:#EDE6D6;padding:clamp(22px,3vw,36px);box-shadow:14px 14px 0 rgba(10,28,27,.3);display:grid;gap:18px}
+.rk form{background:none;box-shadow:none;padding:0;gap:16px}
+.rk .rkhead{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}.rk .rkhead span:first-child{color:var(--org)}.rk .rkhead span+span{color:#9FB3AE}
+.rk .scan{display:grid;gap:14px;padding:18px 0}
+.rk .scan strong{font:900 42px/.95 var(--display);text-transform:uppercase}
+.rk .scan span{font:500 14px var(--mono);color:#9FB3AE}
+.rk .big{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
+.rk .big strong{font:900 clamp(86px,10vw,124px)/.8 var(--display);color:var(--org)}
+.rk .big b{font-size:21px;line-height:1.2;display:block}.rk .big span{color:#B9C9C5;font-size:15px}
+.rk ol{list-style:none;margin:0;padding:0;border-top:1px solid rgba(237,230,214,.15)}
+.rk ol li{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid rgba(237,230,214,.15)}
+.rk ol li b{font:800 22px var(--display)}.rk ol li .nm{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rk ol li small{font:500 12px var(--mono);color:#9FB3AE;white-space:nowrap}
+.rk ol li.you{background:var(--org);color:#0A1C1B;padding:11px 12px;border:0;margin-top:8px}.rk ol li.you small{color:#0A1C1B}
+.rk .err{border:2px solid var(--org);padding:14px 16px;font-weight:600}
+.rk .after{display:grid;gap:12px;padding-top:18px;border-top:2px solid var(--org)}
+.rk .after strong{font:900 30px/1 var(--display);text-transform:uppercase}
+.rk .after p{margin:0;color:#B9C9C5}
+.linkbtn{background:none;border:0;color:#9FB3AE;font:600 14px var(--body);text-decoration:underline;cursor:pointer;padding:10px 0;justify-self:start;min-height:44px}
+@media(max-width:900px){.audit-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* faq + contact */
+.cr .faq{max-width:none}
+.ask{display:grid;gap:0;margin-top:26px;border-top:2px solid #EDE6D6}
+.ask div{padding:14px 0;border-bottom:1px solid rgba(237,230,214,.14)}
+.ask b{display:block;font:800 24px var(--display);text-transform:uppercase}.ask span{color:#B9C9C5;font-size:15.5px}
+.dk .contact form{background:#EDE6D6;color:#0A1C1B;box-shadow:14px 14px 0 var(--org)}
+.dk .contact form .btn{border-color:var(--org)}
+.demo{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:26px;padding:18px;border:2px dashed rgba(237,230,214,.35)}
+.demo p{margin:0;flex:1 1 220px;color:#B9C9C5}
+.contact #msg{color:#A63A0A}
+
+/* home footer */
+footer .wrap.fh{display:grid;gap:26px}
+.mbar{display:none}
+@media(max-width:760px){
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:25;display:grid;grid-template-columns:1.3fr 1fr;background:#0A1C1B;border-top:2px solid var(--org);padding-bottom:env(safe-area-inset-bottom,0px);transition:transform .3s}
+.mbar a{display:grid;place-items:center;min-height:54px;font-weight:700;text-decoration:none;color:#EDE6D6}.mbar a.p{background:var(--org);color:#0A1C1B}
+.mbar.hide{transform:translateY(110%)}
+body{padding-bottom:58px}
+}
+@media (prefers-reduced-motion:reduce){.ticker div,.ping,.cur{animation:none}}
+</style>
 </head>
 <body>
 
-<style>
-.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--deep) 94%,transparent);backdrop-filter:blur(8px);color:#EFE9DF;border-bottom:1px solid #ffffff14}
-.nav .wrap{display:flex;align-items:center;gap:28px;padding:16px max(6vw,18px);flex-wrap:wrap;max-width:none}
-.logo{font:600 26px "Cormorant Garamond",serif;letter-spacing:.22em;text-decoration:none;display:flex;align-items:center}
-@media(max-width:480px){.nav .logo{font-size:21px}.nav .btn{padding:0 14px;font-size:14px;min-height:40px}}
-.logo .st{font-style:italic;font-weight:500;letter-spacing:.04em;margin-left:.42em;color:var(--champ,#C2A878)}
-.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.logo .o{display:inline-grid;place-items:center;width:.72em;height:.72em;border-radius:50%;border:1.5px solid var(--org);margin:0 .2em 0 .1em}
-.logo .o::after{content:"";width:4px;height:4px;border-radius:50%;background:var(--org)}
-.nav nav{display:flex;gap:30px;margin-left:auto;flex-wrap:wrap;font-size:15px;letter-spacing:.04em}
-@media(max-width:1400px) and (min-width:761px){.nav nav{gap:20px;font-size:14.5px;letter-spacing:.02em}.nav .wrap{gap:22px}}
-@media(max-width:1400px) and (min-width:761px){.nav nav a[href="#notes"],.nav nav a[href="#process"],.nav nav a[href="#convert"]{display:none}}
-.nav nav a{text-decoration:none;opacity:.78;transition:opacity .3s}.nav nav a:hover,.nav nav a.blog{opacity:1}.nav nav a.blog{color:#fff;border-bottom:1px solid var(--org);padding-bottom:2px}#film .tr{max-width:680px;margin:22px auto 0;font-size:15px;line-height:1.7}#film .tr summary{cursor:pointer;text-align:center;letter-spacing:.03em;font-size:14.5px}#film .tr p{margin:12px 0 0;opacity:.88}
-.nav .btn{min-height:42px;padding:0 22px;background:transparent;border-color:#ffffff40;color:#EFE9DF}.nav .btn:hover{border-color:var(--org);color:#fff}
-@media(max-width:760px){.nav nav{order:3;width:100%;margin:0;gap:22px;font-size:14.5px}.nav .btn{margin-left:auto}}
-</style>
 <header class="nav"><div class="wrap">
   <a class="logo" href="/" aria-label="FOUND Studio home">F<span class="o"><span class="sr">O</span></span>UND<span class="st"><span class="sr"> </span>Studio</span></a>
-  <nav aria-label="Main"><a href="#convert">How it works</a><div class="areas svcs"><a href="/services/">Services</a><div class="areas-m"><div><b>Get found</b><a href="/services/local-seo/">Local SEO</a><a href="/services/answer-engine-optimization/">AEO for AI search</a><a href="/services/google-business-profile/">Google Business Profile</a></div><div><b>Win the lead</b><a href="/services/lead-generation-websites/">Lead generation websites</a><a href="/services/website-redesign/">Website redesign</a></div><div><b>Stand out</b><a href="/services/branding/">Branding</a><a href="/services/bespoke-event-websites/">Event &amp; trip websites</a></div><a class="all" href="/services/">All services &rarr;</a></div></div><div class="areas inds"><a href="/new-jersey/industries/">Industries</a><div class="areas-m"><div><b>Home services</b><a href="/new-jersey/plumbers/">Plumbing</a><a href="/new-jersey/hvac/">HVAC</a><a href="/new-jersey/electricians/">Electrical</a><a href="/new-jersey/appliance-repair/">Appliance repair</a><a href="/new-jersey/handyman/">Handyman</a><a href="/new-jersey/locksmiths/">Locksmith</a><a href="/new-jersey/garage-doors/">Garage doors</a><a href="/new-jersey/pest-control/">Pest control</a><a href="/new-jersey/cleaning-services/">Cleaning services</a><a href="/new-jersey/restoration/">Water and fire restoration</a><a href="/new-jersey/junk-removal/">Junk removal</a><a href="/new-jersey/movers/">Moving</a></div><div><b>Building &amp; exteriors</b><a href="/new-jersey/roofers/">Roofing</a><a href="/new-jersey/remodeling/">Remodeling</a><a href="/new-jersey/construction/">Construction</a><a href="/new-jersey/painters/">Painting</a><a href="/new-jersey/flooring/">Flooring</a><a href="/new-jersey/windows-doors/">Windows and doors</a><a href="/new-jersey/siding-gutters/">Siding and gutters</a><a href="/new-jersey/concrete-masonry/">Concrete and masonry</a><a href="/new-jersey/fencing/">Fencing</a><a href="/new-jersey/solar/">Solar</a></div><div><b>Outdoor &amp; property</b><a href="/new-jersey/landscapers/">Landscaping</a><a href="/new-jersey/tree-services/">Tree services</a><a href="/new-jersey/pool-services/">Pool services</a><a href="/new-jersey/pressure-washing/">Pressure washing</a><a href="/new-jersey/snow-removal/">Snow removal</a><b style="margin-top:14px">Auto</b><a href="/new-jersey/towing/">Towing</a><a href="/new-jersey/auto-repair/">Auto services</a></div><div><b>Practices &amp; firms</b><a href="/new-jersey/dentists/">Dental practices</a><a href="/new-jersey/med-spas/">Med spas</a><a href="/new-jersey/chiropractors/">Chiropractors</a><a href="/new-jersey/law-firms/">Law firms</a><a href="/new-jersey/real-estate/">Real estate</a><a href="/new-jersey/restaurants/">Restaurants</a></div><a class="all" href="/new-jersey/industries/">All 35 industries we serve in New Jersey &rarr;</a></div></div><div class="areas"><a href="/new-jersey/">Areas Served</a><div class="areas-m"><div><b>North Jersey</b><a href="/new-jersey/bergen-county/">Bergen County</a><a href="/new-jersey/essex-county/">Essex County</a><a href="/new-jersey/hudson-county/">Hudson County</a><a href="/new-jersey/morris-county/">Morris County</a><a href="/new-jersey/passaic-county/">Passaic County</a><a href="/new-jersey/sussex-county/">Sussex County</a><a href="/new-jersey/union-county/">Union County</a><a href="/new-jersey/warren-county/">Warren County</a></div><div><b>Central Jersey</b><a href="/new-jersey/hunterdon-county/">Hunterdon County</a><a href="/new-jersey/mercer-county/">Mercer County</a><a href="/new-jersey/middlesex-county/">Middlesex County</a><a href="/new-jersey/monmouth-county/">Monmouth County</a><a href="/new-jersey/ocean-county/">Ocean County</a><a href="/new-jersey/somerset-county/">Somerset County</a></div><div><b>South Jersey</b><a href="/new-jersey/atlantic-county/">Atlantic County</a><a href="/new-jersey/burlington-county/">Burlington County</a><a href="/new-jersey/camden-county/">Camden County</a><a href="/new-jersey/cape-may-county/">Cape May County</a><a href="/new-jersey/cumberland-county/">Cumberland County</a><a href="/new-jersey/gloucester-county/">Gloucester County</a><a href="/new-jersey/salem-county/">Salem County</a></div><div><b>Home base</b><a href="/new-jersey/hackettstown/">Hackettstown</a></div><a class="all" href="/new-jersey/">All of New Jersey, from South Jersey to North Jersey</a></div></div><a href="/google-visibility-checker/">Google Visibility Checker</a><a class="blog" href="/blog/">Blog</a><a class="blog" href="/work/lakeland-surveying/">Case Study</a><a href="#work">Work</a><a href="#notes">Notes</a><a href="#process">Process</a><a href="/about/">About</a></nav>
-  <a class="btn" href="#audit">Free lead audit</a>
+  <nav aria-label="Main"><div class="areas svcs"><a href="/services/">Services</a><div class="areas-m"><div><b>Get found</b><a href="/services/local-seo/">Local SEO</a><a href="/services/answer-engine-optimization/">AEO for AI search</a><a href="/services/google-business-profile/">Google Business Profile</a></div><div><b>Win the lead</b><a href="/services/lead-generation-websites/">Lead generation websites</a><a href="/services/website-redesign/">Website redesign</a></div><div><b>Stand out</b><a href="/services/branding/">Branding</a><a href="/services/bespoke-event-websites/">Event &amp; trip websites</a></div><a class="all" href="/services/">All services &rarr;</a></div></div><div class="areas inds"><a href="/new-jersey/industries/">Industries</a><div class="areas-m"><div><b>Home services</b><a href="/new-jersey/plumbers/">Plumbing</a><a href="/new-jersey/hvac/">HVAC</a><a href="/new-jersey/electricians/">Electrical</a><a href="/new-jersey/appliance-repair/">Appliance repair</a><a href="/new-jersey/handyman/">Handyman</a><a href="/new-jersey/locksmiths/">Locksmith</a><a href="/new-jersey/garage-doors/">Garage doors</a><a href="/new-jersey/pest-control/">Pest control</a><a href="/new-jersey/cleaning-services/">Cleaning services</a><a href="/new-jersey/restoration/">Water and fire restoration</a><a href="/new-jersey/junk-removal/">Junk removal</a><a href="/new-jersey/movers/">Moving</a></div><div><b>Building &amp; exteriors</b><a href="/new-jersey/roofers/">Roofing</a><a href="/new-jersey/remodeling/">Remodeling</a><a href="/new-jersey/construction/">Construction</a><a href="/new-jersey/painters/">Painting</a><a href="/new-jersey/flooring/">Flooring</a><a href="/new-jersey/windows-doors/">Windows and doors</a><a href="/new-jersey/siding-gutters/">Siding and gutters</a><a href="/new-jersey/concrete-masonry/">Concrete and masonry</a><a href="/new-jersey/fencing/">Fencing</a><a href="/new-jersey/solar/">Solar</a></div><div><b>Outdoor &amp; property</b><a href="/new-jersey/landscapers/">Landscaping</a><a href="/new-jersey/tree-services/">Tree services</a><a href="/new-jersey/pool-services/">Pool services</a><a href="/new-jersey/pressure-washing/">Pressure washing</a><a href="/new-jersey/snow-removal/">Snow removal</a><b style="margin-top:14px">Auto</b><a href="/new-jersey/towing/">Towing</a><a href="/new-jersey/auto-repair/">Auto services</a></div><div><b>Practices &amp; firms</b><a href="/new-jersey/dentists/">Dental practices</a><a href="/new-jersey/med-spas/">Med spas</a><a href="/new-jersey/chiropractors/">Chiropractors</a><a href="/new-jersey/law-firms/">Law firms</a><a href="/new-jersey/real-estate/">Real estate</a><a href="/new-jersey/restaurants/">Restaurants</a></div><a class="all" href="/new-jersey/industries/">All 35 industries we serve in New Jersey &rarr;</a></div></div><div class="areas"><a href="/new-jersey/">Areas Served</a><div class="areas-m"><div><b>North Jersey</b><a href="/new-jersey/bergen-county/">Bergen County</a><a href="/new-jersey/essex-county/">Essex County</a><a href="/new-jersey/hudson-county/">Hudson County</a><a href="/new-jersey/morris-county/">Morris County</a><a href="/new-jersey/passaic-county/">Passaic County</a><a href="/new-jersey/sussex-county/">Sussex County</a><a href="/new-jersey/union-county/">Union County</a><a href="/new-jersey/warren-county/">Warren County</a></div><div><b>Central Jersey</b><a href="/new-jersey/hunterdon-county/">Hunterdon County</a><a href="/new-jersey/mercer-county/">Mercer County</a><a href="/new-jersey/middlesex-county/">Middlesex County</a><a href="/new-jersey/monmouth-county/">Monmouth County</a><a href="/new-jersey/ocean-county/">Ocean County</a><a href="/new-jersey/somerset-county/">Somerset County</a></div><div><b>South Jersey</b><a href="/new-jersey/atlantic-county/">Atlantic County</a><a href="/new-jersey/burlington-county/">Burlington County</a><a href="/new-jersey/camden-county/">Camden County</a><a href="/new-jersey/cape-may-county/">Cape May County</a><a href="/new-jersey/cumberland-county/">Cumberland County</a><a href="/new-jersey/gloucester-county/">Gloucester County</a><a href="/new-jersey/salem-county/">Salem County</a></div><div><b>Home base</b><a href="/new-jersey/hackettstown/">Hackettstown</a></div><a class="all" href="/new-jersey/">All of New Jersey, from South Jersey to North Jersey</a></div></div><a href="/google-visibility-checker/">Rank Checker</a><a href="/blog/">Blog</a><a href="#work">Work</a><a href="/about/">About</a></nav>
+  <a class="btn" href="#book">Book a demo</a>
 </div></header>
 
-<style>
-.hero{background:radial-gradient(900px 520px at 80% 0,#123a5f 0,transparent 65%),var(--deep);color:#EFE9DF;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:linear-gradient(90deg,transparent,var(--champ),transparent);opacity:.5}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(36px,6vw,88px);align-items:center}
-.hero h1{font-size:clamp(44px,6.4vw,82px);font-weight:500}
-.hero h1 em{color:var(--champ)}
-.hero p{font-size:19px;color:#b9c6d2;max-width:50ch;margin:28px 0 38px}
-.hero p.promise{margin:-14px 0 34px;padding:14px 18px;border-left:2px solid var(--org);background:#ffffff0a;font-size:17px;color:#EFE9DF}.hero p.promise b{font-weight:500;color:#fff}
-.hero .btn{background:#EFE9DF;color:var(--deep);border-color:#EFE9DF}.hero .btn:hover{background:transparent;color:#EFE9DF}
-.hero .ghost{background:transparent;color:#EFE9DF;border-color:#ffffff40;margin-left:12px}.hero .ghost:hover{border-color:var(--champ)}
-.disc{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:44px;font:italic 500 19px "Cormorant Garamond",serif;color:#9fb0c0}
-.disc span+span::before{content:"·";margin-right:22px;color:var(--champ)}
-.place{position:relative;background:#FFFDF9;color:#0B2A45;padding:30px 28px 34px;box-shadow:0 40px 80px -30px #000c;outline:1px solid #C2A87855;outline-offset:-10px}
-.place .q{font:italic 500 20px "Cormorant Garamond",serif;color:#7d6a4d;text-align:center;padding-bottom:16px;border-bottom:1px solid #E2DACB;transition:opacity .4s}
-.list{transition:opacity .4s}.fade{opacity:0}.row.snap{transition:none}
-.list{position:relative;height:300px;margin-top:10px}
-.row{position:absolute;left:0;right:0;height:72px;display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;padding:0 6px;border-bottom:1px solid #EEE7DA;transition:top 1s cubic-bezier(.6,.05,.3,1)}
-.row b{font:500 26px "Cormorant Garamond",serif;color:#a99a80}
-.row .n{font:500 21px "Cormorant Garamond",serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.row .s{font-size:13px;color:#7b8794}.row .st{color:var(--champ);font-size:12px;letter-spacing:2px;white-space:nowrap}
-.row.you{box-shadow:inset 2px 0 0 var(--org)}.row.you .n{font-style:italic}.row.you b{color:var(--org)}
-.cards{position:absolute;right:-18px;bottom:-26px;display:grid;gap:8px;justify-items:end}
-.cc{background:var(--navy);color:#EFE9DF;font:italic 500 17px "Cormorant Garamond",serif;padding:10px 20px;border:1px solid #C2A87866;box-shadow:0 14px 28px -12px #000b;opacity:0;transform:translateY(10px);transition:.6s}
-.cc.on{opacity:1;transform:none}
-@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.cards{right:10px}}
-@media(max-width:480px){.hero .ghost{margin:12px 0 0}}
-</style>
 <main>
-<section class="hero band" id="top"><div class="wrap">
-  <div>
-    <h1>Be found. Be called. Be <em>remembered.</em></h1>
-    <p>You run the business. We build — or rebuild — the website that makes your phone ring with calls, texts and emails from new customers. Done for you, start to finish, by a studio that runs service businesses too.</p>
-    <p class="promise"><b>Live in one week.</b> No messing around. <b>You don't pay until your first phone call.</b></p>
-    <a class="btn" href="#contact">Get more calls</a><a class="btn ghost" href="#convert">See how it works</a>
-    <div class="disc"><span>Done for you</span><span>Calls</span><span>Texts</span><span>Emails</span></div>
+<section class="home-hero" id="top">
+  <svg class="topo" aria-hidden="true" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+    <g transform="translate(1100 420)" fill="none" stroke="#35A79B" stroke-width="1.2">
+      <path stroke-opacity=".55" transform="scale(.45) rotate(8)" d="M0,-100 C55,-98 104,-52 98,4 C92,58 46,104 -8,96 C-62,88 -102,44 -96,-8 C-90,-60 -52,-102 0,-100Z"/>
+      <path stroke-opacity=".45" transform="scale(.9) rotate(18)" d="M0,-100 C55,-98 104,-52 98,4 C92,58 46,104 -8,96 C-62,88 -102,44 -96,-8 C-90,-60 -52,-102 0,-100Z"/>
+      <path stroke-opacity=".38" transform="scale(1.4) rotate(30)" d="M0,-100 C60,-96 110,-48 100,8 C92,62 40,110 -14,98 C-66,86 -106,40 -96,-12 C-86,-64 -56,-104 0,-100Z"/>
+      <path stroke-opacity=".32" transform="scale(1.95) rotate(41)" d="M0,-100 C55,-98 104,-52 98,4 C92,58 46,104 -8,96 C-62,88 -102,44 -96,-8 C-90,-60 -52,-102 0,-100Z"/>
+      <path stroke-opacity=".26" transform="scale(2.55) rotate(52)" d="M0,-100 C64,-94 112,-42 102,12 C92,66 36,112 -18,98 C-70,84 -108,36 -96,-16 C-84,-68 -58,-104 0,-100Z"/>
+      <path stroke-opacity=".2" transform="scale(3.2) rotate(61)" d="M0,-100 C55,-98 104,-52 98,4 C92,58 46,104 -8,96 C-62,88 -102,44 -96,-8 C-90,-60 -52,-102 0,-100Z"/>
+      <path stroke-opacity=".15" transform="scale(3.95) rotate(72)" d="M0,-100 C64,-94 112,-42 102,12 C92,66 36,112 -18,98 C-70,84 -108,36 -96,-16 C-84,-68 -58,-104 0,-100Z"/>
+      <path stroke-opacity=".11" transform="scale(4.8) rotate(80)" d="M0,-100 C55,-98 104,-52 98,4 C92,58 46,104 -8,96 C-62,88 -102,44 -96,-8 C-90,-60 -52,-102 0,-100Z"/>
+      <path stroke-opacity=".08" transform="scale(5.8) rotate(90)" d="M0,-100 C64,-94 112,-42 102,12 C92,66 36,112 -18,98 C-70,84 -108,36 -96,-16 C-84,-68 -58,-104 0,-100Z"/>
+    </g>
+    <g transform="translate(1100 420)"><circle class="ping" r="22" fill="none" stroke="#FF6A2B" stroke-width="2"/><circle r="10" fill="#FF6A2B"/></g>
+  </svg>
+  <div class="wrap">
+    <div class="tagrow mono"><span>Lead generation websites</span><span>Local SEO &amp; AEO</span><span>All of New Jersey</span></div>
+    <h1>Get<br>found<span class="dot">.</span></h1>
+    <div class="hero-row">
+      <div class="hero-copy">
+        <p class="tag">No frills. <span>Just leads.</span></p>
+        <p>When someone nearby searches Google, asks ChatGPT, or checks reviews for what you do, your business should be the answer. We build, or rebuild, the website that makes your phone ring with calls, texts and emails. Done for you, start to finish, by a studio that runs service businesses too.</p>
+        <p class="promise"><b>Live in one week.</b> No messing around. <b>You don't pay until your first phone call.</b></p>
+        <div class="ctas"><a class="btn" href="#book">Book a demo call →</a><a class="btn ghost" href="#audit">See where you rank</a></div>
+      </div>
+      <div class="pack" role="img" aria-label="Animated map-pack search results: your business climbs from fourth place to first and a new lead arrives">
+        <div class="pack-top mono"><span>Map pack</span><span class="q" id="pq">“junk removal near me”</span></div>
+        <div class="rows" id="rows" aria-hidden="true"></div>
+        <div class="pack-foot mono" aria-hidden="true"><span>Example result</span><span class="lead-in off" id="lead">→ A new call</span></div>
+      </div>
+    </div>
   </div>
-  <div class="place" aria-label="Animated search results: for plumbing, dental, HVAC, roofing and junk removal searches, a local business rises from fourth to first and enquiries arrive">
-    <div class="q" id="q">“junk removal near me”</div>
-    <div class="list" id="list"></div>
-    <div class="cards" id="cards" aria-hidden="true"></div>
-  </div>
-</div></section>
+</section>
 
-<style>
-.proof{border-bottom:1px solid var(--line);padding:26px max(6vw,18px)}
-.proof .wrap{display:flex;flex-wrap:wrap;gap:12px 34px;align-items:baseline;justify-content:center;font-size:15px;color:var(--mute)}
-.proof em{font:italic 500 19px "Cormorant Garamond",serif;color:var(--ink)}.proof a{text-decoration:none;border-bottom:1px solid transparent;transition:border-color .3s}.proof a:hover{border-color:var(--org)}
-</style>
-<style>
-#film{background:var(--deep);color:#EFE9DF;padding:clamp(36px,5vw,64px) max(6vw,18px) clamp(56px,7vw,96px);border-top:1px solid #ffffff14}
-#film .wrap{max-width:1040px}
-#film .kick{justify-content:center}
-#film h2{text-align:center;font-size:clamp(30px,3.6vw,44px);margin-bottom:26px}#film h2 em{color:var(--champ)}
-.vid{position:relative;aspect-ratio:16/9;background:#000;box-shadow:0 40px 80px -30px #000c;outline:1px solid #C2A87855;outline-offset:-1px}
-.vid video{display:block;width:100%;height:100%;object-fit:cover}
-.vid .play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;width:100%;background:linear-gradient(180deg,#071D3100 40%,#071D3199);border:0;color:#EFE9DF;font:400 14px Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:opacity .3s}
-.vid .play i{display:flex;align-items:center;justify-content:center;width:84px;height:84px;border-radius:50%;background:#071D31cc;border:1px solid #EFE9DF88;transition:background .3s,border-color .3s,transform .3s}
-.vid .play svg{width:28px;height:28px;margin-left:5px;fill:#EFE9DF}
-.vid .play:hover i,.vid .play:focus-visible i{background:var(--org);border-color:var(--org);transform:scale(1.06)}
-.vid .play.off{opacity:0;pointer-events:none}
-</style>
-<section id="film" aria-labelledby="film-h"><div class="wrap">
-  <h2 id="film-h">Stop losing leads to <em>your competitors.</em></h2>
-  <div class="vid">
-    <video id="vid" playsinline preload="metadata" poster="/assets/video/stop-losing-leads.jpg" aria-label="Video: Stop losing leads to your competitors">
-      <source src="/assets/video/stop-losing-leads.mp4" type="video/mp4">
-    </video>
-    <button class="play" id="play" type="button" aria-label="Play video: Stop losing leads to your competitors (1:41)"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></i></button>
+<div class="ticker" aria-hidden="true"><div><span>junk removal near me</span><span>emergency plumber near me</span><span>best roofer in morris county</span><span>hvac repair open now</span><span>dentist accepting new patients</span><span>landscaper free estimate</span><span>electrician near me</span><span>land surveyor ocean county</span><span>junk removal near me</span><span>emergency plumber near me</span><span>best roofer in morris county</span><span>hvac repair open now</span><span>dentist accepting new patients</span><span>landscaper free estimate</span><span>electrician near me</span><span>land surveyor ocean county</span></div></div>
+
+<section class="sec dk" id="film" aria-labelledby="film-h"><div class="wrap">
+  <div class="filmrow">
+    <div class="vid">
+      <video id="vid" playsinline preload="metadata" poster="/assets/video/stop-losing-leads.jpg" aria-label="Video: Stop losing leads to your competitors">
+        <source src="/assets/video/stop-losing-leads.mp4" type="video/mp4">
+      </video>
+      <button class="play" id="play" type="button" aria-label="Play video: Stop losing leads to your competitors (1:41)"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></i><span class="mono">Watch · 1:41</span></button>
+    </div>
+    <div class="side">
+      <span class="kick">A word from Dan</span>
+      <h2 id="film-h" class="sh" style="font-size:clamp(46px,5.4vw,80px)">Stop losing leads to <span class="hl">your competitors.</span></h2>
+      <p>Twenty years in local marketing, from the Yellow Pages to Google to AI search. Ninety seconds on what actually makes the phone ring.</p>
+      <div class="yt"><a href="https://www.youtube.com/watch?v=ZP8K0H7mU7A" target="_blank" rel="noopener">Watch on YouTube</a><a href="https://www.youtube.com/@FoundStudioNJ" target="_blank" rel="noopener">Subscribe</a></div>
+      <details class="tr"><summary>Read the transcript</summary>
+        <p>Hi, my name is Dan Dougherty. Thank you for coming across my site. If you did, is it safe to say you are questioning your current website, or marketing is just too complicated and time-consuming?</p>
+        <p>As a business owner, you've got customers to look after, employees to manage, and an operation to run. The last thing you should be worrying about is your website. But let me ask you something. When someone who doesn't know you or your business searches Google or asks ChatGPT who the best company is in your area, is your name coming up, or is it your competitors?</p>
+        <p>That's where FOUND Studio comes in. We're business owners ourselves, not just another marketing agency. I have been in this industry since 2005 and seen all the changes, from Yellow Pages to Google to now AI search optimization. I've worked with thousands of small business owners, helping them get one thing: more clients. It's the only thing that matters.</p>
+        <p>We build and rebuild websites designed to do one thing: generate business. More phone calls, more texts, more emails, and more opportunities. No frills, just leads. From Google rankings and AI search optimization to branding, customer reviews, instant quote estimators, and lead generation, we handle everything from start to finish. No complicated technology, no bloated agency fees, and every lead belongs to you, not your competitors.</p>
+        <p>We also create bespoke digital experiences for corporate events, golf trips, and private occasions. Whether you're starting from scratch or your current website simply isn't delivering, we can help. Because having a website isn't enough anymore. Your customers need to find you. Be found, be called, be remembered.</p>
+        <p>Welcome to FOUND Studio. Enquire on the site and send us a message. We're happy to guide you in the right direction.</p>
+      </details>
+    </div>
   </div>
-  <p class="yt"><a href="https://www.youtube.com/watch?v=ZP8K0H7mU7A" target="_blank" rel="noopener">Watch on YouTube</a> · <a href="https://www.youtube.com/@FoundStudioNJ" target="_blank" rel="noopener">Subscribe to FOUND Studio</a></p>
-  <details class="tr"><summary>Read the transcript</summary>
-    <p>Hi, my name is Dan Dougherty. Thank you for coming across my site. If you did, is it safe to say you are questioning your current website, or marketing is just too complicated and time-consuming?</p>
-    <p>As a business owner, you've got customers to look after, employees to manage, and an operation to run. The last thing you should be worrying about is your website. But let me ask you something. When someone who doesn't know you or your business searches Google or asks ChatGPT who the best company is in your area, is your name coming up, or is it your competitors?</p>
-    <p>That's where FOUND Studio comes in. We're business owners ourselves, not just another marketing agency. I have been in this industry since 2005 and seen all the changes, from Yellow Pages to Google to now AI search optimization. I've worked with thousands of small business owners, helping them get one thing: more clients. It's the only thing that matters.</p>
-    <p>We build and rebuild websites designed to do one thing: generate business. More phone calls, more texts, more emails, and more opportunities. No frills, just leads. From Google rankings and AI search optimization to branding, customer reviews, instant quote estimators, and lead generation, we handle everything from start to finish. No complicated technology, no bloated agency fees, and every lead belongs to you, not your competitors.</p>
-    <p>We also create bespoke digital experiences for corporate events, golf trips, and private occasions. Whether you're starting from scratch or your current website simply isn't delivering, we can help. Because having a website isn't enough anymore. Your customers need to find you. Be found, be called, be remembered.</p>
-    <p>Welcome to FOUND Studio. Enquire on the site and send us a message. We're happy to guide you in the right direction.</p>
-  </details>
 </div></section>
 
 <div class="proof"><div class="wrap">
-  <em>Live and working —</em>
+  <span class="mono">Live and working</span>
   <a href="https://hackettstownjunkremoval.com/" target="_blank" rel="noopener">hackettstownjunkremoval.com</a>
   <a href="https://landsurveyingoceancountynj.com/" target="_blank" rel="noopener">landsurveyingoceancountynj.com</a>
+  <a href="https://cloverleafkillarney.com/" target="_blank" rel="noopener">cloverleafkillarney.com</a>
   <a href="https://noexcusesireland.golf/" target="_blank" rel="noopener">noexcusesireland.golf</a>
   <a href="https://doughertyevents.com/" target="_blank" rel="noopener">doughertyevents.com</a>
 </div></div>
 
-<style>
-#film .yt{text-align:center;margin:18px 0 0;font-size:14.5px;letter-spacing:.03em}#film .yt a{color:inherit;text-decoration:none;border-bottom:1px solid var(--org);padding-bottom:2px}
-#aeo{background:var(--card);border-bottom:1px solid var(--line)}
-#aeo .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,88px);align-items:center}
-#aeo ul.pts{list-style:none;margin:28px 0 30px;padding:0;border-top:1px solid var(--line)}
-#aeo .pts li{padding:11px 0 11px 28px;border-bottom:1px solid var(--line);position:relative;font-size:16px}
-#aeo .pts li::before{content:"";position:absolute;left:0;top:23px;width:14px;height:1px;background:var(--org)}
-#aeo .more{text-decoration:none;font-size:15px;letter-spacing:.05em;border-bottom:1px solid var(--org);padding-bottom:3px}
-.chat{background:#FFFDF9;color:#0B2A45;border:1px solid #E2DACB;box-shadow:0 40px 80px -36px #0B2A4580;font-size:15.5px;line-height:1.6;min-height:470px;display:flex;flex-direction:column}
-.chat .top{display:flex;align-items:center;gap:10px;padding:14px 20px;border-bottom:1px solid #EEE7DA;font-size:13px;letter-spacing:.06em;color:#7b8794}
-.chat .top svg{width:18px;height:18px;fill:none;stroke:#C2A878;stroke-width:1.4}
-.chat .top span{margin-left:auto;font:italic 500 15px "Cormorant Garamond",serif;letter-spacing:0;color:#a99a80}
-.chat .body{padding:22px 22px 18px;display:flex;flex-direction:column;gap:16px;flex:1}
-.chat .me{align-self:flex-end;max-width:86%;background:#0B2A45;color:#EFE9DF;padding:11px 16px;border-radius:16px 16px 4px 16px;min-height:46px}
-.chat .me .cur{display:inline-block;width:1px;height:1em;background:#EFE9DF;vertical-align:-2px;margin-left:2px;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.chat .ai{max-width:96%;opacity:0;transition:opacity .4s}.chat .ai.on{opacity:1}
-.chat .dots{display:none;gap:5px;padding:6px 2px}.chat .dots.on{display:flex}
-.chat .dots i{width:6px;height:6px;border-radius:50%;background:#C2A878;animation:dot 1.2s infinite}.chat .dots i:nth-child(2){animation-delay:.2s}.chat .dots i:nth-child(3){animation-delay:.4s}
-@keyframes dot{0%,80%,100%{opacity:.25}40%{opacity:1}}
-.chat .ai p{margin:0 0 10px}
-.chat ol{margin:0;padding:0;list-style:none;counter-reset:n}
-.chat ol li{counter-increment:n;padding:9px 0 9px 32px;border-top:1px solid #EEE7DA;position:relative;opacity:0;transform:translateY(6px);transition:opacity .45s,transform .45s}
-.chat ol li.on{opacity:1;transform:none}
-.chat ol li::before{content:counter(n);position:absolute;left:0;top:9px;font:500 19px "Cormorant Garamond",serif;color:#a99a80}
-.chat ol li.you{box-shadow:inset 2px 0 0 #E2731B;padding-left:34px;background:linear-gradient(90deg,#E2731B0d,transparent 70%)}
-.chat ol li.you::before{color:#E2731B;left:10px}
-.chat ol b{font-weight:500}.chat ol small{display:block;color:#6b7785;font-size:13.5px}
-.chat sup{font-size:10.5px;color:#E2731B;margin-left:2px}
-.chat .src{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;opacity:0;transition:opacity .5s}.chat .src.on{opacity:1}
-.chat .src span{font-size:12px;letter-spacing:.03em;border:1px solid #E2DACB;padding:4px 10px;border-radius:99px;color:#5b6977;background:#F7F4EE}
-.chat .src span:first-child{border-color:#E2731B88;color:#0B2A45}
-.chat .foot{border-top:1px solid #EEE7DA;padding:12px 20px;font-size:13px;color:#a7b0ba;display:flex;justify-content:space-between}
-@media(max-width:900px){#aeo .wrap{grid-template-columns:minmax(0,1fr)}.chat{min-height:500px}}
-</style>
-<section class="band" id="aeo"><div class="wrap">
+<section class="sec dk" id="services"><div class="wrap">
+  <div class="head">
+    <div><span class="kick">Map legend · what we do</span><h2>Every route ends at <span class="hl">revenue.</span></h2></div>
+    <p>One studio, one job: move a stranger on their phone a step closer to calling you, and show you the calls it brings in.</p>
+  </div>
+  <div class="legend">
+    <div class="leg">
+      <div class="lh"><h3>Get found</h3><span class="mono">01</span></div>
+      <p>Show up everywhere people look for a local pro.</p>
+      <a class="item" href="/services/local-seo/"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M4 30 L14 16 L20 22 L32 6" fill="none" stroke="#FF6A2B" stroke-width="3"/><path d="M24 6 H32 V14" fill="none" stroke="#FF6A2B" stroke-width="3"/></svg><div><b>Local SEO &amp; town pages</b><p>Pages built for the services and towns you want to win, so you rank where the money is.</p><span class="go">Local SEO →</span></div></a>
+      <a class="item" href="/services/answer-engine-optimization/"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 3 L21 15 L33 18 L21 21 L18 33 L15 21 L3 18 L15 15Z" fill="#FF6A2B"/></svg><div><b>AEO for AI search</b><p>Clear, citable answers so ChatGPT, Gemini and Google's AI name you.</p><span class="go">AEO →</span></div></a>
+      <a class="item" href="/services/google-business-profile/"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 34 C18 34 6 22 6 14 A12 12 0 0 1 30 14 C30 22 18 34 18 34Z" fill="none" stroke="#FF6A2B" stroke-width="3"/><circle cx="18" cy="14" r="4" fill="#FF6A2B"/></svg><div><b>Google Business Profile</b><p>A listing tuned for the map pack: categories, services, photos, posts and Q&amp;A.</p><span class="go">Google listings →</span></div></a>
+      <a class="item" href="/blog/"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="6" y="4" width="24" height="28" fill="none" stroke="#FF6A2B" stroke-width="3"/><path d="M11 12 H25 M11 18 H25 M11 24 H19" stroke="#FF6A2B" stroke-width="2.5"/></svg><div><b>Blogging</b><p>Local, useful posts that answer real customer questions and keep your site growing.</p><span class="go">Read ours →</span></div></a>
+    </div>
+    <div class="leg">
+      <div class="lh"><h3>Drive leads</h3><span class="mono">02</span></div>
+      <p>Turn a search into a call, a text or a quote request.</p>
+      <a class="item" href="/services/lead-generation-websites/"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="4" y="6" width="28" height="22" fill="none" stroke="#35A79B" stroke-width="3"/><path d="M12 33 H24" stroke="#35A79B" stroke-width="3"/><path d="M10 14 H22 M10 20 H18" stroke="#35A79B" stroke-width="2.5"/></svg><div><b>Lead generation websites</b><p>Tap-to-call, three-field quote forms and instant price estimators on every page.</p><span class="go">Websites →</span></div></a>
+      <a class="item" href="/services/website-redesign/"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M28 12 A11 11 0 1 0 29 22" fill="none" stroke="#35A79B" stroke-width="3"/><path d="M22 12 H29 V5" fill="none" stroke="#35A79B" stroke-width="3"/></svg><div><b>Website rebuilds</b><p>Keep your domain and rankings, lose the site that never rings.</p><span class="go">Rebuilds →</span></div></a>
+      <a class="item" href="/services/google-business-profile/"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 4 L22 13 L32 14 L24.5 20.5 L27 30 L18 25 L9 30 L11.5 20.5 L4 14 L14 13Z" fill="#35A79B"/></svg><div><b>Reviews</b><p>Steady, honest review requests after every job, within Google's rules.</p><span class="go">Reviews →</span></div></a>
+      <div class="item"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M4 6 H32 V24 H14 L7 31 V24 H4Z" fill="none" stroke="#35A79B" stroke-width="3"/><circle cx="12" cy="15" r="2" fill="#35A79B"/><circle cx="18" cy="15" r="2" fill="#35A79B"/><circle cx="24" cy="15" r="2" fill="#35A79B"/></svg><div><b>Chat &amp; texting</b><p>An assistant that answers at 11 PM, and one-tap texting so a missed call becomes a conversation.</p></div></div>
+    </div>
+    <div class="leg">
+      <div class="lh"><h3>Drive revenue</h3><span class="mono">03</span></div>
+      <p>Know what's working and look established doing it.</p>
+      <div class="item"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="5" y="20" width="6" height="12" fill="#EDE6D6"/><rect x="15" y="13" width="6" height="19" fill="#EDE6D6"/><rect x="25" y="5" width="6" height="27" fill="#FF6A2B"/></svg><div><b>Reporting</b><p>One plain monthly page: calls, texts, forms and booked jobs, traced to where they came from.</p></div></div>
+      <a class="item" href="/services/branding/"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="14" fill="none" stroke="#EDE6D6" stroke-width="3"/><circle cx="18" cy="18" r="7" fill="none" stroke="#EDE6D6" stroke-width="3"/><circle cx="18" cy="18" r="2.5" fill="#FF6A2B"/></svg><div><b>Branding</b><p>A name, a look and a voice that make a small company read as an established one.</p><span class="go">Branding →</span></div></a>
+      <a class="item" href="/services/bespoke-event-websites/"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="4" y="9" width="28" height="20" fill="none" stroke="#EDE6D6" stroke-width="3"/><path d="M4 9 L18 20 L32 9" fill="none" stroke="#EDE6D6" stroke-width="3"/><circle cx="18" cy="20" r="3" fill="#FF6A2B"/></svg><div><b>Event &amp; trip sites</b><p>Golf trips, holiday evenings, reunions: film, itinerary and RSVP on your own domain.</p><span class="go">Bespoke sites →</span></div></a>
+      <div class="stat"><span class="mono" style="color:#9FB3AE">Our own junk hauling site</span><strong>40–50 leads a month</strong><span>Calls, texts and quote requests, every one owned by the business.</span></div>
+    </div>
+  </div>
+  <div class="keep">
+    <div><span class="kick" style="color:#A63A0A">Every lead is yours</span><h3>You keep the leads<span class="hl" style="color:#FF6A2B">.</span></h3></div>
+    <div><p class="big">No third party sitting in the middle. No lead sold to you and four of your competitors at the same time.</p><p>Lead marketplaces sell the same homeowner to several contractors and make you race to call first. With FOUND, the calls, texts and forms go straight to you, on your own site and your own Google listing. We never share, sell or resell a lead, and if you already own your domain, you keep it.</p></div>
+  </div>
+</div></section>
+
+<section class="sec cr" id="aeo"><div class="wrap ai-grid">
   <div>
-    <div class="kick">Answer engines</div>
-    <h2>Ask an AI who to call. <em>Hear your name.</em></h2>
+    <span class="kick">Answer engine optimization</span>
+    <h2 class="sh" style="font-size:clamp(52px,7vw,100px)">Ask an AI who to call. <span class="hl">Hear your name.</span></h2>
     <p class="lede">More customers now ask AI assistants, not search boxes, who to hire. Those assistants name just a handful of businesses. We build the website, listings and answers that make yours one of them.</p>
-    <ul class="pts"><li>Pages that answer real questions in plain language</li><li>Structured data AI tools read without guessing</li><li>The same name, phone and services on every listing</li><li>Steady, honest reviews</li></ul>
-    <a class="more" href="/services/answer-engine-optimization/">How answer engine optimization works</a>
+    <ul><li>Pages that answer real questions in plain language</li><li>Structured data AI tools read without guessing</li><li>The same name, phone and services on every listing</li><li>Steady, honest reviews</li></ul>
+    <a class="more" href="/services/answer-engine-optimization/">How answer engine optimization works →</a>
   </div>
   <div class="chat" role="img" aria-label="Illustration: a homeowner asks an AI assistant for a local recommendation and the assistant names Your Business first, citing its website">
-    <div class="top"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2l1.8 5.2L17 9l-5.2 1.8L10 16l-1.8-5.2L3 9l5.2-1.8z"/></svg>AI ASSISTANT<span>An illustration</span></div>
+    <div class="top mono"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2l1.8 5.2L17 9l-5.2 1.8L10 16l-1.8-5.2L3 9l5.2-1.8z"/></svg>AI assistant<span>An illustration</span></div>
     <div class="body" aria-hidden="true">
       <div class="me" id="aq"></div>
       <div class="dots" id="adots"><i></i><i></i><i></i></div>
       <div class="ai" id="aa"></div>
     </div>
-    <div class="foot" aria-hidden="true"><span>Ask anything</span><span>↵</span></div>
+    <div class="foot mono" aria-hidden="true"><span>Ask anything</span><span>↵</span></div>
   </div>
 </div></section>
 
-<style>
-.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:56px;border-top:1px solid var(--line)}
-.who article{padding:40px 44px 8px 0}.who article+article{padding:40px 0 8px 44px;border-left:1px solid var(--line)}
-.who h3{font-size:32px}.who h3 em{font-style:italic;color:var(--org)}
-.who p{color:var(--mute);margin:14px 0 18px}
-.who ul{margin:0;padding:0;list-style:none}.who li{padding:10px 0 10px 28px;border-top:1px solid var(--line);position:relative}
-.who li::before{content:"";position:absolute;left:0;top:21px;width:14px;height:1px;background:var(--champ)}
-@media(max-width:760px){.who{grid-template-columns:minmax(0,1fr)}.who article,.who article+article{padding:36px 0 8px;border-left:0}.who article+article{border-top:1px solid var(--line);margin-top:24px}}
-</style>
-<section class="band" id="owners"><div class="wrap">
-  <div class="kick">For business owners</div>
-  <h2>No time to build a website? <em>That's the point.</em></h2>
-  <p class="lede">You're on job sites, under sinks and in front of customers — not wrestling with website builders. Hand it to us. You approve, we handle the rest. No frills, no agency overhead, and usually a lower price than the big shops.</p>
+<section class="sec dk" id="convert"><div class="wrap">
+  <div class="head">
+    <div><span class="kick">For business owners</span><h2>No time to build a website? <span class="hl">That's the point.</span></h2></div>
+    <p>You're on job sites, under sinks and in front of customers. Hand it to us. You approve, we handle the rest.</p>
+  </div>
   <div class="who">
-    <article><h3>No website <em>yet</em></h3>
+    <article><h3>No website <span class="hl">yet</span></h3>
       <p>We build one from nothing, written for your trade and your towns, and launch it with your Google listing connected.</p>
       <ul><li>Copy, design and photos handled for you</li><li>Your domain, hosting and email set up</li><li>Live in one week</li><li>One short call to get started</li></ul></article>
-    <article><h3>A website that <em>doesn't ring</em></h3>
+    <article><h3>A website that <span class="hl">doesn't ring</span></h3>
       <p>Most sites look fine and do nothing. We rebuild yours around one job: turning visitors into calls, texts and quote requests.</p>
       <ul><li>Keep your domain and the rankings you've earned</li><li>Clear prices and calls to action on every page</li><li>Faster on phones, where most customers are</li><li>Every call, text and form tracked</li></ul></article>
   </div>
-
-  <p class="trades"><b>Industries we serve:</b> <a href="/new-jersey/plumbers/">Plumbing</a><a href="/new-jersey/hvac/">HVAC</a><a href="/new-jersey/electricians/">Electrical</a><a href="/new-jersey/roofers/">Roofing</a><a href="/new-jersey/tree-services/">Tree services</a><a href="/new-jersey/landscapers/">Landscaping</a><a href="/new-jersey/remodeling/">Remodeling</a><a href="/new-jersey/construction/">Construction</a><a href="/new-jersey/painters/">Painting</a><a href="/new-jersey/fencing/">Fencing</a><a href="/new-jersey/garage-doors/">Garage doors</a><a href="/new-jersey/pool-services/">Pool services</a><a href="/new-jersey/movers/">Moving</a><a href="/new-jersey/locksmiths/">Locksmith</a><a href="/new-jersey/solar/">Solar</a><a href="/new-jersey/concrete-masonry/">Concrete and masonry</a><a href="/new-jersey/junk-removal/">Junk removal</a><a href="/new-jersey/flooring/">Flooring</a><a href="/new-jersey/windows-doors/">Windows and doors</a><a href="/new-jersey/siding-gutters/">Siding and gutters</a><a href="/new-jersey/pressure-washing/">Pressure washing</a><a href="/new-jersey/snow-removal/">Snow removal</a><a href="/new-jersey/handyman/">Handyman</a><a href="/new-jersey/appliance-repair/">Appliance repair</a><a href="/new-jersey/restoration/">Water and fire restoration</a><a href="/new-jersey/cleaning-services/">Cleaning services</a><a href="/new-jersey/pest-control/">Pest control</a><a href="/new-jersey/towing/">Towing</a><a href="/new-jersey/auto-repair/">Auto services</a><a href="/new-jersey/dentists/">Dental practices</a><a href="/new-jersey/med-spas/">Med spas</a><a href="/new-jersey/law-firms/">Law firms</a><a href="/new-jersey/restaurants/">Restaurants</a><a href="/new-jersey/real-estate/">Real estate</a><a href="/new-jersey/chiropractors/">Chiropractors</a><a href="/new-jersey/industries/">All industries &rarr;</a></p>
-</div></section>
-<style>
-.trades{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:48px 0 0;font-size:15px;color:var(--mute)}.trades b{font-weight:400;margin-right:6px}
-.trades a{text-decoration:none;border:1px solid var(--line);padding:7px 14px;color:var(--ink);transition:border-color .3s}.trades a:hover{border-color:var(--org)}
-#audit{background:radial-gradient(800px 480px at 15% 0,#123a5f 0,transparent 65%),var(--deep);color:#EFE9DF}
-#audit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,88px);align-items:start}
-#audit h2 em{color:var(--champ)}#audit .lede{color:#b9c6d2}
-#audit .btn{background:#EFE9DF;color:var(--deep);border-color:#EFE9DF;margin-top:34px}#audit .btn:hover{background:transparent;color:#EFE9DF}
-#audit .fine{margin-top:16px;font-size:14.5px;color:#8fa2b3}#audit .fine a{color:#EFE9DF}
-#audit ol{list-style:none;margin:0;padding:0;counter-reset:a;border-top:1px solid #ffffff22}
-#audit li{counter-increment:a;display:grid;grid-template-columns:44px minmax(0,1fr);gap:6px;padding:20px 0;border-bottom:1px solid #ffffff22;color:#b9c6d2;font-size:16px}
-#audit li::before{content:"0" counter(a);font:italic 500 22px "Cormorant Garamond",serif;color:var(--org)}
-#audit li b{display:block;color:#EFE9DF;font-weight:400;margin-bottom:2px}
-@media(max-width:860px){#audit .wrap{grid-template-columns:minmax(0,1fr)}}
-#faq .faq{margin-top:48px;max-width:880px;border-top:1px solid var(--line)}
-#faq details{border-bottom:1px solid var(--line)}
-#faq summary{cursor:pointer;list-style:none;padding:24px 0;display:grid;grid-template-columns:minmax(0,1fr) 24px;gap:18px;font:500 clamp(21px,2.2vw,26px)/1.25 "Cormorant Garamond",serif}
-#faq summary::-webkit-details-marker{display:none}#faq summary::after{content:"+";color:var(--org);font:300 26px Jost,sans-serif;text-align:right}
-#faq details[open] summary::after{content:"−"}#faq .a{padding:0 40px 26px 0;color:var(--mute);max-width:70ch}#faq .a p{margin:0}
-.mbar{display:none}
-@media(max-width:700px){.mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--deep);border-top:1px solid #C2A87855;padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px;transition:transform .3s}
-.mbar a{display:flex;align-items:center;justify-content:center;min-height:46px;text-decoration:none;font-size:15px;letter-spacing:.04em;color:#EFE9DF;border:1px solid #ffffff40}
-.mbar a.p{background:var(--org);border-color:var(--org);color:#fff}.mbar.hide{transform:translateY(110%)}body{padding-bottom:72px}}
-</style>
-<section class="band" id="audit" aria-labelledby="audit-h"><div class="wrap">
-  <div>
-    <div class="kick">Free lead audit</div>
-    <h2 id="audit-h">Find out where your <em>calls are going.</em></h2>
-    <p class="lede">A person, not a scanning tool, checks the five things that decide whether a customer calls you or the business above you. You get a short list of fixes, ranked by how many calls each is likely worth.</p>
-    <a class="btn" href="#contact" data-type="Free lead audit">Request my free audit</a>
-    <p class="fine">Free. No contract, no logins, no sales sequence. <a href="/free-lead-audit/">What's included</a> · <a href="/google-visibility-checker/">Check your Google rankings free</a></p>
-  </div>
-  <ol>
-    <li><span><b>Google Maps</b>Where you rank for your trade in your towns, and what the top three have that you don't.</span></li>
-    <li><span><b>AI answers</b>Whether ChatGPT, Gemini and Google's AI name you or a competitor.</span></li>
-    <li><span><b>Your site on a phone</b>Speed, tap-to-call, and whether a quote request actually reaches you.</span></li>
-    <li><span><b>Google Business Profile</b>Categories, service areas, photos and reviews against your competitors.</span></li>
-    <li><span><b>Lead leaks</b>Missed calls with no follow-up, forms going to an old inbox, untracked leads.</span></li>
-  </ol>
-</div></section>
-
-
-<style>
-#convert{background:var(--deep);color:#EFE9DF}#convert .lede{color:#b3c1cd}
-.chan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:56px;border-top:1px solid #ffffff22}
-.chan article{padding:38px 32px 6px;border-left:1px solid #ffffff22}.chan article:first-child{border-left:0;padding-left:0}
-.chan svg{width:40px;height:40px;fill:none;stroke:#EFE9DF;stroke-width:1.1;margin-bottom:20px}.chan svg .a{stroke:var(--org)}
-.chan h3{font-size:30px}.chan p{color:#b3c1cd;margin:12px 0 0;font-size:16px}
-.chan b{display:block;margin-top:18px;font:italic 500 19px "Cormorant Garamond",serif;color:var(--champ)}
-.conv{margin-top:56px;padding-top:30px;border-top:1px solid #ffffff22;display:flex;flex-wrap:wrap;gap:10px 34px;color:#b3c1cd;font-size:15.5px}
-.conv span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--org);margin-right:12px;vertical-align:middle}
-@media(max-width:860px){.chan{grid-template-columns:minmax(0,1fr)}.chan article{border-left:0;padding-left:0;border-top:1px solid #ffffff22}.chan article:first-child{border-top:0}}
-</style>
-<section class="band" id="convert"><div class="wrap">
-  <div class="kick">Built to convert</div>
-  <h2>Three ways in. <em>Every one goes to you.</em></h2>
-  <p class="lede">A FOUND site has one job: turn a stranger searching on their phone into a new customer contacting you. Every page is built around the three ways people actually reach a local business.</p>
   <div class="chan">
-    <article><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 6h6l3 8-4 3c2 4 4 6 8 8l3-4 8 3v6c0 2-2 4-4 4C18 34 6 22 6 10c0-2 2-4 5-4z"/><path class="a" d="M26 6a9 9 0 0 1 8 8"/></svg>
-      <h3>Calls</h3><p>Tap-to-call buttons that follow the thumb on every screen, so ready-to-buy customers reach you in one touch.</p><b>Straight to your phone</b></article>
-    <article><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 8h28v19H17l-8 6v-6H6z"/><path class="a" d="M13 16h14M13 21h9"/></svg>
-      <h3>Texts</h3><p>Many customers would rather text than talk. One tap opens a message to your number, with chat on the page when you want it.</p><b>Answer between jobs</b></article>
-    <article><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="9" width="30" height="22"/><path d="M5 9l15 12 15-12"/><path class="a" d="M24 33h11"/></svg>
-      <h3>Emails</h3><p>Short quote forms — three fields, not twelve — with price estimators that pre-qualify the job before it hits your inbox.</p><b>Leads that are yours alone</b></article>
+    <div><h3><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 6h6l3 8-4 3c2 4 4 6 8 8l3-4 8 3v6c0 2-2 4-4 4C18 34 6 22 6 10c0-2 2-4 5-4z"/></svg>Calls</h3><p>Tap-to-call that follows the thumb on every screen, so ready-to-buy customers reach you in one touch.</p></div>
+    <div><h3><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 8h28v19H17l-8 6v-6H6z"/></svg>Texts</h3><p>Many customers would rather text than talk. One tap opens a message to your number.</p></div>
+    <div><h3><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="9" width="30" height="22"/><path d="M5 9l15 12 15-12"/></svg>Emails</h3><p>Short quote forms with price estimators that pre-qualify the job before it reaches your inbox.</p></div>
   </div>
-  <div class="conv"><span>Fast on mobile</span><span>Prices before they ask</span><span>Reviews where they decide</span><span>Every lead tracked</span><span>Never resold to competitors</span><span>No-overhead pricing</span></div>
+  <div style="display:grid;gap:14px"><span class="kick">Industries we serve</span><div class="trades"> <a href="/new-jersey/plumbers/">Plumbing</a><a href="/new-jersey/hvac/">HVAC</a><a href="/new-jersey/electricians/">Electrical</a><a href="/new-jersey/roofers/">Roofing</a><a href="/new-jersey/tree-services/">Tree services</a><a href="/new-jersey/landscapers/">Landscaping</a><a href="/new-jersey/remodeling/">Remodeling</a><a href="/new-jersey/construction/">Construction</a><a href="/new-jersey/painters/">Painting</a><a href="/new-jersey/fencing/">Fencing</a><a href="/new-jersey/garage-doors/">Garage doors</a><a href="/new-jersey/pool-services/">Pool services</a><a href="/new-jersey/movers/">Moving</a><a href="/new-jersey/locksmiths/">Locksmith</a><a href="/new-jersey/solar/">Solar</a><a href="/new-jersey/concrete-masonry/">Concrete and masonry</a><a href="/new-jersey/junk-removal/">Junk removal</a><a href="/new-jersey/flooring/">Flooring</a><a href="/new-jersey/windows-doors/">Windows and doors</a><a href="/new-jersey/siding-gutters/">Siding and gutters</a><a href="/new-jersey/pressure-washing/">Pressure washing</a><a href="/new-jersey/snow-removal/">Snow removal</a><a href="/new-jersey/handyman/">Handyman</a><a href="/new-jersey/appliance-repair/">Appliance repair</a><a href="/new-jersey/restoration/">Water and fire restoration</a><a href="/new-jersey/cleaning-services/">Cleaning services</a><a href="/new-jersey/pest-control/">Pest control</a><a href="/new-jersey/towing/">Towing</a><a href="/new-jersey/auto-repair/">Auto services</a><a href="/new-jersey/dentists/">Dental practices</a><a href="/new-jersey/med-spas/">Med spas</a><a href="/new-jersey/law-firms/">Law firms</a><a href="/new-jersey/restaurants/">Restaurants</a><a href="/new-jersey/real-estate/">Real estate</a><a href="/new-jersey/chiropractors/">Chiropractors</a><a href="/new-jersey/industries/">All industries &rarr;</a></div></div>
 </div></section>
 
-<style>
-.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:64px;border-top:1px solid var(--line)}
-.svc article{padding:40px 30px 10px;border-left:1px solid var(--line)}.svc article:first-child{border-left:0;padding-left:0}
-.svc svg{width:44px;height:44px;margin-bottom:22px;stroke:var(--ink);fill:none;stroke-width:1.1}
-.svc svg .a{stroke:var(--org)}
-.svc p{color:var(--mute);margin:14px 0 20px;font-size:16px}
-.svc ul{margin:0;padding:0;list-style:none;font-size:15px}.svc li{padding:9px 0;border-top:1px solid var(--line)}.svc li a{text-decoration:none}.svc li a:hover{color:var(--org)}
-.svc .more{display:inline-block;margin-top:16px;font-size:14px;letter-spacing:.05em;text-decoration:none;border-bottom:1px solid var(--org);padding-bottom:2px}
-.svcmore{margin-top:44px;font-size:16px;color:var(--mute)}.svcmore a{text-decoration-color:var(--org);text-underline-offset:3px}
-@media(max-width:1000px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.svc article:nth-child(3){border-left:0;padding-left:0}}
-@media(max-width:580px){.svc{grid-template-columns:minmax(0,1fr)}.svc article{border-left:0;padding-left:0}}
-</style>
-<section class="band" id="services"><div class="wrap">
-  <div class="kick">What we do</div>
-  <h2>Four disciplines, <em>one standard.</em></h2>
-  <p class="lede">Be found where people search, turn that attention into enquiries, look established while you do it — and, when it's personal, make an occasion of it.</p>
-  <div class="svc">
-    <article><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="19" cy="19" r="13"/><circle class="a" cx="19" cy="19" r="5"/><path d="M28.5 28.5L40 40"/></svg>
-      <h3>Marketing</h3><p>Presence on Google, in Maps, and in the answers ChatGPT and Google's AI give.</p>
-      <ul><li><a href="/services/local-seo/">Local SEO &amp; town pages</a></li><li><a href="/services/answer-engine-optimization/">AEO for AI answer engines</a></li><li><a href="/services/google-business-profile/">Google Business Profile &amp; reviews</a></li><li>Editorial content &amp; reporting</li></ul><a class="more" href="/services/local-seo/">Learn more</a></article>
-    <article><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="7" y="10" width="30" height="22"/><path d="M7 10l15 12 15-12"/><path class="a" d="M14 38h16"/></svg>
-      <h3>Lead generation</h3><p>Sites composed to make the phone ring — calls, texts and quote requests delivered straight to the owner.</p>
-      <ul><li>Quote forms &amp; click-to-call</li><li>Instant price estimators</li><li>Chat &amp; text messaging</li><li>Every lead remains yours</li></ul><a class="more" href="/services/lead-generation-websites/">Learn more</a></article>
-    <article><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="17"/><circle cx="22" cy="22" r="10"/><circle class="a" cx="22" cy="22" r="2.5"/></svg>
-      <h3>Branding</h3><p>A name, a look and a voice that make a small company read as an established one.</p>
-      <ul><li>Identity &amp; colour</li><li>Headlines &amp; tone of voice</li><li>Film &amp; photography direction</li><li>Consistency across every listing</li></ul><a class="more" href="/services/branding/">Learn more</a></article>
-    <article><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="12" width="32" height="22"/><path d="M6 12l16 11 16-11"/><circle class="a" cx="22" cy="23" r="3"/></svg>
-      <h3>Bespoke sites</h3><p>Golf trips, holiday evenings, reunions. A private site with film, itinerary and RSVP does what a group text never will.</p>
-      <ul><li>Invitations &amp; RSVPs</li><li>Itineraries</li><li>Welcome films</li><li>Your own domain</li></ul><a class="more" href="/services/bespoke-event-websites/">Learn more</a></article>
+<section class="sec dk" id="why" style="background:#0D2321"><div class="wrap rc-grid">
+  <div>
+    <span class="kick">Why a small shop</span>
+    <h2 class="sh" style="font-size:clamp(52px,7vw,100px)">A nice site is easy now. <span class="hl">Getting it found is the hard part.</span></h2>
+    <p class="lede">Plenty of AI tools will build you a good-looking website in an afternoon. Then comes the bill to actually get it ranked, and that's where the prices get insane.</p>
+    <p class="strong">We're a small outfit. We build our tools in house, keep outside vendors to a minimum, and pass the savings to you. The person you talk to is the person doing the work. <a href="/about/" style="color:#FF6A2B">Meet Dan, the founder.</a></p>
   </div>
-  <p class="svcmore">See <a href="/services/">all services</a>, including <a href="/services/website-redesign/">website rebuilds</a>, or how we help <a href="/new-jersey/">New Jersey service businesses get more calls</a>, by county and by trade. Owners' questions are answered plainly in <a href="/answers/">Answers</a>.</p>
+  <div>
+    <div class="receipt">
+      <div class="h"><span>The usual stack</span><span>Monthly</span></div>
+      <div><span>AI website builder</span><span>$$</span></div>
+      <div><span>"SEO package" to rank it</span><span>$$$$</span></div>
+      <div><span>Review software</span><span>$$</span></div>
+      <div><span>Chat widget</span><span>$$</span></div>
+      <div><span>Texting platform</span><span>$$</span></div>
+      <div><span>Reporting dashboard</span><span>$$</span></div>
+      <div><span>Agency markup on all of it</span><span>$$$</span></div>
+      <div class="t"><span>7 vendors · 7 logins</span><s>Insane</s></div>
+    </div>
+    <div class="stub"><span class="mono">With FOUND</span><strong>One partner. Tools built in house.</strong><span>Rank tracking, reporting and lead tools we built ourselves. Fewer vendors, fewer costs passed to you.</span></div>
+  </div>
 </div></section>
 
-<style>
-#work{background:var(--card);border-block:1px solid var(--line)}
-.group{margin-top:72px}
-.ghead{display:flex;align-items:baseline;gap:18px;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:36px}
-.ghead h3{font-size:30px}.ghead span{color:var(--mute);font-size:15px}
-.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 44px}
-.case{display:flex;flex-direction:column}
-.bw{box-shadow:0 30px 60px -34px #0B2A4599;border:1px solid var(--line)}
-.bar{display:flex;align-items:center;gap:6px;background:light-dark(#EEE8DD,#132f49);padding:9px 12px;font-size:12px;color:var(--mute)}
-.bar i{width:8px;height:8px;border-radius:50%;border:1px solid currentColor;opacity:.6;flex:none}.bar span{margin-left:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.03em}
-.scr{aspect-ratio:16/9;padding:clamp(20px,3vw,34px);display:flex;flex-direction:column;justify-content:flex-end;gap:14px;color:#F7F4EE}
-.scr h4{margin:0;font:500 clamp(24px,2.8vw,36px)/1.05 "Cormorant Garamond",serif;max-width:15ch}.scr h4 em{font-style:italic}
-.scr .pill{align-self:flex-start;font:400 12.5px Jost,sans-serif;letter-spacing:.08em;padding:8px 16px;border:1px solid #ffffff70}
-.body{padding:26px 0 0;display:flex;flex-direction:column;gap:12px;flex:1}
-.role{font:italic 500 18px "Cormorant Garamond",serif;color:var(--champ)}
-.res{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:12px 0 12px 16px;border-left:2px solid var(--org);background:linear-gradient(90deg,color-mix(in srgb,var(--org) 7%,transparent),transparent 80%)}
-.res b{font:500 26px/1.1 "Cormorant Garamond",serif;color:var(--ink)}.res span{font-size:14.5px;color:var(--mute)}
-.body p{margin:0;color:var(--mute);font-size:16px}
-.tags{font-size:14px;color:var(--mute);letter-spacing:.02em}.tags span+span::before{content:" · ";color:var(--champ)}
-.visit{margin-top:8px;align-self:flex-start;text-decoration:none;font-size:15px;letter-spacing:.05em;border-bottom:1px solid var(--org);padding-bottom:3px}
-.links{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;margin-top:8px}.links .visit{margin-top:0}.visit.cs{background:var(--navy);color:#F7F4EE;border:1px solid var(--navy);padding:11px 22px;letter-spacing:.06em;transition:background .3s,color .3s}.visit.cs:hover{background:transparent;color:var(--ink)}
-.private{margin-top:8px;font:italic 500 18px "Cormorant Garamond",serif;color:var(--mute)}
-@media(max-width:820px){.cases{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="work"><div class="wrap">
-  <div class="kick">Selected work</div>
-  <h2>Every site here was <em>built in-house.</em></h2>
-  <p class="lede">Some earn their keep in enquiries. Others are made for one evening or one trip. They all get the same care.</p>
-  <div class="group"><div class="ghead"><h3>Sites that make money</h3><span>Lead generation &amp; local search</span></div><div class="cases" id="biz"></div></div>
-  <div class="group"><div class="ghead"><h3>Sites that make memories</h3><span>Bespoke invitations &amp; trips</span></div><div class="cases" id="fun"></div></div>
+<section class="sec cr" id="work"><div class="wrap">
+  <div class="head">
+    <div><span class="kick">Case studies &amp; selected work</span><h2>Every site here was <span class="hl">built in house.</span></h2></div>
+    <p>Some earn their keep in enquiries. Others are made for one evening or one trip. They all get the same care.</p>
+  </div>
+  <div class="feat" id="feat"></div>
+  <div class="grp"><h3>More sites that make money</h3><span class="mono">Lead generation &amp; local search</span></div>
+  <div class="others" id="biz"></div>
+  <div class="grp"><h3>Sites that make memories</h3><span class="mono">Bespoke invitations &amp; trips</span></div>
+  <div class="others" id="fun"></div>
 </div></section>
 
-<style>
-.notes{margin-top:56px;max-width:880px;border-top:1px solid var(--line)}
-.notes details{border-bottom:1px solid var(--line)}
-.notes summary{cursor:pointer;list-style:none;padding:30px 0;display:grid;grid-template-columns:110px minmax(0,1fr) 24px;gap:18px;align-items:baseline;font:500 clamp(22px,2.4vw,28px)/1.2 "Cormorant Garamond",serif}
-.notes summary::-webkit-details-marker{display:none}
-.notes summary::after{content:"+";color:var(--org);font:300 26px Jost,sans-serif;text-align:right}
-.notes details[open] summary::after{content:"−"}
-.notes .t{font:italic 500 18px "Cormorant Garamond",serif;color:var(--champ)}
-.notes .c{padding:0 0 30px 128px;color:var(--mute);max-width:760px}.notes .c p{margin:0 0 14px}
-@media(max-width:600px){.notes summary{grid-template-columns:minmax(0,1fr) 24px}.notes .t{grid-column:1/-1}.notes .c{padding-left:0}}
-</style>
-<section class="band" id="notes"><div class="wrap">
-  <div class="kick">Notes from the field</div>
-  <h2>On marketing, <em>plainly.</em></h2>
-  <p class="lede">Short essays from someone who runs the businesses, not just the campaigns. For what's changing in Google and AI search right now, <a href="/blog/">read the blog</a>, updated every other day.</p>
+<section class="sec dk" id="process"><div class="wrap">
+  <div class="head">
+    <div><span class="kick">The process</span><h2>Live in one week. <span class="hl">Paid after the first call.</span></h2></div>
+    <p>You speak directly with the person building it. No account managers, no hand-offs.</p>
+  </div>
+  <div class="steps4">
+    <div><i class="mono">Day 1</i><h3>Conversation</h3><p>Your business, your towns, or your occasion. What does success look like?</p></div>
+    <div><i class="mono">Days 2 to 6</i><h3>Build</h3><p>Copy, design and code made in house. You see a real draft early, not a mood board.</p></div>
+    <div><i class="mono">Day 7</i><h3>Launch</h3><p>Domain, analytics, listings and forms set up and tested before anything goes live.</p></div>
+    <div><i class="mono">After launch</i><h3>Growth</h3><p>You pay once the site brings your first phone call. Then town pages, reviews, content and monthly reporting.</p></div>
+  </div>
+  <div class="ctas"><a class="btn" href="#book">Book a demo call →</a><a class="btn ghost" href="#contact">Send an enquiry</a></div>
+</div></section>
+
+<section class="sec cr" id="notes"><div class="wrap">
+  <div class="head">
+    <div><span class="kick">From the blog</span><h2>On marketing, <span class="hl">plainly.</span></h2></div>
+    <p>What's changing in Google and AI search, and what it means for New Jersey businesses that need the phone to ring. New posts every day.</p>
+  </div>
+  <div class="bloggrid" id="posts"><a class="post" href="/blog/google-ads-missed-calls-sussex-county/"><time class="mono" datetime="2026-12-11">December 11, 2026</time><h3>Google Ads missed calls for months. A check for Sussex County HVAC companies.</h3><p>A Google Ads bug kept calls out of reporting for months. How HVAC companies in Newton, Sparta and Vernon check their real call count, with an eight-step fix.</p><span class="go mono">Read →</span></a><a class="post" href="/blog/gbp-booking-button-somerset-county/"><time class="mono" datetime="2026-12-10">December 10, 2026</time><h3>Who controls the Book button on your Google profile? A check for Somerset County dentists.</h3><p>Somerset County dentists in Bridgewater, Somerville and Hillsborough can now switch off third-party booking providers on Google. A nine-step check to take back the Book button.</p><span class="go mono">Read →</span></a><a class="post" href="/blog/spam-update-town-pages-morris-county/"><time class="mono" datetime="2026-12-09">December 9, 2026</time><h3>Google's December spam update is rolling out. Are your Morris County town pages safe?</h3><p>Copy-paste town pages for Morristown, Parsippany and Randolph match what Google calls doorway abuse. A swap test and an eight-step fix for Morris County plumbers.</p><span class="go mono">Read →</span></a></div>
+  <a class="btn ink" href="/blog/" style="justify-self:start">Read the blog →</a>
   <div class="notes">
-    <details open><summary><span class="t">On leads</span>A website isn't a brochure. It's a salesperson that never sleeps.<span aria-hidden="true"></span></summary><div class="c">
-      <p>Most small-business sites answer "who are you?" The ones that make money answer "how much, how soon, and how do I book?" — in the first screen.</p>
+    <details><summary><span class="t">On leads</span>A website isn't a brochure. It's a salesperson that never sleeps.</summary><div class="c">
+      <p>Most small-business sites answer "who are you?" The ones that make money answer "how much, how soon, and how do I book?" in the first screen.</p>
       <p>Put the number where a thumb can reach it. Offer a price range before anyone has to ask. Keep the quote form to three fields. Every extra click is a customer who called someone else.</p></div></details>
-    <details><summary><span class="t">On AEO</span>Being named by ChatGPT is the new page one.<span aria-hidden="true"></span></summary><div class="c">
+    <details><summary><span class="t">On AEO</span>Being named by ChatGPT is the new page one.</summary><div class="c">
       <p>People now ask AI assistants for "the best surveyor near me" and receive one or two names. Those names come from sites that answer real questions clearly, list real service areas, and are backed by reviews and consistent listings.</p>
-      <p>That means FAQs written the way people actually ask, clean structured data, and the same name, address and phone everywhere. Unglamorous work — and it compounds.</p></div></details>
-    <details><summary><span class="t">On branding</span>A brand is simply a promise kept in public.<span aria-hidden="true"></span></summary><div class="c">
+      <p>That means FAQs written the way people actually ask, clean structured data, and the same name, address and phone everywhere. Unglamorous work, and it compounds.</p></div></details>
+    <details><summary><span class="t">On branding</span>A brand is simply a promise kept in public.</summary><div class="c">
       <p>You don't need a fifty-page brand book. You need a name people remember, two colours used everywhere, a headline that says what you do, and a voice that sounds like whoever shows up.</p>
-      <p>Then keep it consistent — the truck, the site, the Google listing, the invoice. Consistency is what makes a small company look established.</p></div></details>
-    <details><summary><span class="t">On occasions</span>Why your next evening deserves its own website.<span aria-hidden="true"></span></summary><div class="c">
-      <p>A group text gets buried. A link with the date, a welcome film, a dress code and a one-tap RSVP gets answered — and talked about.</p>
+      <p>Then keep it consistent: the truck, the site, the Google listing, the invoice. Consistency is what makes a small company look established.</p></div></details>
+    <details><summary><span class="t">On occasions</span>Why your next evening deserves its own website.</summary><div class="c">
+      <p>A group text gets buried. A link with the date, a welcome film, a dress code and a one-tap RSVP gets answered, and talked about.</p>
       <p>It's the same craft as a lead-generation site: a clear headline, everything on one screen, one obvious action. The action is simply "I'll be there" rather than "request a quote."</p></div></details>
   </div>
 </div></section>
 
-<style>
-#process{background:var(--deep);color:#EFE9DF}#process .lede{color:#b3c1cd}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:64px;border-top:1px solid #ffffff22}
-.steps div{padding:34px 28px 0;border-left:1px solid #ffffff22}.steps div:first-child{border-left:0;padding-left:0}
-.steps i{font:italic 500 20px "Cormorant Garamond",serif;color:var(--champ)}
-.steps h3{margin:10px 0 12px;font-size:30px}.steps p{margin:0;color:#b3c1cd;font-size:16px}
-@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:34px}.steps div:nth-child(3){border-left:0;padding-left:0}}
-@media(max-width:540px){.steps{grid-template-columns:minmax(0,1fr)}.steps div{border-left:0;padding-left:0}}
-</style>
-<section class="band" id="process"><div class="wrap">
-  <div class="kick">The process</div>
-  <h2>Live in one week. <em>Paid after the first call.</em></h2>
-  <p class="lede">Your site is live in one week, you don't pay until your first phone call, and you speak directly with the person building it. <a href="/about/">Meet Dan, the founder</a>.</p>
-  <div class="steps">
-    <div><i>Day 1</i><h3>Conversation</h3><p>Your business, your towns, or your occasion. What does success look like?</p></div>
-    <div><i>Days 2 to 6</i><h3>Composition</h3><p>Copy, design and code crafted in-house. You see a real draft early, not a mood board.</p></div>
-    <div><i>Day 7</i><h3>Launch</h3><p>Domain, analytics, listings and forms configured and tested before anything goes live.</p></div>
-    <div><i>After launch</i><h3>Growth</h3><p>You pay once the site brings your first phone call. Then, for business sites: town pages, reviews, content and monthly reporting so enquiries keep rising.</p></div>
+<section class="sec or" id="audit" aria-labelledby="audit-h"><div class="wrap audit-grid">
+  <div class="intro">
+    <span class="kick" style="color:#0A1C1B">Free rank check &amp; lead audit</span>
+    <h2 id="audit-h">Are you found?</h2>
+    <p>Enter your business, a service and your town. We'll search Google right now and show you where you land against the businesses taking your calls.</p>
+    <p style="font-size:16px">Want the full picture? A person, not a scanning tool, checks the five things that decide whether a customer calls you or the business above you:</p>
+    <ol class="five">
+      <li><span><b>Google Maps</b>Where you rank for your trade in your towns, and what the top three have that you don't.</span></li>
+      <li><span><b>AI answers</b>Whether ChatGPT, Gemini and Google's AI name you or a competitor.</span></li>
+      <li><span><b>Your site on a phone</b>Speed, tap-to-call, and whether a quote request actually reaches you.</span></li>
+      <li><span><b>Google Business Profile</b>Categories, service areas, photos and reviews against your competitors.</span></li>
+      <li><span><b>Lead leaks</b>Missed calls with no follow-up, forms going to an old inbox, untracked leads.</span></li>
+    </ol>
+    <p style="font-size:15px">Free. No contract, no logins, no sales sequence. <a href="/free-lead-audit/">What's included</a> · <a href="/google-visibility-checker/">Check up to three services</a></p>
+  </div>
+  <div class="rk" id="rk">
+    <form id="rkf" novalidate>
+      <div class="rkhead mono"><span>Live rank check</span><span>About 10 seconds</span></div>
+      <label for="rk-biz">Business name<input id="rk-biz" name="business" maxlength="80" placeholder="Smith Plumbing &amp; Heating" required autocomplete="organization"></label>
+      <div class="two">
+        <label for="rk-svc">Service<input id="rk-svc" name="service" maxlength="60" placeholder="Emergency plumber" required></label>
+        <label for="rk-town">Town<input id="rk-town" name="town" maxlength="60" placeholder="Morristown" required></label>
+      </div>
+      <p class="hp"><label>Leave this empty <input name="website_url" tabindex="-1" autocomplete="off"></label></p>
+      <button class="btn" type="submit">Check my rank →</button>
+      <p class="fine">No email needed to see your rank. Up to three checks a day.</p>
+    </form>
+    <div id="rk-out" aria-live="polite"></div>
   </div>
 </div></section>
 
-<style>
-.contact{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,6vw,96px);align-items:start}
-form{background:var(--card);border:1px solid var(--line);padding:clamp(26px,4vw,48px);display:grid;gap:26px;position:relative}
-label{display:grid;gap:4px;font-size:13.5px;letter-spacing:.05em;color:var(--mute)}
-input,textarea,select{font:300 17px Jost,sans-serif;padding:10px 0;min-height:46px;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);width:100%;border-radius:0;transition:border-color .3s}
-input:focus,textarea:focus,select:focus{border-color:var(--org);outline:none}
-select option{color:#0B2A45}
-textarea{min-height:110px;resize:vertical}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
-.hp{position:absolute;left:-9999px}
-#msg{font:italic 500 19px "Cormorant Garamond",serif;min-height:1.4em;margin:0;color:var(--ink)}
-.ask{margin-top:40px;border-top:1px solid var(--line)}.ask div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px;color:var(--mute)}
-.ask b{font:italic 500 19px "Cormorant Garamond",serif;color:var(--ink)}
-@media(max-width:860px){.contact{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.two{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="faq" aria-labelledby="faq-h"><div class="wrap">
-  <div class="kick">Questions owners ask</div>
-  <h2 id="faq-h">Straight answers, <em>no fine print.</em></h2>
+<section class="sec cr" id="faq" aria-labelledby="faq-h"><div class="wrap">
+  <div class="head">
+    <div><span class="kick">Questions owners ask</span><h2 id="faq-h">Straight answers, <span class="hl">no fine print.</span></h2></div>
+    <p>More in our <a href="/answers/" style="color:#A63A0A;font-weight:600">answers library</a>.</p>
+  </div>
   <div class="faq"><details open><summary>How quickly will I get more calls?</summary><div class="a"><p>Your site goes live in one week. No messing around, and you don't pay until it brings you your first phone call. Fixes to your Google listing and a site that's easy to call from can lift calls soon after launch. Map and search rankings build over months, and anyone who promises a ranking date is guessing. We won't.</p></div></details><details><summary>Do you guarantee first place on Google?</summary><div class="a"><p>No, and be wary of anyone who does. Google decides rankings. We do the work that moves them: a fast site written for your trade and towns, a complete Google Business Profile, steady reviews and clean structured data, then we show you the calls it brings in.</p></div></details><details><summary>When do I pay?</summary><div class="a"><p>Not until your new site brings you your first phone call. We build it, launch it within a week, and you pay once the phone rings.</p></div></details><details><summary>How much of my time does this take?</summary><div class="a"><p>Very little. One short call to start, a look at a real draft, and your approval before launch. We write the copy, handle photos and set up your domain, listing and forms.</p></div></details><details><summary>Are you cheaper than a marketing agency?</summary><div class="a"><p>Usually. FOUND is a small studio with no account managers or office overhead, so you pay for the work, not the layers. Every project is quoted after a conversation, and you don't pay until the site brings you your first phone call.</p></div></details><details><summary>Who owns the leads?</summary><div class="a"><p>You do. Every call, text and email goes straight to your business. We never share, sell or resell leads, and if you already own your domain, you keep it.</p></div></details><details><summary>Should I fix my current website or start over?</summary><div class="a"><p>It depends, and the free lead audit tells you honestly. Sometimes a better Google listing and a few page fixes do more than a rebuild. If the site is slow, hard to call from or can't be found, a rebuild usually pays for itself faster.</p></div></details><details><summary>I'm a one-truck operation. Am I too small?</summary><div class="a"><p>No. Owner-operators are who we build for. Our junk hauling site brings in 40 to 50 leads a month for a local business.</p></div></details><details><summary>Will customers find me in ChatGPT and AI search?</summary><div class="a"><p>That's part of the build. We structure your site and listings so AI assistants can understand and recommend you. Our <a href="/services/answer-engine-optimization/">AEO service</a> explains how.</p></div></details><details><summary>What happens after launch?</summary><div class="a"><p>If you want ongoing growth, we add town pages, help you earn reviews within Google's rules, publish content and send a monthly report of calls, texts and form leads. If you don't, the site keeps working for you.</p></div></details></div>
-  <p class="svcmore">More in our <a href="/answers/">answers library</a>.</p>
 </div></section>
 
-<section class="band" id="contact"><div class="wrap contact">
+<section class="sec dk" id="contact"><div class="wrap contact">
   <div>
-    <div class="kick">Enquiries</div>
-    <h2>Let's begin.</h2>
+    <span class="kick">Enquiries</span>
+    <h2 class="sh">Let's <span class="hl">begin.</span></h2>
     <p class="lede">A business that deserves more calls, a brand ready for refinement, or an occasion worth a proper invitation. Write a few lines and you'll hear back from a person, not a sequence. Business sites go live in one week, and you don't pay until your first phone call.</p>
     <div class="ask"><div><b>Business</b><span>Lead-generation sites, SEO, AEO, listings and reviews.</span></div><div><b>Brand</b><span>Identity, voice and the words that carry it.</span></div><div><b>Occasion</b><span>Invitations, itineraries, RSVPs and welcome films.</span></div></div>
+    <div class="demo"><p>Rather talk it through? Pick a 30-minute slot and it goes straight onto Dan's calendar.</p><a class="btn" href="#book">Book a demo call</a></div>
   </div>
   <form id="f" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
     <input type="hidden" name="form-name" value="contact">
@@ -489,45 +605,92 @@ textarea{min-height:110px;resize:vertical}
     <div class="two"><label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
       <label>Nature of enquiry<select name="type"><option>I need a website that brings in calls</option><option>Free lead audit</option><option>I have a website that isn't bringing in business</option><option>Business lead-generation site</option><option>Marketing, SEO or AEO</option><option>Branding</option><option>Bespoke site for a trip or occasion</option><option>Not yet sure</option></select></label></div>
     <label>Tell me about it<textarea name="message" required placeholder="Your business and towns, or the occasion and date"></textarea></label>
-    <div><button class="btn" type="submit">Send enquiry</button></div>
+    <div><button class="btn" type="submit">Send enquiry →</button></div>
     <p id="msg" role="status"></p>
   </form>
 </div></section>
-
 </main>
 
-<style>
-footer{background:var(--deep);color:#8fa2b3;padding:48px max(6vw,18px);font-size:14.5px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:18px 36px;align-items:center}footer .logo{color:#EFE9DF;font-size:22px}
-footer nav{display:flex;gap:24px;flex-wrap:wrap;margin-left:auto}footer a{text-decoration:none}footer a:hover{color:#EFE9DF}
-footer .fine{width:100%;padding-top:20px;border-top:1px solid #ffffff14;font:italic 500 17px "Cormorant Garamond",serif;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
-footer .parent{color:#C2A878}
-</style>
-<nav class="mbar" aria-label="Quick actions"><a class="p" href="#contact" data-type="Free lead audit">Free lead audit</a><a href="#contact">Enquire</a><a href="https://www.youtube.com/@FoundStudioNJ" target="_blank" rel="noopener">YouTube</a></nav>
+<nav class="mbar" aria-label="Quick actions"><a class="p" href="#book">Book a demo</a><a href="#audit">Check my rank</a></nav>
 <footer><div class="wrap">
-  <a class="logo" href="/" aria-label="FOUND Studio home">F<span class="o"><span class="sr">O</span></span>UND<span class="st"><span class="sr"> </span>Studio</span></a>
-  <span>Marketing · Lead generation · Branding · Bespoke sites — serving all of New Jersey, from South Jersey to North Jersey</span>
-  <nav aria-label="Footer"><a href="/free-lead-audit/">Free lead audit</a><a href="/google-visibility-checker/">Google ranking checker</a><a href="/services/">Services</a><a href="/new-jersey/">New Jersey</a><a href="/answers/">Answers</a><a href="#work">Work</a><a href="#notes">Notes</a><a href="#faq">FAQ</a><a href="/about/">About</a><a href="#contact">Enquire</a></nav>
-  <span class="fine"><span>© <span id="yr"></span> FOUND. Made in-house, like everything else here.</span> <span class="parent">FOUND is a Halide Advisory Group company.</span></span>
+  <div class="cols">
+    <div><a class="logo" href="/" aria-label="FOUND Studio home">F<span class="o"><span class="sr">O</span></span>UND<span class="st"><span class="sr"> </span>Studio</span></a>
+      <p>Websites, local SEO and AEO that make the phone ring for service businesses. Based in Hackettstown, serving all of New Jersey, from South Jersey to North Jersey.</p>
+      <p><a href="/free-lead-audit/">Free lead audit</a> · <a href="/about/">About</a> · <a href="/#contact">Send an enquiry</a> · <a href="/answers/">Answers</a> · <a href="/blog/">Blog</a> · <a href="https://www.youtube.com/@FoundStudioNJ" target="_blank" rel="noopener">YouTube</a></p></div>
+    <div><h4>Services</h4><ul><li><a href="/services/lead-generation-websites/">Lead generation websites</a></li><li><a href="/services/website-redesign/">Website rebuilds</a></li><li><a href="/services/local-seo/">Local SEO</a></li><li><a href="/services/answer-engine-optimization/">AEO for AI search</a></li><li><a href="/services/google-business-profile/">Google Business Profile & reviews</a></li><li><a href="/services/branding/">Branding</a></li><li><a href="/services/bespoke-event-websites/">Bespoke event sites</a></li></ul></div>
+    <div><h4>New Jersey</h4><ul><li><a href="/new-jersey/">All New Jersey</a></li><li><a href="/new-jersey/hackettstown/">Hackettstown</a></li><li><a href="/new-jersey/warren-county/">Warren County</a></li><li><a href="/new-jersey/morris-county/">Morris County</a></li><li><a href="/new-jersey/sussex-county/">Sussex County</a></li><li><a href="/new-jersey/hunterdon-county/">Hunterdon County</a></li><li><a href="/new-jersey/ocean-county/">Ocean County</a></li><li><a href="/new-jersey/monmouth-county/">Monmouth County</a></li><li><a href="/new-jersey/#counties">All 21 counties</a></li></ul></div>
+    <div><h4>By industry</h4><ul><li><a href="/new-jersey/plumbers/">Plumbers</a></li><li><a href="/new-jersey/hvac/">HVAC contractors</a></li><li><a href="/new-jersey/junk-removal/">Junk removal</a></li><li><a href="/new-jersey/dentists/">Dentists</a></li><li><a href="/new-jersey/roofers/">Roofers</a></li><li><a href="/new-jersey/landscapers/">Landscapers</a></li><li><a href="/new-jersey/industries/">All 35 industries</a></li></ul></div>
+  </div>
+  <div class="fine"><span>© 2026 FOUND. Made in-house, like everything else here.</span> <span class="parent">FOUND is a Halide Advisory Group company.</span></div>
 </div></footer>
-
 <script>
 {
-/* ---------- Portfolio: edit here. Set url:"" to show "Private — walkthrough on request" instead of a link. ---------- */
-const CASES={
- biz:[
-  {cs:"/work/hackettstown-junk-removal/",url:"https://hackettstownjunkremoval.com/",domain:"hackettstownjunkremoval.com",name:"Hackettstown Junk Removal",role:"Our own lead-generation property",result:"40–50 leads a month",
-   bg:"linear-gradient(150deg,#0B2A45,#1b4a72)",head:"Junk removed. <em>Fast. Fair.</em> Done right.",pill:"Instant estimate",
-   desc:"Owned and run in-house. Visitors choose their items and see a price range on the spot, then request a quote in a couple of taps. Coverage spans 60-plus towns across Warren, Morris and Sussex counties.",
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const gev=(n,p)=>{if(window.gtag)gtag("event",n,Object.assign({page_path:location.pathname},p||{}))};
+
+/* ---------- Hero: map pack, your business climbs to #1 ---------- */
+{
+const SC=[
+ {q:"junk removal near me",o:[["Big Box Haulers","★ 4.2 · Closes 5 PM"],["Statewide Junk Co.","★ 4.0 · Quote by phone"],["Cheap Pickups LLC","★ 3.8 · No website"]],m:"→ A new call"},
+ {q:"emergency plumber near me",o:[["Metro Pipe & Drain","★ 4.3 · Next-day"],["County Rooter Co.","★ 4.1 · Drains only"],["Budget Plumbing Pros","★ 3.9 · No reviews lately"]],m:"→ A text with a photo"},
+ {q:"dentist accepting new patients",o:[["Main Street Dental Group","★ 4.4 · Waitlist"],["Bright Smile Centers","★ 4.1 · Cosmetic focus"],["Value Dental Care","★ 3.9 · Phone only"]],m:"→ An appointment request"},
+ {q:"ac repair near me",o:[["Comfort Air Systems","★ 4.3 · Next-day"],["Regional Heating & Cooling","★ 4.0 · Installs only"],["Cool Breeze HVAC","★ 3.7 · Closed weekends"]],m:"→ A new call"},
+ {q:"roofer near me",o:[["Summit Roofing Co.","★ 4.2 · Repairs"],["Statewide Exteriors","★ 4.0 · Siding focus"],["Budget Roof Pros","★ 3.8 · No photos"]],m:"→ A quote request"}
+];
+const rows=document.getElementById("rows"),pq=document.getElementById("pq"),lead=document.getElementById("lead");
+const H=70;let i=0;
+const draw=(s,top)=>{
+  const list=top?[["you"],...s.o]:[...s.o,["you"]];
+  rows.innerHTML=s.o.map((o,k)=>`<div class="row" data-k="${k}"><b>#${k+1}</b><span><span class="n">${esc(o[0])}</span><span class="s">${esc(o[1])}</span></span></div>`).join("")+
+   `<div class="row you" data-k="you"><b>#4</b><span><span class="n">Your Business</span><span class="s">★★★★★ 4.9 · Texts back in 1 min</span></span></div>`;
+  place(top);
+};
+const place=top=>{
+  const els=[...rows.children];
+  els.forEach(el=>{
+    const k=el.dataset.k;let pos;
+    if(k==="you")pos=top?0:3;else pos=top?+k+1:+k;
+    el.style.top=pos*H+"px";el.querySelector("b").textContent="#"+(pos+1);
+    if(k==="you")el.classList.toggle("top",top);
+  });
+};
+const cycle=()=>{
+  const s=SC[i%SC.length];pq.textContent="“"+s.q+"”";lead.textContent=s.m;lead.classList.add("off");
+  draw(s,false);
+  setTimeout(()=>{place(true);setTimeout(()=>lead.classList.remove("off"),900)},900);
+  i++;
+};
+if(reduce){const s=SC[0];draw(s,true);lead.classList.remove("off")}else{cycle();setInterval(cycle,4200)}
+}
+
+/* ---------- Video: click to play, sound on ---------- */
+{
+const v=document.getElementById("vid"),b=document.getElementById("play");
+if(v&&b){
+  b.addEventListener("click",()=>{v.controls=true;v.muted=false;v.play();b.classList.add("off");gev("video_play",{video:"stop-losing-leads"})});
+  v.addEventListener("play",()=>{v.controls=true;b.classList.add("off")});
+}
+}
+
+/* ---------- Work ---------- */
+{
+const C={
+ feat:[
+  {cs:"/work/hackettstown-junk-removal/",url:"https://hackettstownjunkremoval.com/",domain:"hackettstownjunkremoval.com",name:"Hackettstown Junk Removal",role:"Case study · our own lead-generation property",result:"40–50 leads a month",
+   bg:"linear-gradient(150deg,#12302E,#1d4c47)",head:"Junk removed. <em>Fast. Fair.</em> Done right.",pill:"Instant estimate",
+   desc:"Owned and run in house. Visitors choose their items and see a price range on the spot, then request a quote in a couple of taps. Coverage spans 60-plus towns across Warren, Morris and Sussex counties.",
    tags:["Instant price estimator","Quote pop-up","Town coverage","Reviews","Film","FAQ"]},
-  {cs:"/work/lakeland-surveying/",url:"https://landsurveyingoceancountynj.com/",domain:"landsurveyingoceancountynj.com",name:"Lakeland Surveying",role:"Client · Jersey Shore surveying firm, est. 1972",result:"50–70 leads a month",
-   bg:"linear-gradient(150deg,#071a2c,#22476a)",head:"Survey work the Jersey Shore can <em>build on.</em>",pill:"Request a quote",
+  {cs:"/work/lakeland-surveying/",url:"https://landsurveyingoceancountynj.com/",domain:"landsurveyingoceancountynj.com",name:"Lakeland Surveying",role:"Case study · Jersey Shore surveying firm, est. 1972",result:"50–70 leads a month",
+   bg:"linear-gradient(150deg,#0A1C1B,#22473f)",head:"Survey work the Jersey Shore can <em>build on.</em>",pill:"Request a quote",
    desc:"A hub-and-spoke local search microsite: six service pages, dedicated pages for attorneys, realtors and insurers, a survey cost calculator, and service areas across nine South Jersey counties.",
-   tags:["Local SEO","AEO content","Cost calculator","Audience pages","Journal & film","Analytics"]},
-  {url:"https://cloverleafkillarney.com/",domain:"cloverleafkillarney.com",name:"CloverLeaf Killarney",role:"Direct-booking site · Holiday apartment in Killarney, Ireland",
+   tags:["Local SEO","AEO content","Cost calculator","Audience pages","Journal & film","Analytics"]}
+ ],
+ biz:[
+  {url:"https://cloverleafkillarney.com/",domain:"cloverleafkillarney.com",name:"CloverLeaf Killarney",role:"Direct-booking site · holiday apartment in Killarney, Ireland",
    bg:"linear-gradient(150deg,#123a2a,#2f6b4f)",head:"Killarney, <em>on your doorstep.</em>",pill:"Book direct",
-   desc:"A booking site for a luxury two-bedroom holiday apartment beside Killarney's train station. Guests pick dates, see the full price up front and pay securely online, so bookings come in direct instead of through commission-taking platforms. Separate sections speak to families and golf groups, and a partners page gives tour operators and hotels trade rates.",
-   tags:["Direct booking","Online payments","Golf & family pages","Trade partner page","Photo gallery"]},
+   desc:"Guests pick dates, see the full price up front and pay securely online, so bookings come in direct instead of through commission-taking platforms. Sections for families and golf groups, and a trade-rates page for partners.",
+   tags:["Direct booking","Online payments","Golf & family pages","Trade partner page"]},
   {url:"",domain:"Declutter NJ",name:"Declutter NJ",role:"Our own lead-generation property",
    bg:"linear-gradient(150deg,#2c3e36,#4f6b5c)",head:"Clear the clutter. <em>Keep the calm.</em>",pill:"Free quote",
    desc:"A sister junk-removal and decluttering site built around Morris County, with town-by-town service-area pages so each community finds a page written for it.",
@@ -535,149 +698,119 @@ const CASES={
   {url:"",domain:"Ascend Credit Repair",name:"Ascend Credit Repair",role:"Lead-generation build · Tampa market",
    bg:"linear-gradient(150deg,#0B3D2E,#17694d)",head:"See what's holding your <em>score</em> back.",pill:"Free assessment",
    desc:"A credit-repair lead-generation site with an animated score gauge, full structured data for search and AI engines, AI-crawler access files, and copy written to stay within credit-repair compliance rules.",
-   tags:["Structured data","AI-crawler ready","Compliance-aware copy","Assessment funnel"]}
+   tags:["Structured data","AI-crawler ready","Compliance-aware copy"]}
  ],
  fun:[
   {url:"https://noexcusesireland.golf/",domain:"noexcusesireland.golf",name:"Ireland, Ryder Cup Week",role:"Private golf trip invitation",
    bg:"linear-gradient(150deg,#163b2c,#3b6d52)",head:"Ireland. <em>Ryder Cup Week.</em>",pill:"Are you in?",
-   desc:"A trip site for a circle of friends: Killarney, Dingle and Ballybunion with a Ryder Cup hospitality day. Welcome film, a day-by-day itinerary, a photographic tour of where we're going, and a candid page on the money.",
-   tags:["Welcome film","Itinerary","Photo-led","Custom .golf domain"]},
+   desc:"A trip site for a circle of friends: Killarney, Dingle and Ballybunion with a Ryder Cup hospitality day. Welcome film, a day-by-day itinerary, and a candid page on the money.",
+   tags:["Welcome film","Itinerary","Custom .golf domain"]},
   {url:"https://doughertyevents.com/",domain:"doughertyevents.com",name:"A Holiday Evening",role:"Private holiday party invitation",
    bg:"linear-gradient(150deg,#120c1c,#3b1e2c)",head:"A holiday evening at <em>the Doughertys'.</em>",pill:"RSVP",
-   desc:"An invitation with the feel of heavy card stock: invitation film, a dress code from Black Tie to Pajamas, details for the children's corner, parking notes and an RSVP with adult and child counts.",
+   desc:"An invitation with the feel of heavy card stock: invitation film, a dress code from Black Tie to Pajamas, a children's corner, parking notes and an RSVP with adult and child counts.",
    tags:["Invitation film","RSVP","Dress code","Map & parking"]}
  ]};
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const card=c=>`<article class="case">
- <div class="bw"><div class="bar"><i></i><i></i><i></i><span>${esc(c.domain)}</span></div>
- <div class="scr" style="background:${c.bg}"><h4>${c.head}</h4><span class="pill">${esc(c.pill)}</span></div></div>
- <div class="body"><span class="role">${esc(c.role)}</span><h3>${esc(c.name)}</h3>${c.result?`<div class="res"><b>${esc(c.result)}</b><span>Phone calls, texts and email enquiries. Every lead is owned by the business, never shared or resold.</span></div>`:""}<p>${esc(c.desc)}</p>
+ <div class="scr" style="background:${c.bg}"><span class="dom mono">${esc(c.domain)}</span><h4>${c.head}</h4><span class="pill">${esc(c.pill)}</span></div>
+ <div class="body"><span class="role mono">${esc(c.role)}</span><h3>${esc(c.name)}</h3>${c.result?`<div class="res"><strong>${esc(c.result)}</strong><span>Phone calls, texts and email enquiries. Every lead owned by the business, never shared or resold.</span></div>`:""}<p>${esc(c.desc)}</p>
  <div class="tags">${c.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
- <div class="links">${c.cs?`<a class="visit cs" href="${esc(c.cs)}">Read the case study</a>`:""}${c.url?`<a class="visit" href="${esc(c.url)}" target="_blank" rel="noopener">Visit the live site</a>`:`<span class="private">Walkthrough on request</span>`}</div></div></article>`;
-document.getElementById("biz").innerHTML=CASES.biz.map(card).join("");
-document.getElementById("fun").innerHTML=CASES.fun.map(card).join("");
+ <div class="links">${c.cs?`<a class="cs" href="${esc(c.cs)}">Read the case study →</a>`:""}${c.url?`<a href="${esc(c.url)}" target="_blank" rel="noopener">Visit the live site</a>`:`<span class="private">Walkthrough on request</span>`}</div></div></article>`;
+document.getElementById("feat").innerHTML=C.feat.map(card).join("");
+document.getElementById("biz").innerHTML=C.biz.map(card).join("");
+document.getElementById("fun").innerHTML=C.fun.map(card).join("");
+}
 
-/* ---------- Hero: ranking card (cycles through trades) ---------- */
-const SCENES=[
- {q:"junk removal near me",t:"Junk removal",o:[["Big Box Haulers","4.2"],["Statewide Junk Co.","4.0"],["Cheap Pickups LLC","3.8"]],m:["A new call","A photo by text","A quote request"]},
- {q:"emergency plumber near me",t:"Plumber",o:[["Metro Pipe & Drain","4.3"],["County Rooter Co.","4.1"],["Budget Plumbing Pros","3.9"]],m:["A new call","A new message","A booked repair"]},
- {q:"dentist accepting new patients",t:"Dentist",o:[["Main Street Dental Group","4.4"],["Bright Smile Centers","4.1"],["Value Dental Care","3.9"]],m:["A new patient call","An appointment request","A new message"]},
- {q:"AC repair open now",t:"HVAC contractor",o:[["Comfort Air Systems","4.2"],["Regional Heating & Cooling","4.0"],["Fast Fix HVAC","3.7"]],m:["A new call","A service request","A replacement quote"]},
- {q:"roofer near me",t:"Roofing contractor",o:[["Summit Roofing Co.","4.3"],["Statewide Exteriors","4.0"],["Storm Pros Roofing","3.8"]],m:["A new call","An inspection request","A quote request"]},
- {q:"best landscaper in my town",t:"Landscaper",o:[["Green Acres Lawn Co.","4.2"],["Premier Outdoor Services","4.0"],["Quick Cut Landscaping","3.8"]],m:["A new call","A photo by text","An estimate request"]}
+/* ---------- Latest blog posts from the feed (the static list stays if this fails) ---------- */
+fetch("/blog/feed.xml",{cache:"no-cache"}).then(r=>r.ok?r.text():Promise.reject()).then(t=>{
+  const x=new DOMParser().parseFromString(t,"application/xml"),items=[...x.querySelectorAll("item")].slice(0,3);
+  if(!items.length)return;
+  const g=(it,k)=>(it.querySelector(k)||{}).textContent||"";
+  document.getElementById("posts").innerHTML=items.map(it=>{
+    const d=new Date(g(it,"pubDate")),link=g(it,"link").replace("https://befoundstudio.co","");
+    const ds=isNaN(d)?"":d.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"});
+    return `<a class="post" href="${esc(link)}"><time class="mono">${esc(ds)}</time><h3>${esc(g(it,"title"))}</h3><p>${esc(g(it,"description"))}</p><span class="go mono">Read →</span></a>`;
+  }).join("");
+}).catch(()=>{});
+
+/* ---------- AEO demo: AI assistant answer (cycles through trades) ---------- */
+{
+const AS=[
+ {q:"Who's a reliable plumber in Morristown, NJ? Our water heater just died.",i:"Here are well-reviewed plumbers serving Morristown who handle water heater replacement:",you:"Same-day water heater replacement, upfront price ranges, NJ licensed",o:[["Metro Pipe & Drain","Larger company, longer wait times reported"],["County Rooter Co.","Drain specialist; water heaters by appointment"]],s:["yourbusiness.com","Google reviews","Bing Places"]},
+ {q:"Best family dentist near Hackettstown that's taking new patients?",i:"These practices near Hackettstown are accepting new patients:",you:"Accepting new patients, lists insurance plans accepted, online booking",o:[["Main Street Dental Group","Well rated; waitlist for new patients"],["Bright Smile Centers","Cosmetic focus"]],s:["yourbusiness.com","Google reviews","Yelp"]},
+ {q:"My AC stopped working. Who can come today in Toms River?",i:"These HVAC companies serve Toms River and list same-day repair:",you:"Same-day AC repair, evening hours, maintenance plans",o:[["Comfort Air Systems","Next-day availability typical"],["Regional Heating & Cooling","Mostly installations"]],s:["yourbusiness.com","Google Business Profile","Apple Maps"]},
+ {q:"Which roofers in Hunterdon County are good for a full roof replacement?",i:"Roofers in Hunterdon County with strong replacement reviews:",you:"Full replacements, NJ HIC registered, financing, written warranty",o:[["Summit Roofing Co.","Repairs and gutters"],["Statewide Exteriors","Siding and windows focus"]],s:["yourbusiness.com","Google reviews","Bing Places"]},
+ {q:"How much does junk removal cost in Sparta, and who should I call?",i:"Junk removal in Sparta usually depends on load size. Options with clear pricing:",you:"Instant online price estimator, same-week pickup, donates usable items",o:[["Big Box Haulers","Quote by phone only"],["Cheap Pickups LLC","Limited service area"]],s:["yourbusiness.com","Google reviews","Yelp"]}
 ];
-const list=document.getElementById("list"),cards=document.getElementById("cards"),qEl=document.getElementById("q"),H=75;
-list.innerHTML=[0,1,2,3].map(i=>`<div class="row${i===3?" you":""}"><b></b><div><div class="n"></div><div class="s"></div></div><span class="st">${i===3?"★★★★★":"★★★★"}</span></div>`).join("");
-const els=[...list.children];
-const orders=[[0,1,2,3],[0,1,3,2],[0,3,1,2],[3,0,1,2]];
-const place=o=>o.forEach((idx,pos)=>{els[idx].style.top=(pos*H)+"px";els[idx].querySelector("b").textContent="Nº "+(pos+1)});
-let scene=0,msgs=SCENES[0].m;
-const load=sc=>{
-  qEl.textContent="“"+sc.q+"”";
-  sc.o.forEach(([n,r],i)=>{els[i].querySelector(".n").textContent=n;els[i].querySelector(".s").textContent=sc.t+" · "+r});
-  els[3].querySelector(".n").textContent="Your Business";els[3].querySelector(".s").textContent=sc.t+" · 5.0 · Open now";
-  msgs=sc.m;
+const q=document.getElementById("aq"),dots=document.getElementById("adots"),a=document.getElementById("aa");
+const T=[];const later=(f,ms)=>T.push(setTimeout(f,ms));
+const html=s=>`<p>${s.i}</p><ol><li class="you"><b>Your Business</b><sup>[1]</sup> · 5.0 ★<small>${s.you}</small></li>${s.o.map(([n,d],k)=>`<li><b>${n}</b><sup>[${k+2}]</sup><small>${d}</small></li>`).join("")}</ol><div class="src">${s.s.map((x,k)=>`<span>[${k+1}] ${x}</span>`).join("")}</div>`;
+let idx=0;
+const play=()=>{
+  const s=AS[idx];T.forEach(clearTimeout);T.length=0;
+  a.classList.remove("on");a.innerHTML="";dots.classList.remove("on");q.innerHTML='<span class="cur"></span>';
+  if(reduce){q.textContent=s.q;a.innerHTML=html(s);a.classList.add("on");a.querySelectorAll("li,.src").forEach(e=>e.classList.add("on"));return}
+  let n=0;const type=()=>{n++;q.innerHTML=esc(s.q.slice(0,n))+'<span class="cur"></span>';if(n<s.q.length)later(type,26+Math.random()*28);else later(think,450)};
+  const think=()=>{q.textContent=s.q;dots.classList.add("on");later(answer,1200)};
+  const answer=()=>{dots.classList.remove("on");a.innerHTML=html(s);a.classList.add("on");
+    const items=[...a.querySelectorAll("li")];items.forEach((e,k)=>later(()=>e.classList.add("on"),300+k*420));
+    later(()=>a.querySelector(".src").classList.add("on"),300+items.length*420+200);
+    later(()=>{idx=(idx+1)%AS.length;play()},7000)};
+  later(type,400);
 };
-load(SCENES[0]);
-const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
-let step=0;
-const tick=()=>{
-  if(step===5){ /* fade out, swap trade, fade back in at the bottom */
-    list.classList.add("fade");qEl.classList.add("fade");cards.innerHTML="";
-    setTimeout(()=>{scene=(scene+1)%SCENES.length;load(SCENES[scene]);els.forEach(e=>e.classList.add("snap"));place(orders[0]);
-      void list.offsetWidth;els.forEach(e=>e.classList.remove("snap"));list.classList.remove("fade");qEl.classList.remove("fade")},450);
-    step=1;return;
-  }
-  if(step===4){step=5;return} /* hold on Nº 1 with enquiries showing */
-  place(orders[step]);cards.innerHTML="";
-  if(step===3){msgs.forEach((m,i)=>{const d=document.createElement("div");d.className="cc";d.textContent=m;cards.appendChild(d);setTimeout(()=>d.classList.add("on"),400+i*500)})}
-  step++;
-};
-if(reduce){step=3;tick()}else{tick();setInterval(tick,2000)}
+/* show the first answer at rest, then start cycling once the box is on screen */
+const still=s=>{q.textContent=s.q;a.innerHTML=html(s);a.classList.add("on");a.querySelectorAll("li,.src").forEach(e=>e.classList.add("on"))};
+still(AS[0]);
+const box=document.querySelector(".chat");
+if("IntersectionObserver" in window&&!reduce){const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();setTimeout(()=>{idx=1;play()},4000)}},{threshold:.3});io.observe(box)}
+}
 
-/* ---------- Form (Netlify) ---------- */
+/* ---------- Live rank check (uses /api/google-visibility, the same engine as /google-visibility-checker/) ---------- */
+{
+const f=document.getElementById("rkf"),out=document.getElementById("rk-out");
+const err=m=>`<p class="err">${esc(m)}</p>`;
+const reset=()=>{out.innerHTML="";f.hidden=false;document.getElementById("rk-biz").focus()};
+f.addEventListener("submit",async e=>{
+  e.preventDefault();
+  if(!f.checkValidity()){f.reportValidity();return}
+  const fd=new FormData(f),business=fd.get("business").trim(),town=fd.get("town").trim(),svc=fd.get("service").trim();
+  f.hidden=true;
+  out.innerHTML=`<div class="scan"><span class="mono" style="color:#FF6A2B">Searching Google<span class="dotfade">…</span></span><strong>“${esc(svc)} in ${esc(town)}”</strong><span>✓ Pulling the local results<br>✓ Looking for ${esc(business)}<br>→ Comparing you with the top three</span></div>`;
+  gev("rank_check_start",{service:svc,town});
+  try{
+    const r=await fetch("/api/google-visibility",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({business,town,keywords:[svc],website_url:fd.get("website_url")||""})});
+    const d=await r.json().catch(()=>({}));
+    if(!r.ok||!d.searches){out.innerHTML=err(d.error||"We couldn't finish the check just now. Please try again in a minute.")+`<button class="linkbtn" type="button" id="rk-again">Try again</button>`;document.getElementById("rk-again").onclick=reset;return}
+    const s=d.searches[0],top=(s.top||[]).slice(0,3),you=s.you;
+    const head=s.rank?`<div class="big"><strong>#${s.rank}</strong><div><b>${esc(d.business)} ranks ${s.rank<=3?"in the top three":"#"+s.rank} for “${esc(s.keyword)}”.</b><span>${s.rank<=3?"Good. Now make sure the calls it brings in are reaching you, and that AI answers name you too.":"Most map-pack calls go to the top three. Right now they're going to these businesses:"}</span></div></div>`
+      :`<div class="big"><strong>–</strong><div><b>${esc(d.business)} isn't in the top ${s.of||20} for “${esc(s.keyword)}” in ${esc(d.town)}.</b><span>Customers searching right now are calling these businesses instead:</span></div></div>`;
+    const li=p=>`<li><b>#${p.rank}</b><span class="nm">${esc(p.name)}</span><small>${p.rating?"★ "+p.rating+" · ":""}${p.reviews||0} reviews</small></li>`;
+    const list=`<ol>${top.map(li).join("")}${you&&you.rank>3?`<li class="you"><b>#${you.rank}</b><span class="nm">${esc(you.name)}</span><small>${you.rating?"★ "+you.rating+" · ":""}${you.reviews||0} reviews</small></li>`:""}</ol>`;
+    const gap=you&&top[2]&&you.rank>3&&top[2].reviews>(you.reviews||0)?`<p class="mono" style="color:#9FB3AE">Review gap to #3: <span style="color:#FF6A2B">${top[2].reviews-(you.reviews||0)} reviews</span></p>`:"";
+    out.innerHTML=head+list+gap+`<div class="after"><strong>Get the plan to reach the top three</strong><p>The full audit adds AI answers, your Google profile and lead leaks, plus the three fixes that would bring in the most calls first.</p><div class="ctas"><a class="btn" href="#book">Book a demo call</a><a class="btn ghost" href="#contact" data-type="Free lead audit" id="rk-audit">Request the full audit</a></div></div><button class="linkbtn" type="button" id="rk-again">Check another search</button>`;
+    document.getElementById("rk-again").onclick=reset;
+    const sel=document.querySelector('#f select[name="type"]'),msgf=document.querySelector('#f textarea[name="message"]');
+    document.getElementById("rk-audit").addEventListener("click",()=>{if(sel)sel.value="Free lead audit";if(msgf&&!msgf.value)msgf.value=`Rank check: ${d.business}, “${s.keyword}” in ${d.town}: ${s.rank?"#"+s.rank:"not in the top "+(s.of||20)}.`});
+    gev("rank_check_result",{rank:s.rank||0});
+  }catch(_){out.innerHTML=err("We couldn't reach the checker. Please try again in a minute.")+`<button class="linkbtn" type="button" id="rk-again">Try again</button>`;document.getElementById("rk-again").onclick=reset}
+});
+}
+
+/* ---------- Enquiry form (Netlify) ---------- */
+{
 const f=document.getElementById("f"),msg=document.getElementById("msg");
 f.addEventListener("submit",async e=>{
   e.preventDefault();msg.textContent="Sending…";
   try{
     const r=await fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()});
-    if(!r.ok)throw 0;if(window.gtag)gtag('event','generate_lead',{form_name:f.getAttribute('name')||'contact',page_path:location.pathname});f.reset();msg.textContent="Thank you — you'll hear back within one business day.";
-  }catch(_){msg.textContent="This preview can't send. Once live on Netlify, enquiries arrive straight in your inbox."}
+    if(!r.ok)throw 0;gev("generate_lead",{form_name:f.getAttribute("name")||"contact"});f.reset();msg.textContent="Thank you. You'll hear back within one business day.";
+  }catch(_){msg.textContent="Your enquiry didn't send. Check your connection and try again, or book a call instead."}
 });
-document.getElementById("yr").textContent=new Date().getFullYear();
-/* ---------- Free audit links preselect the form; mobile bar hides at the form ---------- */
-{
 const sel=document.querySelector('#f select[name="type"]');
 document.querySelectorAll('a[data-type]').forEach(a=>a.addEventListener("click",()=>{if(sel)sel.value=a.dataset.type}));
 const bar=document.querySelector(".mbar"),c=document.getElementById("contact");
 if(bar&&c&&"IntersectionObserver" in window){new IntersectionObserver(e=>bar.classList.toggle("hide",e[0].isIntersecting),{threshold:.1}).observe(c)}
+const yr=document.getElementById("yr");if(yr)yr.textContent=new Date().getFullYear();
 }
-
-/* ---------- Homepage video: click to play, sound on ---------- */
-{
-const v=document.getElementById("vid"),b=document.getElementById("play");
-if(v&&b){
-  b.addEventListener("click",()=>{v.controls=true;v.muted=false;v.play();b.classList.add("off")});
-  v.addEventListener("play",()=>{v.controls=true;b.classList.add("off")});
-}
-}
-
-/* ---------- AEO demo: AI assistant answer (cycles through trades) ---------- */
-{
-const AS=[
- {q:"Who's a reliable plumber in Morristown, NJ? Our water heater just died.",
-  i:"Here are well-reviewed plumbers serving Morristown who handle water heater replacement:",
-  you:"Same-day water heater replacement, upfront price ranges, NJ licensed",
-  o:[["Metro Pipe & Drain","Larger company, longer wait times reported"],["County Rooter Co.","Drain specialist; water heaters by appointment"]],
-  s:["yourbusiness.com","Google reviews","Bing Places"]},
- {q:"Best family dentist near Hackettstown that's taking new patients?",
-  i:"These practices near Hackettstown are accepting new patients:",
-  you:"Accepting new patients, lists insurance plans accepted, online booking",
-  o:[["Main Street Dental Group","Well rated; waitlist for new patients"],["Bright Smile Centers","Cosmetic focus"]],
-  s:["yourbusiness.com","Google reviews","Yelp"]},
- {q:"My AC stopped working. Who can come today in Toms River?",
-  i:"These HVAC companies serve Toms River and list same-day repair:",
-  you:"Same-day AC repair, evening hours, maintenance plans",
-  o:[["Comfort Air Systems","Next-day availability typical"],["Regional Heating & Cooling","Mostly installations"]],
-  s:["yourbusiness.com","Google Business Profile","Apple Maps"]},
- {q:"Which roofers in Hunterdon County are good for a full roof replacement?",
-  i:"Roofers in Hunterdon County with strong replacement reviews:",
-  you:"Full replacements, NJ HIC registered, financing, written warranty",
-  o:[["Summit Roofing Co.","Repairs and gutters"],["Statewide Exteriors","Siding and windows focus"]],
-  s:["yourbusiness.com","Google reviews","Bing Places"]},
- {q:"How much does junk removal cost in Sparta, and who should I call?",
-  i:"Junk removal in Sparta usually depends on load size. Options with clear pricing:",
-  you:"Instant online price estimator, same-week pickup, donates usable items",
-  o:[["Big Box Haulers","Quote by phone only"],["Cheap Pickups LLC","Limited service area"]],
-  s:["yourbusiness.com","Google reviews","Yelp"]},
- {q:"Recommend a landscaper in Freehold for a new paver patio.",
-  i:"Landscapers near Freehold who build paver patios:",
-  you:"Design-build patios, project photos by town, free estimates",
-  o:[["Green Acres Lawn Co.","Mowing and maintenance"],["Premier Outdoor Services","Larger commercial jobs"]],
-  s:["yourbusiness.com","Google Business Profile","Houzz"]}
-];
-const q=document.getElementById("aq"),dots=document.getElementById("adots"),a=document.getElementById("aa");
-const reduceA=matchMedia("(prefers-reduced-motion: reduce)").matches;
-const T=[];const later=(f,ms)=>T.push(setTimeout(f,ms));
-const answerHTML=s=>`<p>${s.i}</p><ol><li class="you"><b>Your Business</b><sup>[1]</sup> · 5.0 ★<small>${s.you}</small></li>${s.o.map(([n,d],k)=>`<li><b>${n}</b><sup>[${k+2}]</sup><small>${d}</small></li>`).join("")}</ol><div class="src">${s.s.map((x,k)=>`<span>[${k+1}] ${x}</span>`).join("")}</div>`;
-let idx=0;
-const play=()=>{
-  const s=AS[idx];T.forEach(clearTimeout);T.length=0;
-  a.classList.remove("on");a.innerHTML="";dots.classList.remove("on");q.innerHTML='<span class="cur"></span>';
-  if(reduceA){q.textContent=s.q;a.innerHTML=answerHTML(s);a.classList.add("on");a.querySelectorAll("li,.src").forEach(e=>e.classList.add("on"));return}
-  let n=0;const type=()=>{n++;q.innerHTML=s.q.slice(0,n)+'<span class="cur"></span>';if(n<s.q.length)later(type,28+Math.random()*30);else later(think,500)};
-  const think=()=>{q.textContent=s.q;dots.classList.add("on");later(answer,1300)};
-  const answer=()=>{dots.classList.remove("on");a.innerHTML=answerHTML(s);a.classList.add("on");
-    const items=[...a.querySelectorAll("li")];items.forEach((e,k)=>later(()=>e.classList.add("on"),300+k*450));
-    later(()=>a.querySelector(".src").classList.add("on"),300+items.length*450+200);
-    later(()=>{idx=(idx+1)%AS.length;play()},7000)};
-  later(type,400);
-};
-/* start when scrolled into view */
-const box=document.querySelector(".chat");
-if("IntersectionObserver" in window&&!reduceA){const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();play()}},{threshold:.3});io.observe(box)}else play();
-}
-
 }
 </script>
 <script src="/assets/found-assistant.js" defer></script>
