@@ -1,25 +1,17 @@
-/* Areas Served header menu (shared by every page) */
+/* Header dropdown menus (Services, Industries, Areas Served), shared by every page */
 .areas{display:inline-flex}
 .areas>a{text-decoration:none}
-.areas>a::after{content:"";display:inline-block;width:5px;height:5px;margin:0 0 3px 8px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg);opacity:.7}
+.areas>a::after{content:"";display:inline-block;width:5px;height:5px;margin:0 0 3px 8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);opacity:.7}
 .areas-m{display:none}
 @media (hover:hover) and (min-width:900px){
-.areas-m{position:absolute;top:100%;right:max(6vw,18px);z-index:40;width:min(860px,88vw);padding:30px 32px 26px;background:#071D31;color:#EFE9DF;border:1px solid #C2A87844;box-shadow:0 30px 60px -20px #000c;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 28px;font:300 14.5px/1.5 Jost,system-ui,sans-serif;letter-spacing:.02em;text-align:left}
+.areas-m{position:absolute;top:100%;right:max(5vw,16px);z-index:40;width:min(860px,88vw);padding:28px 30px 24px;background:#0A1C1B;color:#EDE6D6;border:2px solid #EDE6D6;box-shadow:12px 12px 0 #FF6A2B;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 28px;font:400 14.5px/1.5 "Schibsted Grotesk",system-ui,sans-serif;text-align:left}
 .areas-m::before{content:"";position:absolute;left:0;right:0;top:-24px;height:24px}
 .areas:hover .areas-m,.areas:focus-within .areas-m{display:grid}
-.areas-m b{display:block;font:italic 500 18px "Cormorant Garamond",serif;color:#C2A878;margin-bottom:8px;letter-spacing:0}
-.areas-m a{display:block;padding:3px 0;text-decoration:none;color:#EFE9DF;opacity:.82}.areas-m a:hover{opacity:1;color:#fff}
-.areas-m .all{grid-column:1/-1;margin-top:14px;padding-top:14px;border-top:1px solid #ffffff1f;color:#C2A878;opacity:1}
+.areas-m b{display:block;font:700 11px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#FF6A2B;margin-bottom:10px}
+.areas-m a{display:block;padding:3px 0;text-decoration:none;color:#EDE6D6;opacity:.85}.areas-m a:hover{opacity:1;color:#FF8247}
+.areas-m .all{grid-column:1/-1;margin-top:14px;padding-top:14px;border-top:1px solid rgba(237,230,214,.14);color:#FF6A2B;opacity:1;font-weight:600}
 }
-/* Services menu: same look as Areas Served, narrower */
-@media (hover:hover) and (min-width:900px){
-.svcs .areas-m{width:min(640px,88vw);grid-template-columns:repeat(3,minmax(0,1fr))}
-}
-/* Industries menu: four columns, a little wider */
-@media (hover:hover) and (min-width:900px){
-.inds .areas-m{width:min(900px,92vw)}
-.inds .areas-m b+a{margin-top:0}
-}
-/* Keep the header on one line at mid widths now that it has an Industries menu */
-@media (min-width:900px) and (max-width:1399px){header.nav nav{gap:16px;font-size:14px;letter-spacing:.01em}header.nav .wrap{gap:20px}}
-@media (min-width:900px) and (max-width:1149px){header.nav nav{gap:11px;font-size:13.5px;letter-spacing:0}header.nav .btn{padding:0 14px}header.nav .logo{font-size:20px}}
+@media (hover:hover) and (min-width:900px){.svcs .areas-m{width:min(640px,88vw);grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (hover:hover) and (min-width:900px){.inds .areas-m{width:min(900px,92vw)}.inds .areas-m b+a{margin-top:0}}
+@media (min-width:900px) and (max-width:1399px){header.nav nav{gap:15px;font-size:14px}header.nav .wrap{gap:20px}}
+@media (min-width:900px) and (max-width:1149px){header.nav nav{gap:11px;font-size:13.5px}header.nav .btn{padding:0 14px}header.nav .logo{font-size:22px}header.nav .logo .st{display:none}}

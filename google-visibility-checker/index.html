@@ -25,33 +25,33 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://befoundstudio.co/google-visibility-checker/#app","name":"Google Visibility Checker","url":"https://befoundstudio.co/google-visibility-checker/","applicationCategory":"BusinessApplication","operatingSystem":"Any","description":"Free tool: enter your business, town and three services. We run those three Google searches and show where your New Jersey business ranks in each, and who's ahead of you.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"provider":{"@id":"https://befoundstudio.co/#business"},"areaServed":{"@type":"State","name":"New Jersey"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://befoundstudio.co/"},{"@type":"ListItem","position":2,"name":"Google visibility checker","item":"https://befoundstudio.co/google-visibility-checker/"}]}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&amp;family=JetBrains+Mono:wght@500;700&amp;family=Schibsted+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/areas-menu.css">
 <script src="/assets/menu.js" defer></script>
 <style>
 .aiv .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:6px}
-.aiv .opt{color:var(--mute);font-size:.9em}
-.aiv .fine{color:var(--mute);font-size:14.5px;margin:14px 0 0}
+.aiv .opt{color:#9FB3AE;font-size:.9em}
+.aiv .fine{color:#9FB3AE;font-size:14.5px;margin:14px 0 0}
 #aiv-out{margin-top:48px;scroll-margin-top:90px}
-.aiv-wait{color:var(--mute);font-style:italic}
+.aiv-wait{color:var(--mute);font:600 17px var(--body)}
 .aiv-err{border-left:3px solid var(--org);padding:14px 20px;background:var(--card)}
 .aiv-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:40px}
-.aiv-sum div{background:var(--card);border:1px solid var(--line);padding:24px 26px}
+.aiv-sum div{background:var(--paper);border:2px solid var(--ink);padding:24px 26px}
 .aiv-sum small{display:block;color:var(--mute);font-size:13.5px;letter-spacing:.06em;text-transform:uppercase}
-.aiv-sum strong{display:block;font:500 40px/1.1 "Cormorant Garamond",serif;margin:8px 0 6px}
+.aiv-sum strong{display:block;font:900 46px/1 var(--display);text-transform:uppercase;margin:8px 0 6px}
 .aiv-sum .no{color:var(--org)}
 .aiv-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
 .aiv-cols h3{font-size:26px;margin-bottom:12px}
 .aiv-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .aiv-list li{display:flex;gap:12px;padding:11px 4px;border-bottom:1px solid var(--line);font-size:15.5px}
-.aiv-list li .n{font:500 22px/1 "Cormorant Garamond",serif;color:var(--champ);width:24px;flex:none}
+.aiv-list li .n{font:900 24px/1 var(--display);color:var(--champ);width:24px;flex:none}
 .aiv-list li .m{color:var(--mute);font-size:13.5px;display:block}
 .aiv-list li.you{background:color-mix(in srgb,var(--org) 12%,transparent)}
 .aiv-list li.you b::after{content:" · you";color:var(--org)}
 .aiv-list li.gap{color:var(--mute);font-style:italic;justify-content:center}
-.aiv-cta{margin-top:44px;padding:34px 36px;background:var(--deep);color:#EFE9DF}
-.aiv-cta h3{font-size:34px}.aiv-cta .btn{background:var(--org);border-color:var(--org);color:#fff}.aiv-cta p{color:#b3c1cd;margin:10px 0 22px}
+.aiv-cta{margin-top:44px;padding:34px 36px;background:var(--deep);color:#EDE6D6;box-shadow:12px 12px 0 var(--org)}
+.aiv-cta h3{font-size:34px}.aiv-cta .btn{background:var(--org);border-color:var(--org);color:#0A1C1B}.aiv-cta p{color:#B9C9C5;margin:10px 0 22px}
 .aiv-meta{color:var(--mute);font-size:14px;margin-top:18px}
 @media(max-width:860px){.aiv .three,.aiv-cols,.aiv-sum{grid-template-columns:1fr}}
 </style>
@@ -60,7 +60,7 @@
 <header class="nav"><div class="wrap">
   <a class="logo" href="/" aria-label="FOUND Studio home">F<span class="o"><span class="sr">O</span></span>UND<span class="st"><span class="sr"> </span>Studio</span></a>
   <nav aria-label="Main"><div class="areas svcs"><a href="/services/">Services</a><div class="areas-m"><div><b>Get found</b><a href="/services/local-seo/">Local SEO</a><a href="/services/answer-engine-optimization/">AEO for AI search</a><a href="/services/google-business-profile/">Google Business Profile</a></div><div><b>Win the lead</b><a href="/services/lead-generation-websites/">Lead generation websites</a><a href="/services/website-redesign/">Website redesign</a></div><div><b>Stand out</b><a href="/services/branding/">Branding</a><a href="/services/bespoke-event-websites/">Event &amp; trip websites</a></div><a class="all" href="/services/">All services &rarr;</a></div></div><div class="areas inds"><a href="/new-jersey/industries/">Industries</a><div class="areas-m"><div><b>Home services</b><a href="/new-jersey/plumbers/">Plumbing</a><a href="/new-jersey/hvac/">HVAC</a><a href="/new-jersey/electricians/">Electrical</a><a href="/new-jersey/appliance-repair/">Appliance repair</a><a href="/new-jersey/handyman/">Handyman</a><a href="/new-jersey/locksmiths/">Locksmith</a><a href="/new-jersey/garage-doors/">Garage doors</a><a href="/new-jersey/pest-control/">Pest control</a><a href="/new-jersey/cleaning-services/">Cleaning services</a><a href="/new-jersey/restoration/">Water and fire restoration</a><a href="/new-jersey/junk-removal/">Junk removal</a><a href="/new-jersey/movers/">Moving</a></div><div><b>Building &amp; exteriors</b><a href="/new-jersey/roofers/">Roofing</a><a href="/new-jersey/remodeling/">Remodeling</a><a href="/new-jersey/construction/">Construction</a><a href="/new-jersey/painters/">Painting</a><a href="/new-jersey/flooring/">Flooring</a><a href="/new-jersey/windows-doors/">Windows and doors</a><a href="/new-jersey/siding-gutters/">Siding and gutters</a><a href="/new-jersey/concrete-masonry/">Concrete and masonry</a><a href="/new-jersey/fencing/">Fencing</a><a href="/new-jersey/solar/">Solar</a></div><div><b>Outdoor &amp; property</b><a href="/new-jersey/landscapers/">Landscaping</a><a href="/new-jersey/tree-services/">Tree services</a><a href="/new-jersey/pool-services/">Pool services</a><a href="/new-jersey/pressure-washing/">Pressure washing</a><a href="/new-jersey/snow-removal/">Snow removal</a><b style="margin-top:14px">Auto</b><a href="/new-jersey/towing/">Towing</a><a href="/new-jersey/auto-repair/">Auto services</a></div><div><b>Practices &amp; firms</b><a href="/new-jersey/dentists/">Dental practices</a><a href="/new-jersey/med-spas/">Med spas</a><a href="/new-jersey/chiropractors/">Chiropractors</a><a href="/new-jersey/law-firms/">Law firms</a><a href="/new-jersey/real-estate/">Real estate</a><a href="/new-jersey/restaurants/">Restaurants</a></div><a class="all" href="/new-jersey/industries/">All 35 industries we serve in New Jersey &rarr;</a></div></div><div class="areas"><a href="/new-jersey/">Areas Served</a><div class="areas-m"><div><b>North Jersey</b><a href="/new-jersey/bergen-county/">Bergen County</a><a href="/new-jersey/essex-county/">Essex County</a><a href="/new-jersey/hudson-county/">Hudson County</a><a href="/new-jersey/morris-county/">Morris County</a><a href="/new-jersey/passaic-county/">Passaic County</a><a href="/new-jersey/sussex-county/">Sussex County</a><a href="/new-jersey/union-county/">Union County</a><a href="/new-jersey/warren-county/">Warren County</a></div><div><b>Central Jersey</b><a href="/new-jersey/hunterdon-county/">Hunterdon County</a><a href="/new-jersey/mercer-county/">Mercer County</a><a href="/new-jersey/middlesex-county/">Middlesex County</a><a href="/new-jersey/monmouth-county/">Monmouth County</a><a href="/new-jersey/ocean-county/">Ocean County</a><a href="/new-jersey/somerset-county/">Somerset County</a></div><div><b>South Jersey</b><a href="/new-jersey/atlantic-county/">Atlantic County</a><a href="/new-jersey/burlington-county/">Burlington County</a><a href="/new-jersey/camden-county/">Camden County</a><a href="/new-jersey/cape-may-county/">Cape May County</a><a href="/new-jersey/cumberland-county/">Cumberland County</a><a href="/new-jersey/gloucester-county/">Gloucester County</a><a href="/new-jersey/salem-county/">Salem County</a></div><div><b>Home base</b><a href="/new-jersey/hackettstown/">Hackettstown</a></div><a class="all" href="/new-jersey/">All of New Jersey, from South Jersey to North Jersey</a></div></div><a href="/answers/">Answers</a><a aria-current="page" href="/google-visibility-checker/">Google Visibility Checker</a><a href="/blog/">Blog</a><a href="/#work">Work</a><a href="/about/">About</a></nav>
-  <a class="btn" href="#enquire">Enquire</a>
+  <a class="btn" href="#book">Book a demo</a>
 </div></header>
 <main>
 <section class="hero band"><div class="wrap">

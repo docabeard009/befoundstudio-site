@@ -13,69 +13,69 @@
   const linkify = (s) => esc(s).replace(/https:\/\/befoundstudio\.co(\/[\w\-\/#]*)?/g, (u) => `<a href="${u}">${u.replace("https://", "")}</a>`).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\n/g, "<br>");
 
   const css = `
-.fa-card,.fa-chat,.fa-pill,.fa-modal{font-family:Jost,system-ui,sans-serif;color:#0B2A45;--o:#E2731B;--n:#0B2A45;--d:#071D31;--c:#C2A878;--l:#E2DACB}
-.fa-card{position:fixed;right:22px;bottom:22px;z-index:60;width:360px;max-width:calc(100vw - 24px);background:#FFFDF9;border:1px solid var(--l);box-shadow:0 18px 50px #071d3133;padding:24px 24px 22px;transform:translateY(16px);opacity:0;transition:.35s;pointer-events:none}
+.fa-card,.fa-chat,.fa-pill,.fa-modal{font-family:"Schibsted Grotesk",system-ui,sans-serif;color:#0A1C1B;--o:#FF6A2B;--n:#0A1C1B;--d:#0A1C1B;--c:#FF6A2B;--l:#D6CDB8}
+.fa-card{border:2px solid #0A1C1B!important;box-shadow:10px 10px 0 #FF6A2B!important;position:fixed;right:22px;bottom:22px;z-index:60;width:360px;max-width:calc(100vw - 24px);background:#FFF9EE;border:1px solid var(--l);box-shadow:0 18px 50px #0a1c1b33;padding:24px 24px 22px;transform:translateY(16px);opacity:0;transition:.35s;pointer-events:none}
 .fa-card.on{transform:none;opacity:1;pointer-events:auto}
-.fa-x{position:absolute;top:10px;right:12px;background:none;border:0;font-size:24px;line-height:1;color:#5b6977;cursor:pointer;padding:6px}
+.fa-x{position:absolute;top:10px;right:12px;background:none;border:0;font-size:24px;line-height:1;color:#3E524F;cursor:pointer;padding:6px}
 .fa-who{display:flex;align-items:center;gap:14px;margin-bottom:16px}
 .fa-av{position:relative;width:52px;height:52px;flex:none}.fa-av img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 20%}
-.fa-av i{position:absolute;right:1px;top:1px;width:12px;height:12px;border-radius:50%;background:#3fb950;border:2px solid #FFFDF9}
-.fa-who b{display:block;font:500 19px/1.2 "Cormorant Garamond",Georgia,serif;font-size:21px}.fa-who span{font-size:14px;color:#5b6977}
-.fa-card h3{font:500 25px/1.15 "Cormorant Garamond",Georgia,serif;margin:0 0 6px}
-.fa-card p{margin:0 0 16px;font-size:15px;line-height:1.55;color:#4a5866}
+.fa-av i{position:absolute;right:1px;top:1px;width:12px;height:12px;border-radius:50%;background:#3fb950;border:2px solid #FFF9EE}
+.fa-who b{display:block;font:800 19px/1.2 "Big Shoulders Display","Arial Narrow",sans-serif;font-size:21px}.fa-who span{font-size:14px;color:#3E524F}
+.fa-card h3{text-transform:uppercase;font:800 25px/1.15 "Big Shoulders Display","Arial Narrow",sans-serif;margin:0 0 6px}
+.fa-card p{margin:0 0 16px;font-size:15px;line-height:1.55;color:#3E524F}
 .fa-days{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-bottom:16px}
-.fa-days button{background:#fff;border:1px solid var(--l);padding:9px 0 8px;cursor:pointer;font:400 13px/1.3 Jost,sans-serif;color:var(--n)}
+.fa-days button{background:#fff;border:1px solid var(--l);padding:9px 0 8px;cursor:pointer;font:400 13px/1.3 "Schibsted Grotesk",system-ui,sans-serif;color:var(--n)}
 .fa-days button b{display:block;font-weight:500;font-size:18px}
 .fa-days button.sel{border:2px solid var(--o);padding:8px 0 7px}
-.fa-go{display:block;width:100%;background:var(--o);color:#fff;border:0;padding:14px;font:500 16px Jost,sans-serif;letter-spacing:.03em;cursor:pointer}
-.fa-go:hover{background:#c9620f}
-.fa-alt{display:block;margin:12px auto 0;background:none;border:0;color:var(--n);font:400 14.5px Jost,sans-serif;text-decoration:underline;cursor:pointer}
-.fa-pill{position:fixed;right:22px;bottom:22px;z-index:59;display:none;align-items:center;gap:10px;background:var(--d);color:#EFE9DF;border:1px solid #C2A87866;border-radius:40px;padding:8px 18px 8px 8px;cursor:pointer;font-size:15px;box-shadow:0 10px 30px #071d3140}
+.fa-go{display:block;width:100%;background:var(--o);color:#0A1C1B;border:0;padding:14px;font:700 16px "Schibsted Grotesk",system-ui,sans-serif;letter-spacing:.03em;cursor:pointer}
+.fa-go:hover{background:#FF8247}
+.fa-alt{display:block;margin:12px auto 0;background:none;border:0;color:var(--n);font:400 14.5px "Schibsted Grotesk",system-ui,sans-serif;text-decoration:underline;cursor:pointer}
+.fa-pill{position:fixed;right:22px;bottom:22px;z-index:59;display:none;align-items:center;gap:10px;background:var(--d);color:#EDE6D6;border:1px solid #FF6A2B88;border-radius:0;padding:8px 18px 8px 8px;cursor:pointer;font-size:15px;box-shadow:0 10px 30px #0a1c1b40}
 .fa-pill img{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:50% 20%}
 .fa-pill.on{display:flex}
-.fa-chat{position:fixed;right:22px;bottom:22px;z-index:61;width:380px;max-width:calc(100vw - 24px);height:560px;max-height:calc(100vh - 120px);display:none;flex-direction:column;background:#FFFDF9;border:1px solid var(--l);box-shadow:0 18px 50px #071d3133}
+.fa-chat{position:fixed;right:22px;bottom:22px;z-index:61;width:380px;max-width:calc(100vw - 24px);height:560px;max-height:calc(100vh - 120px);display:none;flex-direction:column;background:#FFF9EE;border:1px solid var(--l);box-shadow:0 18px 50px #0a1c1b33}
 .fa-chat.on{display:flex}
-.fa-ch{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--d);color:#EFE9DF}
+.fa-ch{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--d);color:#EDE6D6}
 .fa-ch .fa-av,.fa-ch .fa-av img{width:40px;height:40px}.fa-ch .fa-av i{border-color:var(--d)}
-.fa-ch b{display:block;font:500 19px "Cormorant Garamond",serif}.fa-ch span{font-size:13px;color:#b3c1cd}
-.fa-ch .fa-x{position:static;margin-left:auto;color:#EFE9DF}
+.fa-ch b{display:block;font:800 19px "Big Shoulders Display","Arial Narrow",sans-serif}.fa-ch span{font-size:13px;color:#B9C9C5}
+.fa-ch .fa-x{position:static;margin-left:auto;color:#EDE6D6}
 .fa-ch .fa-av i{display:none}
 .fa-body{flex:1;overflow:auto;padding:16px;font-size:15px;line-height:1.55}
-.fa-intro{margin:0 0 12px;color:#4a5866}
-.fa-q{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--l);padding:11px 14px;margin:0 0 8px;cursor:pointer;font:500 15px/1.35 Jost,sans-serif;color:var(--n)}
+.fa-intro{margin:0 0 12px;color:#3E524F}
+.fa-q{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--l);padding:11px 14px;margin:0 0 8px;cursor:pointer;font:500 15px/1.35 "Schibsted Grotesk",system-ui,sans-serif;color:var(--n)}
 .fa-q:hover{border-color:var(--o)}
-.fa-q small{display:block;font-weight:400;font-size:13px;color:#6b7885;margin-top:2px}
-.fa-back{background:none;border:0;padding:0;margin:0 0 12px;color:#5b6977;font:400 14px Jost,sans-serif;cursor:pointer;text-decoration:underline}
-.fa-body h4{font:500 22px/1.2 "Cormorant Garamond",Georgia,serif;margin:0 0 10px;color:var(--n)}
-.fa-ans{background:#F2EDE4;padding:14px 16px;margin-bottom:14px}.fa-ans a{color:var(--o)}.fa-ans p{margin:0 0 10px}.fa-ans p:last-child{margin:0}
-.fa-ans.wait{color:#5b6977;font-style:italic}
+.fa-q small{display:block;font-weight:400;font-size:13px;color:#4C5E5B;margin-top:2px}
+.fa-back{background:none;border:0;padding:0;margin:0 0 12px;color:#3E524F;font:400 14px "Schibsted Grotesk",system-ui,sans-serif;cursor:pointer;text-decoration:underline}
+.fa-body h4{text-transform:uppercase;font:800 22px/1.2 "Big Shoulders Display","Arial Narrow",sans-serif;margin:0 0 10px;color:var(--n)}
+.fa-ans{background:#EDE6D6;padding:14px 16px;margin-bottom:14px}.fa-ans a{color:var(--o)}.fa-ans p{margin:0 0 10px}.fa-ans p:last-child{margin:0}
+.fa-ans.wait{color:#3E524F;font-style:italic}
 .fa-body .fa-go{padding:12px;font-size:15px;margin-bottom:8px}
-.fa-more{display:block;width:100%;background:#fff;border:1px solid var(--l);padding:11px;font:400 15px Jost,sans-serif;color:var(--n);cursor:pointer}
-.fa-chat form.fa-in{display:flex;border-top:1px solid var(--l);margin:0;padding:0;gap:0;background:#fff;max-width:none;box-shadow:none;border-left:0;border-right:0;border-bottom:0}
-.fa-chat .fa-in input[type=text]{flex:1;border:0;padding:14px;margin:0;font:15px/1.4 Jost,sans-serif;height:52px;min-height:0;background:#fff;color:var(--n);box-shadow:none;outline-offset:-2px;width:auto;max-width:none}
-.fa-chat .fa-in button{margin:0;border:0;background:var(--o);color:#fff;padding:0 18px;font:500 15px Jost,sans-serif;cursor:pointer}
-.fa-note{font-size:11.5px;color:#7a8794;padding:6px 14px 8px;background:#fff}
-.fa-modal{position:fixed;inset:0;z-index:70;background:#071d31b3;display:none;align-items:center;justify-content:center;padding:16px}
+.fa-more{display:block;width:100%;background:#fff;border:1px solid var(--l);padding:11px;font:400 15px "Schibsted Grotesk",system-ui,sans-serif;color:var(--n);cursor:pointer}
+.fa-chat form.fa-in{color:#0A1C1B;display:flex;border-top:1px solid var(--l);margin:0;padding:0;gap:0;background:#fff;max-width:none;box-shadow:none;border-left:0;border-right:0;border-bottom:0}
+.fa-chat .fa-in input[type=text]{flex:1;border:0;padding:14px;margin:0;font:15px/1.4 "Schibsted Grotesk",system-ui,sans-serif;height:52px;min-height:0;background:#fff;color:var(--n);box-shadow:none;outline-offset:-2px;width:auto;max-width:none}
+.fa-chat .fa-in button{margin:0;border:0;background:var(--o);color:#0A1C1B;padding:0 18px;font:500 15px "Schibsted Grotesk",system-ui,sans-serif;cursor:pointer}
+.fa-note{font-size:11.5px;color:#4C5E5B;padding:6px 14px 8px;background:#fff}
+.fa-modal{position:fixed;inset:0;z-index:70;background:#0a1c1bb3;display:none;align-items:center;justify-content:center;padding:16px}
 .fa-modal.on{display:flex}
-.fa-bk{background:#FFFDF9;width:min(560px,100%);max-height:min(720px,100%);display:flex;flex-direction:column;box-shadow:0 18px 50px #071d3155}
-.fa-bh{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--d);color:#EFE9DF}
+.fa-bk{background:#FFF9EE;width:min(560px,100%);max-height:min(720px,100%);display:flex;flex-direction:column;box-shadow:0 18px 50px #0a1c1b55}
+.fa-bh{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--d);color:#EDE6D6}
 .fa-bh .fa-av,.fa-bh .fa-av img{width:40px;height:40px}.fa-bh .fa-av i{display:none}
-.fa-bh b{display:block;font:500 20px "Cormorant Garamond",serif}.fa-bh span{font-size:13px;color:#b3c1cd}
-.fa-bh .fa-x{position:static;margin-left:auto;color:#EFE9DF}
+.fa-bh b{display:block;font:800 20px "Big Shoulders Display","Arial Narrow",sans-serif}.fa-bh span{font-size:13px;color:#B9C9C5}
+.fa-bh .fa-x{position:static;margin-left:auto;color:#EDE6D6}
 .fa-bb{overflow:auto;padding:18px 20px 20px;font-size:15px;line-height:1.5}
-.fa-bb h4{font:500 22px/1.2 "Cormorant Garamond",Georgia,serif;margin:0 0 10px}
+.fa-bb h4{font:800 22px/1.2 "Big Shoulders Display","Arial Narrow",sans-serif;margin:0 0 10px}
 .fa-bb .fa-days{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:64px;overflow-x:auto;padding-bottom:4px}
 .fa-times{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin:6px 0 4px}
-.fa-times button{background:#fff;border:1px solid var(--o);color:var(--n);padding:11px 0;font:500 15px Jost,sans-serif;cursor:pointer}
+.fa-times button{background:#fff;border:1px solid var(--o);color:var(--n);padding:11px 0;font:500 15px "Schibsted Grotesk",system-ui,sans-serif;cursor:pointer}
 .fa-times button:hover{background:#fdf1e6}
-.fa-tz{font-size:13px;color:#6b7885;margin:0 0 12px}
-.fa-bk form{display:grid;gap:10px;margin:0;padding:0;background:none;box-shadow:none;border:0;max-width:none}
-.fa-bk label{display:grid;gap:4px;font-size:13.5px;color:#4a5866;margin:0}
-.fa-bk input,.fa-bk textarea{font:15px Jost,sans-serif;padding:11px 12px;border:1px solid var(--l);background:#fff;color:var(--n);margin:0;width:100%;box-sizing:border-box;min-height:0;border-radius:0;box-shadow:none}
+.fa-tz{font-size:13px;color:#4C5E5B;margin:0 0 12px}
+.fa-bk form{display:grid;gap:10px;margin:0;padding:0;background:none;box-shadow:none;color:#0A1C1B;border:0;max-width:none}
+.fa-bk label{display:grid;gap:4px;font-size:13.5px;color:#3E524F;margin:0}
+.fa-bk input,.fa-bk textarea{font:15px "Schibsted Grotesk",system-ui,sans-serif;padding:11px 12px;border:1px solid var(--l);background:#fff;color:var(--n);margin:0;width:100%;box-sizing:border-box;min-height:0;border-radius:0;box-shadow:none}
 .fa-bk textarea{height:72px;resize:vertical}
 .fa-err{color:#b3261e;font-size:14px;min-height:0;margin:0}
-.fa-pick{background:#F2EDE4;padding:10px 14px;margin:0 0 14px;display:flex;justify-content:space-between;gap:10px;align-items:center}
-.fa-pick button,.fa-link{background:none;border:0;padding:0;color:var(--n);text-decoration:underline;cursor:pointer;font:14px Jost,sans-serif}
+.fa-pick{background:#EDE6D6;padding:10px 14px;margin:0 0 14px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.fa-pick button,.fa-link{background:none;border:0;padding:0;color:var(--n);text-decoration:underline;cursor:pointer;font:14px "Schibsted Grotesk",system-ui,sans-serif}
 .fa-done{text-align:center;padding:10px 0}.fa-done p{margin:0 0 12px}.fa-done a{color:var(--o)}
 .fa-ok{width:54px;height:54px;border-radius:50%;background:#3fb950;color:#fff;font-size:30px;line-height:54px;margin:0 auto 12px}
 @media(max-width:640px){.fa-modal{padding:0;align-items:stretch}.fa-bk{width:100%;max-height:none;height:100%}}
