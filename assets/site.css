@@ -128,7 +128,7 @@ footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:30px}
 footer h4{font:700 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--org);margin:0 0 12px}
 footer ul{list-style:none;margin:0;padding:0}footer li{margin:7px 0}
 footer a{text-decoration:none}footer a:hover{color:#EDE6D6}footer .logo{font-size:30px;margin-bottom:14px}
-footer .fine{margin-top:40px;padding-top:20px;border-top:1px solid rgba(237,230,214,.12);font:500 12px/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+footer .fine{margin-top:40px;padding-top:20px;border-top:1px solid rgba(237,230,214,.12);font:500 12px/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:flex-start}
 footer .parent{color:#EDE6D6}
 @media(max-width:860px){footer .cols{grid-template-columns:1fr 1fr}}@media(max-width:480px){footer .cols{grid-template-columns:1fr}}
 
