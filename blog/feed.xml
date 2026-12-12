@@ -6,8 +6,15 @@
 <atom:link href="https://befoundstudio.co/blog/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Local SEO, AEO and lead generation for service businesses that need the phone to ring.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 11 Dec 2026 12:00:00 -0500</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 12:00:00 -0500</lastBuildDate>
 <!-- ITEMS:START (newest first) -->
+<item>
+<title>Your analytics counts visits, not leads. A fix for Hunterdon County roofers.</title>
+<link>https://befoundstudio.co/blog/ga4-lead-tracking-hunterdon-county/</link>
+<guid>https://befoundstudio.co/blog/ga4-lead-tracking-hunterdon-county/</guid>
+<pubDate>Sat, 12 Dec 2026 12:00:00 -0500</pubDate>
+<description>GA4 counts visits, not estimate requests. How roofers in Flemington, Clinton and Lambertville log form leads as a generate_lead key event, in eight no-code steps.</description>
+</item>
 <item>
 <title>Google Ads missed calls for months. A check for Sussex County HVAC companies.</title>
 <link>https://befoundstudio.co/blog/google-ads-missed-calls-sussex-county/</link>
