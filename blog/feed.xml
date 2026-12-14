@@ -6,8 +6,15 @@
 <atom:link href="https://befoundstudio.co/blog/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Local SEO, AEO and lead generation for service businesses that need the phone to ring.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 13 Dec 2026 12:00:00 -0500</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 12:00:00 -0500</lastBuildDate>
 <!-- ITEMS:START (newest first) -->
+<item>
+<title>Is your website blocking ChatGPT? A robots.txt check for Monmouth County HVAC companies.</title>
+<link>https://befoundstudio.co/blog/ai-crawlers-robots-txt-monmouth-county/</link>
+<guid>https://befoundstudio.co/blog/ai-crawlers-robots-txt-monmouth-county/</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 -0500</pubDate>
+<description>Robots.txt can quietly tell ChatGPT, Claude and Perplexity to skip your site. How HVAC companies in Freehold, Red Bank and Middletown check theirs in seven steps.</description>
+</item>
 <item>
 <title>ChatGPT now has business profiles. A claim-it checklist for Ocean County plumbers.</title>
 <link>https://befoundstudio.co/blog/chatgpt-business-profile-ocean-county/</link>
