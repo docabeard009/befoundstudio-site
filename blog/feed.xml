@@ -6,8 +6,15 @@
 <atom:link href="https://befoundstudio.co/blog/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Local SEO, AEO and lead generation for service businesses that need the phone to ring.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 14 Dec 2026 12:00:00 -0500</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:00:00 -0500</lastBuildDate>
 <!-- ITEMS:START (newest first) -->
+<item>
+<title>Google Analytics now shows your AI search clicks. A setup guide for Bergen County electricians.</title>
+<link>https://befoundstudio.co/blog/ga4-ai-overviews-report-bergen-county/</link>
+<guid>https://befoundstudio.co/blog/ga4-ai-overviews-report-bergen-county/</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 -0500</pubDate>
+<description>Google added a Generative AI report to GA4 on December 10. How electricians in Hackensack, Paramus and Ridgewood link Search Console and see their AI Overview clicks.</description>
+</item>
 <item>
 <title>Is your website blocking ChatGPT? A robots.txt check for Monmouth County HVAC companies.</title>
 <link>https://befoundstudio.co/blog/ai-crawlers-robots-txt-monmouth-county/</link>
