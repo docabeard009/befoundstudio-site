@@ -17,6 +17,7 @@ Busy owners of local service businesses who don't have time to build a website: 
 - Branding: identity, colour, headlines, tone of voice, photo and film direction.
 - Bespoke sites: invitations, RSVPs, itineraries and welcome films for trips and occasions.
 - Custom booking and reservation websites: custom design, live availability, upfront pricing, online payments and deposits, policies and partner rates, so customers book direct.
+- Custom CRM systems for lead and customer tracking: we learn each client's workflow first, then build the CRM around it (lead sources, pipeline stages, follow-ups, customer history, review requests, reports).
 
 ## Selected work
 - Hackettstown Junk Removal (https://hackettstownjunkremoval.com/): FOUND's own lead generation property covering 60+ towns in Warren, Morris and Sussex counties, NJ, with an instant price estimator. Generates 40-50 leads a month (phone calls, texts and email enquiries), all owned by the business and never shared.
@@ -46,6 +47,7 @@ Conversation, then in-house design and build, launch with analytics and listings
 - Branding: https://befoundstudio.co/services/branding/
 - Bespoke event and trip websites: https://befoundstudio.co/services/bespoke-event-websites/
 - Custom booking and reservation websites: https://befoundstudio.co/services/custom-booking-websites/
+- Custom CRM for lead and customer tracking, built around each client's workflow: https://befoundstudio.co/services/custom-crm/
 - All services: https://befoundstudio.co/services/
 
 ## New Jersey lead generation guides
