@@ -84,6 +84,7 @@ Conversation, then in-house design and build, launch with analytics and listings
 
 ## Blog
 New posts every day on local SEO, AEO and lead generation for service businesses: https://befoundstudio.co/blog/ (RSS: https://befoundstudio.co/blog/feed.xml)
+- [Set up Google Search Console the right way. A day-one guide for Mercer County plumbers.](https://befoundstudio.co/blog/search-console-setup-mercer-county/) (2026-12-20)
 - [Google's next update is about freshness. A winter page check for Essex County landscapers.](https://befoundstudio.co/blog/google-freshness-update-essex-county/) (2026-12-19)
 - [Just verified your Google profile? Give it 30 days. A first-month checklist for Union County cleaning companies.](https://befoundstudio.co/blog/new-google-profile-30-days-union-county/) (2026-12-18)
 - [Fake Google Maps listings are taking real calls. A spot-and-report checklist for Camden County appliance repair companies.](https://befoundstudio.co/blog/fake-google-maps-listings-camden-county/) (2026-12-17)

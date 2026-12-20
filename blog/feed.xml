@@ -6,8 +6,15 @@
 <atom:link href="https://befoundstudio.co/blog/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Local SEO, AEO and lead generation for service businesses that need the phone to ring.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:00:00 -0500</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:00:00 -0500</lastBuildDate>
 <!-- ITEMS:START (newest first) -->
+<item>
+<title>Set up Google Search Console the right way. A day-one guide for Mercer County plumbers.</title>
+<link>https://befoundstudio.co/blog/search-console-setup-mercer-county/</link>
+<guid>https://befoundstudio.co/blog/search-console-setup-mercer-county/</guid>
+<pubDate>Sun, 20 Dec 2026 12:00:00 -0500</pubDate>
+<description>Domain property or URL-prefix? DNS or Google Analytics tag? How plumbers in Princeton, Hamilton, Ewing and West Windsor set up Search Console and keep ownership, in nine steps.</description>
+</item>
 <item>
 <title>Google's next update is about freshness. A winter page check for Essex County landscapers.</title>
 <link>https://befoundstudio.co/blog/google-freshness-update-essex-county/</link>
