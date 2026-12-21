@@ -6,8 +6,15 @@
 <atom:link href="https://befoundstudio.co/blog/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Local SEO, AEO and lead generation for service businesses that need the phone to ring.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 20 Dec 2026 12:00:00 -0500</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 12:00:00 -0500</lastBuildDate>
 <!-- ITEMS:START (newest first) -->
+<item>
+<title>Change one GA4 setting before the next storm. A data check for Hackettstown snow removal companies.</title>
+<link>https://befoundstudio.co/blog/ga4-data-retention-hackettstown/</link>
+<guid>https://befoundstudio.co/blog/ga4-data-retention-hackettstown/</guid>
+<pubDate>Mon, 21 Dec 2026 12:00:00 -0500</pubDate>
+<description>Plowing in Hackettstown, Mansfield, Independence or Allamuchy? Set GA4 data retention to 14 months so next winter you can compare storm for storm, in six steps.</description>
+</item>
 <item>
 <title>Set up Google Search Console the right way. A day-one guide for Mercer County plumbers.</title>
 <link>https://befoundstudio.co/blog/search-console-setup-mercer-county/</link>

@@ -84,6 +84,7 @@ Conversation, then in-house design and build, launch with analytics and listings
 
 ## Blog
 New posts every day on local SEO, AEO and lead generation for service businesses: https://befoundstudio.co/blog/ (RSS: https://befoundstudio.co/blog/feed.xml)
+- [Change one GA4 setting before the next storm. A data check for Hackettstown snow removal companies.](https://befoundstudio.co/blog/ga4-data-retention-hackettstown/) (2026-12-21)
 - [Set up Google Search Console the right way. A day-one guide for Mercer County plumbers.](https://befoundstudio.co/blog/search-console-setup-mercer-county/) (2026-12-20)
 - [Google's next update is about freshness. A winter page check for Essex County landscapers.](https://befoundstudio.co/blog/google-freshness-update-essex-county/) (2026-12-19)
 - [Just verified your Google profile? Give it 30 days. A first-month checklist for Union County cleaning companies.](https://befoundstudio.co/blog/new-google-profile-30-days-union-county/) (2026-12-18)
