@@ -6,6 +6,8 @@
   const MINUTES = 30;
   const SHOW_AFTER_MS = 800;     // pop-up appears right away and stays until the visitor closes it
   const CHAT = true;
+  // Live chat with Dan (FOUND Chat). When set, "Or ask a question" and the Dan button open it instead of the AI Q&A box.
+  const LIVE_CHAT = "https://found-chat.netlify.app/widget.js";
 
   if (window.__foundAssistant) return; window.__foundAssistant = 1;
   const ev = (name, p) => { if (window.gtag) gtag("event", name, Object.assign({ page_path: location.pathname }, p || {})) };
@@ -122,7 +124,7 @@ ${CHAT ? `<div class="fa-chat" role="dialog" aria-label="Questions and answers">
   const $ = (s) => wrap.querySelector(s);
   const card = $(".fa-card"), pill = $(".fa-pill"), chat = $(".fa-chat"), modal = $(".fa-modal"), bb = $(".fa-bb");
   const hideCard = () => { card.classList.remove("on"); card.setAttribute("aria-hidden", "true"); };
-  const showCard = (auto) => { if ((chat && chat.classList.contains("on")) || modal.classList.contains("on")) return; card.classList.add("on"); card.setAttribute("aria-hidden", "false"); pill.classList.remove("on"); if (auto) ev("booking_popup_shown"); };
+  const showCard = (auto) => { if ((chat && chat.classList.contains("on")) || modal.classList.contains("on") || window.__fcOpen) return; card.classList.add("on"); card.setAttribute("aria-hidden", "false"); pill.classList.remove("on"); if (auto) ev("booking_popup_shown"); };
   const toPill = () => { hideCard(); if ((!chat || !chat.classList.contains("on")) && !modal.classList.contains("on")) pill.classList.add("on"); };
 
   function render() {
@@ -253,7 +255,16 @@ ${CHAT ? `<div class="fa-chat" role="dialog" aria-label="Questions and answers">
     body.innerHTML = `<button class="fa-back" type="button" data-home>&larr; All questions</button><h4>${esc(q)}</h4><div class="fa-ans${wait ? " wait" : ""}">${html}</div>` + (wait ? "" : actions());
     body.scrollTop = 0;
   }
+  if (LIVE_CHAT) {
+    const s = document.createElement("script");
+    s.src = LIVE_CHAT; s.defer = true; s.dataset.site = "found"; s.dataset.launcher = "none";
+    document.body.appendChild(s);
+    addEventListener("foundchat:open", () => { window.__fcOpen = 1; hideCard(); pill.classList.remove("on"); });
+    addEventListener("foundchat:close", () => { window.__fcOpen = 0; pill.classList.add("on"); });
+    addEventListener("foundchat:unread", () => { if (!window.__fcOpen) { hideCard(); pill.classList.add("on"); pill.querySelector("span").textContent = "Dan replied"; } });
+  }
   function openChat() {
+    if (LIVE_CHAT && window.FoundChat) { hideCard(); pill.classList.remove("on"); ev("chat_open", { type: "live" }); return window.FoundChat.open(); }
     hideCard(); pill.classList.remove("on"); chat.classList.add("on"); ev("chat_open");
     if (!body.children.length) home();
     setTimeout(() => inp.focus(), 50);
