@@ -261,6 +261,7 @@ ${CHAT ? `<div class="fa-chat" role="dialog" aria-label="Questions and answers">
     document.body.appendChild(s);
     addEventListener("foundchat:open", () => { window.__fcOpen = 1; hideCard(); pill.classList.remove("on"); });
     addEventListener("foundchat:close", () => { window.__fcOpen = 0; pill.classList.add("on"); });
+    addEventListener("foundchat:book", (e) => { e.preventDefault(); window.FoundChat && FoundChat.close(); loaded.then(() => openBooking("live_chat")); });
     addEventListener("foundchat:unread", () => { if (!window.__fcOpen) { hideCard(); pill.classList.add("on"); pill.querySelector("span").textContent = "Dan replied"; } });
   }
   function openChat() {
