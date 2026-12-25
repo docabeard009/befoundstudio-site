@@ -84,6 +84,7 @@ Conversation, then in-house design and build, launch with analytics and listings
 
 ## Blog
 New posts every day on local SEO, AEO and lead generation for service businesses: https://befoundstudio.co/blog/ (RSS: https://befoundstudio.co/blog/feed.xml)
+- [OpenAI just explained how ChatGPT ranks search results. A relevance, recency and intent check for Burlington County roofers.](https://befoundstudio.co/blog/chatgpt-search-ranking-burlington-county/) (2026-12-25)
 - [Google can't rank a page it can't find. A services menu check for Hudson County movers.](https://befoundstudio.co/blog/services-menu-hudson-county/) (2026-12-24)
 - [Your analytics is missing visitors on purpose. A reality check for Passaic County dentists.](https://befoundstudio.co/blog/ga4-undercounts-passaic-county/) (2026-12-23)
 - [Your Local Services Ads are moving into Google Ads. A migration checklist for Gloucester County plumbers.](https://befoundstudio.co/blog/local-services-ads-google-ads-gloucester-county/) (2026-12-22)
