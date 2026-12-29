@@ -84,6 +84,7 @@ Conversation, then in-house design and build, launch with analytics and listings
 
 ## Blog
 New posts every day on local SEO, AEO and lead generation for service businesses: https://befoundstudio.co/blog/ (RSS: https://befoundstudio.co/blog/feed.xml)
+- [Someone else shows up when customers search your name. How Salem County electricians make Google tell them apart.](https://befoundstudio.co/blog/brand-name-confusion-salem-county/) (2026-12-29)
 - [Google profiles got suspended over Christmas. A suspension check for Cumberland County HVAC companies.](https://befoundstudio.co/blog/gbp-suspension-cumberland-county/) (2026-12-28)
 - [Your spring pages need weeks to show up in Google. A publish-now plan for Atlantic County landscapers.](https://befoundstudio.co/blog/new-pages-google-atlantic-county/) (2026-12-27)
 - [Google just added a "Faster" way to verify your profile. A verification check for Cape May County junk removal companies.](https://befoundstudio.co/blog/gbp-faster-verification-cape-may-county/) (2026-12-26)
