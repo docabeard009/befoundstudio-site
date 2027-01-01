@@ -85,6 +85,7 @@ Conversation, then in-house design and build, launch with analytics and listings
 
 ## Blog
 New posts every day on local SEO, AEO and lead generation for service businesses: https://befoundstudio.co/blog/ (RSS: https://befoundstudio.co/blog/feed.xml)
+- [Google is switching off call-only ads in February. A call-ad checklist for Somerset County plumbers.](https://befoundstudio.co/blog/call-only-ads-somerset-county/) (2027-01-01)
 - [What belongs in your website footer, and what Google calls link spam. A check for Hackettstown junk removal companies.](https://befoundstudio.co/blog/footer-links-hackettstown/) (2026-12-31)
 - [You updated your website. Google still shows the old one. A check for Morris County HVAC companies.](https://befoundstudio.co/blog/website-changes-not-showing-morris-county/) (2026-12-30)
 - [Someone else shows up when customers search your name. How Salem County electricians make Google tell them apart.](https://befoundstudio.co/blog/brand-name-confusion-salem-county/) (2026-12-29)
